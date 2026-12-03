@@ -1,164 +1,370 @@
-/* ===== MEDORA Homepage Controller ===== */
+/* ===== medora AI Homepage & Google Assistant Voice Guide Controller ===== */
 (function () {
   "use strict";
 
-  const HOME_TEXT = {
+  const FALLBACK_HOME_TEXT = {
     en: {
-      heroBadge: "24/7 Multilingual Clinical AI Platform",
-      heroTitle: "Intelligent Care, Guided by Clinical AI",
-      heroCopy: "Describe your symptoms by voice or text in English, Tamil, or Hindi. MEDORA delivers structured urgency triage, self-care guidance, appointment routing, and rapid emergency support.",
-      startTriageBtnLabel: "Start AI Symptom Check",
-      bookCtaBtn: "Book Appointment",
-      roleTitle: "Choose Your Healthcare Portal",
-      langTitle: "Select Language Above",
-      patientLabel: "PATIENT PORTAL",
-      patientDesc: "Symptom checker, appointments, records & reminders",
-      doctorLabel: "DOCTOR PORTAL",
-      doctorDesc: "Triage queue, AI SOAP notes & clinic schedule",
-      trust1Val: "3 Languages",
-      trust1Lbl: "EN · தமிழ் · हिन्दी",
-      trust2Val: "AI Triage",
-      trust2Lbl: "Structured urgency levels",
-      trust3Val: "Instant SOS",
-      trust3Lbl: "108 / 112 rapid access",
-      capKicker: "Clinical Capabilities",
-      capTitle: "Built for Patients, Clinicians, and Rapid Response",
-      capSub: "A unified care experience combining voice-first multilingual AI triage with dedicated portals and emergency workflows.",
-      f1Title: "Multilingual Voice & Chat Triage",
-      f1Body: "Speak or type naturally in English, Tamil, or Hindi. Receive structured urgency ratings, practical next steps, and red-flag safety alerts.",
-      f2Title: "Patient Care & Appointments",
-      f2Body: "Schedule consultations by specialty, view lab reports and prescriptions, and track daily medication reminders in one portal.",
-      f3Title: "Clinician AI Copilot",
-      f3Body: "Doctors get a prioritized triage queue, vital-sign summaries, and an instant AI SOAP note generator to streamline clinical documentation.",
-      howKicker: "How It Works",
-      howTitle: "From First Symptom to Coordinated Care in Seconds",
-      s1Title: "Speak or Type Symptoms",
-      s1Body: "Share how you feel using voice or text in your preferred language, or connect your own Gemini/OpenAI key in AI Settings.",
-      s2Title: "Instant Risk & Red-Flag Check",
-      s2Body: "MEDORA classifies urgency from self-care to emergency SOS and surfaces clear, actionable guidance.",
-      s3Title: "Connect to Care",
-      s3Body: "Jump straight into booking a specialist in the Patient Portal, clinician triage review, or 108/112 emergency dispatch."
+      brandSub: "AI Healthcare Assistant",
+      emergencyLabel: "EMERGENCY 108",
+      bubbleText: "Hello! Welcome to medora  AI! I'm your AI healthcare assistant. How can I help you today?",
+      selectLangTitle: "Select Your Language",
+      roleQuestion: "Are you a Patient or Doctor?",
+      patientText: "PATIENT",
+      doctorText: "DOCTOR",
+      voiceGuideLabel: "Voice Guide",
+      voiceMicLabel: "Speak",
+      stopSpeakLabel: "Listening...",
+      voiceAskPlaceholder: 'Ask or say "Patient", "Doctor", "Fever"...',
+      voiceAskSend: "Ask",
+      voiceCaption: 'Tap Voice Guide for step-by-step instructions, or say "Patient" / "Doctor".',
+      voiceWelcome:
+        "Hello! Welcome to Medora AI! I'm your Google Assistant healthcare guide. " +
+        "Step 1: Select your language — English, Tamil, or Hindi. " +
+        "Step 2: Click Patient to open the Patient Dashboard, or click Doctor to open the Doctor Dashboard. " +
+        "You can also tap Speak and say Patient or Doctor.",
+      voiceNextStep:
+        "Language set to English. Next step: tap Patient to check symptoms and book appointments, " +
+        "or tap Doctor to open the clinician triage dashboard."
     },
     ta: {
-      heroBadge: "24/7 பன்மொழி மருத்துவ AI தளம்",
-      heroTitle: "AI வழிகாட்டும் துல்லிய மருத்துவ சேவை",
-      heroCopy: "தமிழ், ஆங்கிலம் அல்லது இந்தியில் உங்கள் அறிகுறிகளைப் பேசவும் அல்லது தட்டச்சு செய்யவும். MEDORA உடனடி மருத்துவ வழிகாட்டுதல், முன்பதிவு மற்றும் அவசர உதவியை வழங்குகிறது.",
-      startTriageBtnLabel: "AI அறிகுறி பரிசோதனை",
-      bookCtaBtn: "நேரம் முன்பதிவு",
-      roleTitle: "உங்கள் மருத்துவப் பகுதியைத் தேர்ந்தெடுக்கவும்",
-      langTitle: "மேலே மொழியை மாற்றலாம்",
-      patientLabel: "நோயாளி பகுதி",
-      patientDesc: "அறிகுறிகள், முன்பதிவு, ஆவணங்கள் & மருந்து நினைவூட்டல்",
-      doctorLabel: "மருத்துவர் பகுதி",
-      doctorDesc: "நோயாளி வரிசை, AI SOAP குறிப்புகள் & அட்டவணை",
-      trust1Val: "3 மொழிகள்",
-      trust1Lbl: "EN · தமிழ் · हिन्दी",
-      trust2Val: "AI பரிசோதனை",
-      trust2Lbl: "துல்லிய அவசர நிலை மதிப்பீடு",
-      trust3Val: "உடனடி SOS",
-      trust3Lbl: "108 / 112 நேரடி அழைப்பு",
-      capKicker: "மருத்துவ வசதிகள்",
-      capTitle: "நோயாளிகள், மருத்துவர்கள் & அவசர உதவிக்கான ஒருங்கிணைந்த தளம்",
-      capSub: "குரல் வழி AI பரிசோதனையையும் மருத்துவப் பணிப்பாய்வுகளையும் இணைக்கும் நவீன தளம்.",
-      f1Title: "பன்மொழி குரல் & உரை AI",
-      f1Body: "தமிழ், ஆங்கிலம் அல்லது இந்தியில் அறிகுறிகளைச் சொல்லி உடனடி மருத்துவ ஆலோசனை பெறுங்கள்.",
-      f2Title: "நோயாளி பராமரிப்பு & முன்பதிவு",
-      f2Body: "மருத்துவர் நேரம் முன்பதிவு, பரிசோதனை அறிக்கைகள் மற்றும் மருந்து நினைவூட்டல்களை ஒரே இடத்தில் நிர்வகிக்கவும்.",
-      f3Title: "மருத்துவர் AI உதவியாளர்",
-      f3Body: "நோயாளி முன்னுரிமைப் பட்டியல் மற்றும் AI SOAP மருத்துவக் குறிப்புகளை மருத்துவர்கள் உடனடியாகப் பெறலாம்.",
-      howKicker: "செயல்முறை",
-      howTitle: "சில நொடிகளில் அறிகுறி முதல் மருத்துவ உதவி வரை",
-      s1Title: "அறிகுறியைப் பகிரவும்",
-      s1Body: "உங்கள் மொழியில் குரல் அல்லது உரை மூலம் அறிகுறியைச் சொல்லுங்கள்.",
-      s2Title: "AI தீவிர மதிப்பீடு",
-      s2Body: "சுய பராமரிப்பு முதல் அவசர சிகிச்சை வரை தெளிவான வழிகாட்டுதலைப் பெறுங்கள்.",
-      s3Title: "மருத்துவ சேவையுடன் இணையுங்கள்",
-      s3Body: "நேரம் முன்பதிவு, மருத்துவர் ஆலோசனை அல்லது 108/112 அவசர உதவிக்கு உடனே செல்லுங்கள்."
+      brandSub: "AI மருத்துவ உதவியாளர்",
+      emergencyLabel: "அவசரம் 108",
+      bubbleText: "வணக்கம்! மெடோரா (medora AI)-க்கு நல்வரவு! நான் உங்கள் AI மருத்துவ உதவியாளர். இன்று உங்களுக்கு எவ்வாறு உதவலாம்?",
+      selectLangTitle: "உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்",
+      roleQuestion: "நீங்கள் நோயாளியா அல்லது மருத்துவரா?",
+      patientText: "PATIENT · நோயாளி",
+      doctorText: "DOCTOR · மருத்துவர்",
+      voiceGuideLabel: "குரல் வழிகாட்டி",
+      voiceMicLabel: "பேசுங்கள்",
+      stopSpeakLabel: "கேட்கிறது...",
+      voiceAskPlaceholder: '"Patient", "Doctor" அல்லது அறிகுறியை எழுதுங்கள்...',
+      voiceAskSend: "கேள்",
+      voiceCaption: 'வழிகாட்டுதலுக்கு குரல் வழிகாட்டியை அழுத்தவும், அல்லது "Patient" / "Doctor" எனக் கூறவும்.',
+      voiceWelcome:
+        "வணக்கம்! மெடோரா ஏஐ-க்கு நல்வரவு! நான் உங்கள் Google Assistant மருத்துவ உதவியாளர். " +
+        "படி 1: ஆங்கிலம், தமிழ் அல்லது இந்தி மொழியைத் தேர்ந்தெடுக்கவும். " +
+        "படி 2: நோயாளி பகுதிக்கு Patient பட்டனையும், மருத்துவர் பகுதிக்கு Doctor பட்டனையும் அழுத்தவும்.",
+      voiceNextStep:
+        "தமிழ் மொழி தேர்ந்தெடுக்கப்பட்டது. அடுத்த படி: அறிகுறிகள் மற்றும் முன்பதிவுக்கு Patient பட்டனை அழுத்தவும், " +
+        "அல்லது மருத்துவர் பகுதிக்கு Doctor பட்டனை அழுத்தவும்."
     },
     hi: {
-      heroBadge: "24/7 बहुभाषी क्लिनिकल AI प्लेटफ़ॉर्म",
-      heroTitle: "क्लिनिकल AI से जुड़ी स्मार्ट स्वास्थ्य सेवा",
-      heroCopy: "हिन्दी, अंग्रेज़ी या तमिल में बोलकर या लिखकर अपने लक्षण बताएं। MEDORA तुरंत प्राथमिक ट्रायज, स्व-देखभाल सलाह, अपॉइंटमेंट और आपातकालीन मदद प्रदान करता है।",
-      startTriageBtnLabel: "AI लक्षण जांच शुरू करें",
-      bookCtaBtn: "अपॉइंटमेंट बुक करें",
-      roleTitle: "अपना हेल्थकेयर पोर्टल चुनें",
-      langTitle: "ऊपर भाषा चुनें",
-      patientLabel: "मरीज़ पोर्टल",
-      patientDesc: "लक्षण जांच, अपॉइंटमेंट, रिकॉर्ड व दवा रिमाइंडर",
-      doctorLabel: "डॉक्टर पोर्टल",
-      doctorDesc: "ट्रायज कतार, AI SOAP नोट्स व क्लिनिक शेड्यूल",
-      trust1Val: "3 भाषाएँ",
-      trust1Lbl: "EN · தமிழ் · हिन्दी",
-      trust2Val: "AI ट्रायज",
-      trust2Lbl: "स्पष्ट गंभीरता स्तर",
-      trust3Val: "त्वरित SOS",
-      trust3Lbl: "108 / 112 सीधी पहुंच",
-      capKicker: "क्लिनिकल क्षमताएं",
-      capTitle: "मरीज़ों, डॉक्टरों और त्वरित आपातकाल के लिए निर्मित",
-      capSub: "वॉइस-फर्स्ट बहुभाषी AI ट्रायज और समर्पित पोर्टल का एकीकृत अनुभव।",
-      f1Title: "बहुभाषी वॉइस और चैट ट्रायज",
-      f1Body: "हिन्दी, अंग्रेज़ी या तमिल में लक्षण बताएं और तुरंत सुरक्षित मार्गदर्शन व चेतावनी संकेत पाएं।",
-      f2Title: "मरीज़ देखभाल और अपॉइंटमेंट",
-      f2Body: "विशेषज्ञ डॉक्टर से अपॉइंटमेंट बुक करें, मेडिकल रिपोर्ट देखें और दवा रिमाइंडर सेट करें।",
-      f3Title: "डॉक्टर AI कोपायलट",
-      f3Body: "चिकित्सकों के लिए प्राथमिकता ट्रायज कतार, वाइटल सारांश और AI SOAP नोट जनरेटर।",
-      howKicker: "यह कैसे काम करता है",
-      howTitle: "लक्षण से सही देखभाल तक कुछ ही सेकंड में",
-      s1Title: "लक्षण बोलें या लिखें",
-      s1Body: "अपनी भाषा में वॉइस या टेक्स्ट से बताएं कि आप कैसा महसूस कर रहे हैं।",
-      s2Title: "त्वरित जोखिम और रेड-फ्लैग जांच",
-      s2Body: "MEDORA लक्षण की गंभीरता समझकर स्पष्ट अगले कदम सुझाता है।",
-      s3Title: "तुरंत देखभाल से जुड़ें",
-      s3Body: "सीधे डॉक्टर अपॉइंटमेंट बुक करें या आपात स्थिति में 108/112 से जुड़ें।"
+      brandSub: "AI स्वास्थ्य सहायक",
+      emergencyLabel: "आपातकाल 108",
+      bubbleText: "नमस्ते! मेदोरा (medora AI) में आपका स्वागत है! मैं आपका AI स्वास्थ्य सहायक हूँ। आज मैं आपकी क्या मदद कर सकता हूँ?",
+      selectLangTitle: "अपनी भाषा चुनें",
+      roleQuestion: "क्या आप मरीज़ हैं या डॉक्टर?",
+      patientText: "PATIENT · मरीज़",
+      doctorText: "DOCTOR · डॉक्टर",
+      voiceGuideLabel: "वॉइस गाइड",
+      voiceMicLabel: "बोलें",
+      stopSpeakLabel: "सुन रहा है...",
+      voiceAskPlaceholder: '"Patient", "Doctor" या लक्षण लिखें...',
+      voiceAskSend: "पूछें",
+      voiceCaption: 'कदम-दर-कदम निर्देश के लिए वॉइस गाइड दबाएं, या "Patient" / "Doctor" बोलें।',
+      voiceWelcome:
+        "नमस्ते! मेदोरा एआई में आपका स्वागत है! मैं आपका Google Assistant स्वास्थ्य गाइड हूँ। " +
+        "चरण 1: अंग्रेज़ी, तमिल या हिन्दी भाषा चुनें। " +
+        "चरण 2: मरीज़ डैशबोर्ड के लिए Patient या डॉक्टर डैशबोर्ड के लिए Doctor बटन दबाएं।",
+      voiceNextStep:
+        "हिन्दी भाषा चुनी गई है। अगला कदम: लक्षण जांच और अपॉइंटमेंट के लिए Patient दबाएं, " +
+        "या डॉक्टर डैशबोर्ड के लिए Doctor बटन दबाएं।"
     }
   };
 
-  let assistant;
+  let currentLang = MEDORA_GA ? MEDORA_GA.getLang() : "en";
+  let currentData = { ...FALLBACK_HOME_TEXT[currentLang] || FALLBACK_HOME_TEXT.en };
+  let recognition = null;
+  let isListening = false;
+  let hasSpokenWelcome = false;
 
-  function applyHomeLanguage(code, talk = false) {
-    const lang = HOME_TEXT[code] ? code : "en";
-    MEDORA_AI.applySharedHeader(lang);
-    const t = HOME_TEXT[lang];
-    Object.keys(t).forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) el.textContent = t[id];
-    });
-    const aiMeta = MEDORA_AI.I18N[lang];
-    document.getElementById("assistantName").textContent = aiMeta.assistantName;
-    document.getElementById("assistantSub").textContent = aiMeta.assistantSub;
-    document.getElementById("orbTitle").textContent = aiMeta.orbTitle;
+  const bubbleEl = document.getElementById("speechBubble");
+  const bubbleTextEl = document.getElementById("bubbleText");
+  const voiceGuideBtn = document.getElementById("voiceGuideBtn");
+  const voiceMicBtn = document.getElementById("voiceMicBtn");
+  const voiceCaptionEl = document.getElementById("voiceCaption");
+  const voiceAskForm = document.getElementById("voiceAskForm");
+  const voiceAskInput = document.getElementById("voiceAskInput");
+  const teddyTrigger = document.getElementById("teddyTrigger");
 
-    if (assistant) {
-      assistant.setLanguage(lang, talk);
+  function setSpeakingUI(active) {
+    if (voiceGuideBtn) voiceGuideBtn.classList.toggle("speaking", active);
+    if (bubbleEl) bubbleEl.classList.toggle("speaking", active);
+  }
+
+  function speakGuide(text, langCode, markWelcome = false) {
+    if (!text) return;
+    if (voiceCaptionEl) voiceCaptionEl.textContent = text;
+    if (window.MEDORA_GA && typeof MEDORA_GA.speakText === "function") {
+      MEDORA_GA.speakText(text, langCode, {
+        onStart: () => {
+          if (markWelcome) hasSpokenWelcome = true;
+          setSpeakingUI(true);
+        },
+        onEnd: () => setSpeakingUI(false),
+        onError: () => setSpeakingUI(false)
+      });
     }
   }
 
-  assistant = MEDORA_AI.createAssistantController({
-    rootEl: document.getElementById("assistantCard"),
-    feedEl: document.getElementById("chatFeed"),
-    inputEl: document.getElementById("cmdInput"),
-    formEl: document.getElementById("cmdForm"),
-    micBtn: document.getElementById("micBtn"),
-    speakBtn: document.getElementById("speakBtn"),
-    muteBtn: document.getElementById("muteBtn"),
-    clearBtn: document.getElementById("clearBtn"),
-    settingsBtn: document.getElementById("settingsBtn"),
-    orbEl: document.getElementById("aiOrb"),
-    statusEl: document.getElementById("voiceStatus"),
-    statePillEl: document.getElementById("statePill"),
-    chipsEl: document.getElementById("quickChips"),
-    onLanguageSwitch: (newLang, talk) => applyHomeLanguage(newLang, talk)
+  async function fetchBackendHomeConfig(lang) {
+    if (!window.MEDORA_GA || !MEDORA_GA.apiFetch) return null;
+    try {
+      const res = await MEDORA_GA.apiFetch(`/api/home-config?lang=${encodeURIComponent(lang)}`);
+      if (!res || !res.ok) return null;
+      return await res.json();
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function renderText(lang, data) {
+    const fallback = FALLBACK_HOME_TEXT[lang] || FALLBACK_HOME_TEXT.en;
+    currentData = { ...fallback, ...(data || {}) };
+
+    document.documentElement.lang = lang;
+    const setText = (id, val) => {
+      const el = document.getElementById(id);
+      if (el && val !== undefined) el.textContent = val;
+    };
+
+    setText("brandSub", currentData.brandSub);
+    setText("emergencyLabel", currentData.emergencyLabel);
+    setText("bubbleText", currentData.bubbleText);
+    setText("selectLangTitle", currentData.selectLangTitle);
+    setText("roleQuestion", currentData.roleQuestion);
+    setText("patientBtnText", currentData.patientText);
+    setText("doctorBtnText", currentData.doctorText);
+    setText("voiceGuideLabel", currentData.voiceGuideLabel);
+    setText("voiceMicLabel", isListening ? currentData.stopSpeakLabel : currentData.voiceMicLabel);
+    setText("voiceAskSend", currentData.voiceAskSend);
+    setText("voiceCaption", currentData.voiceCaption);
+    if (voiceAskInput) voiceAskInput.placeholder = currentData.voiceAskPlaceholder;
+
+    document.querySelectorAll(".lang-pill").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.lang === lang);
+    });
+  }
+
+  async function applyLanguage(code, speakStep = false) {
+    const lang = FALLBACK_HOME_TEXT[code] ? code : "en";
+    currentLang = lang;
+    if (window.MEDORA_GA) MEDORA_GA.saveLang(lang);
+
+    renderText(lang, null);
+
+    if (speakStep) {
+      hasSpokenWelcome = true;
+      speakGuide(currentData.voiceNextStep || currentData.voiceWelcome, lang, true);
+    }
+  }
+
+  async function handleVoiceTranscript(transcript) {
+    const raw = (transcript || "").trim();
+    const low = raw.toLowerCase();
+    if (!raw) return;
+
+    if (voiceCaptionEl) voiceCaptionEl.textContent = `Heard: "${raw}"`;
+
+    if (low.includes("tamil") || low.includes("தமிழ்")) {
+      await applyLanguage("ta", true);
+    } else if (low.includes("hindi") || low.includes("हिन्दी") || low.includes("हिंदी")) {
+      await applyLanguage("hi", true);
+    } else if (low.includes("english")) {
+      await applyLanguage("en", true);
+    } else if (low.includes("patient") || low.includes("நோயாளி") || low.includes("मरीज़") || low.includes("मरीज")) {
+      window.location.href = "patient.html";
+    } else if (low.includes("doctor") || low.includes("மருத்துவர்") || low.includes("डॉक्टर")) {
+      window.location.href = "doctor.html";
+    } else if (low.includes("emergency") || low.includes("108") || low.includes("112")) {
+      window.location.href = "emergency.html";
+    } else {
+      speakGuide(currentData.voiceWelcome, currentLang, true);
+    }
+  }
+
+  function showMicFallback(msg) {
+    if (voiceCaptionEl) voiceCaptionEl.textContent = msg;
+    if (voiceAskInput) voiceAskInput.focus();
+  }
+
+  function toggleVoiceMic() {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) {
+      showMicFallback('Voice input requires Chrome or Edge. Type "Patient", "Doctor", or a symptom in the box.');
+      return;
+    }
+
+    if (isListening && recognition) {
+      try { recognition.stop(); } catch (e) {}
+      return;
+    }
+
+    if ("speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending)) {
+      speechSynthesis.cancel();
+    }
+
+    recognition = new SR();
+    recognition.lang = (MEDORA_GA && MEDORA_GA.I18N[currentLang]) ? MEDORA_GA.I18N[currentLang].voiceLang : "en-IN";
+    recognition.continuous = false;
+    recognition.interimResults = true;
+
+    recognition.onstart = () => {
+      isListening = true;
+      if (voiceMicBtn) voiceMicBtn.classList.add("listening");
+      const lbl = document.getElementById("voiceMicLabel");
+      if (lbl) lbl.textContent = currentData.stopSpeakLabel;
+      if (voiceCaptionEl) voiceCaptionEl.textContent = 'Listening... say "Patient", "Doctor", or a language.';
+    };
+
+    recognition.onend = () => {
+      isListening = false;
+      if (voiceMicBtn) voiceMicBtn.classList.remove("listening");
+      const lbl = document.getElementById("voiceMicLabel");
+      if (lbl) lbl.textContent = currentData.voiceMicLabel;
+    };
+
+    recognition.onerror = (e) => {
+      isListening = false;
+      if (voiceMicBtn) voiceMicBtn.classList.remove("listening");
+      const lbl = document.getElementById("voiceMicLabel");
+      if (lbl) lbl.textContent = currentData.voiceMicLabel;
+
+      if (e.error === "not-allowed" || e.error === "service-not-allowed") {
+        showMicFallback('Microphone permission blocked. Allow mic access or type "Patient" / "Doctor" in the box.');
+      } else if (e.error === "audio-capture") {
+        showMicFallback('No microphone found. Type "Patient", "Doctor", or your question in the box.');
+      } else if (e.error === "network") {
+        showMicFallback('Browser voice recognition unavailable here. Type "Patient" / "Doctor" in the box.');
+      } else if (e.error === "no-speech") {
+        showMicFallback('No speech heard — tap Speak again or type in the box.');
+      } else {
+        showMicFallback(currentData.voiceCaption);
+      }
+    };
+
+    recognition.onresult = (e) => {
+      const res = e.results?.[e.results.length - 1];
+      const transcript = res?.[0]?.transcript || "";
+      if (res && res.isFinal) {
+        handleVoiceTranscript(transcript);
+      } else if (voiceCaptionEl && transcript) {
+        voiceCaptionEl.textContent = `Listening: "${transcript}"...`;
+      }
+    };
+
+    try {
+      recognition.start();
+    } catch (err) {
+      isListening = false;
+      showMicFallback('Could not start microphone here. Type "Patient" or "Doctor" in the box.');
+    }
+  }
+
+  // Event bindings
+  document.querySelectorAll(".lang-pill").forEach((btn) => {
+    btn.addEventListener("click", () => applyLanguage(btn.dataset.lang, true));
   });
 
-  document.querySelectorAll(".lang").forEach((btn) => {
-    btn.addEventListener("click", () => applyHomeLanguage(btn.dataset.lang, true));
+  document.getElementById("patientBtn").addEventListener("click", () => {
+    window.location.href = "patient.html";
   });
 
-  document.getElementById("focusAiBtn").addEventListener("click", () => {
-    const input = document.getElementById("cmdInput");
-    document.getElementById("assistantCard").scrollIntoView({ behavior: "smooth", block: "center" });
-    setTimeout(() => input.focus(), 250);
+  document.getElementById("doctorBtn").addEventListener("click", () => {
+    window.location.href = "doctor.html";
   });
 
-  applyHomeLanguage(MEDORA_AI.getLang(), false);
+  if (voiceGuideBtn) {
+    voiceGuideBtn.addEventListener("click", () => {
+      hasSpokenWelcome = true;
+      speakGuide(currentData.voiceWelcome, currentLang, true);
+    });
+  }
+
+  if (teddyTrigger) {
+    const playGreeting = () => {
+      hasSpokenWelcome = true;
+      speakGuide(currentData.voiceWelcome, currentLang, true);
+    };
+    teddyTrigger.addEventListener("click", playGreeting);
+    teddyTrigger.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        playGreeting();
+      }
+    });
+  }
+
+  if (voiceMicBtn) {
+    voiceMicBtn.addEventListener("click", toggleVoiceMic);
+  }
+
+  if (voiceAskForm) {
+    voiceAskForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = voiceAskInput ? voiceAskInput.value.trim() : "";
+      if (!val) return;
+      voiceAskInput.value = "";
+      hasSpokenWelcome = true;
+      handleVoiceTranscript(val);
+    });
+  }
+
+  document.querySelectorAll(".quick-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const q = chip.dataset.query || "";
+      if (!q) return;
+      hasSpokenWelcome = true;
+      handleVoiceTranscript(q);
+    });
+  });
+
+  async function loadLiveSqlStats() {
+    const pulsePill = document.getElementById("sqlPulsePill");
+    const pulseText = document.getElementById("sqlPulseText");
+    if (!window.MEDORA_SB || !MEDORA_SB.isConfigured()) {
+      if (pulseText) pulseText.textContent = "Supabase Setup Needed";
+      return;
+    }
+    try {
+      const sb = MEDORA_SB.client;
+      const [patRes, docRes] = await Promise.all([
+        sb.from("patients").select("id", { count: "exact", head: true }),
+        sb.from("doctors").select("id", { count: "exact", head: true })
+      ]);
+      if (pulsePill) pulsePill.classList.add("online");
+      if (pulseText) pulseText.textContent = "Supabase Connected";
+      const setTxt = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = String(val ?? "0");
+      };
+      setTxt("statPatients", patRes.count ?? 0);
+      setTxt("statWaiting", 0);
+      setTxt("statAppts", 0);
+      setTxt("statDoctors", docRes.count ?? 0);
+    } catch (e) {
+      if (pulseText) pulseText.textContent = "Supabase Offline";
+    }
+  }
+  loadLiveSqlStats();
+
+  // Unlock welcome speech on first user gesture if browser blocks autoplay on load
+  const unlockOnFirstGesture = (e) => {
+    if (hasSpokenWelcome) return;
+    if (e.target.closest("#patientBtn, #doctorBtn, #emergencyBtn, .lang-pill, #voiceGuideBtn, #voiceMicBtn, #voiceAskForm")) {
+      return;
+    }
+    hasSpokenWelcome = true;
+    speakGuide(currentData.voiceWelcome, currentLang, true);
+  };
+  document.addEventListener("pointerdown", unlockOnFirstGesture, { once: true });
+
+  // Initialize language and attempt automatic Google Assistant welcome
+  applyLanguage(currentLang, false).then(() => {
+    setTimeout(() => {
+      if (!hasSpokenWelcome && "speechSynthesis" in window) {
+        speakGuide(currentData.voiceWelcome, currentLang, true);
+      }
+    }, 550);
+  });
 })();

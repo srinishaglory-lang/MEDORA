@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emergency SOS | MEDORA Clinical AI</title>
+<title>Emergency SOS | MEDORA · Google Assistant</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ef4444'/%3E%3Cstop offset='1' stop-color='%23e11d48'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,13 +31,13 @@
       </svg>
       <div class="brand-text">
         <span class="brand-name">MED<span>ORA</span></span>
-        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; Google Assistant</span>
       </div>
     </a>
 
     <nav class="main-nav" aria-label="Primary navigation">
       <a class="nav-link" href="index.html" id="navHome">Home</a>
-      <a class="nav-link" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link" href="patient.html" id="navPatient">Patient Portal</a>
       <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
       <a class="nav-link active" href="emergency.html" id="navEmergency">Emergency</a>
     </nav>
@@ -165,7 +165,9 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="ai-core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="google-assistant.js"></script>
 <script src="emergency.js"></script>
 </body>
 </html>

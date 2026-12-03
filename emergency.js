@@ -42,7 +42,7 @@
 
   function applyEmgLang(code, talk = false) {
     const lang = EMG_TEXT[code] ? code : "en";
-    MEDORA_AI.applySharedHeader(lang);
+    MEDORA_GA.applySharedHeader(lang);
     const t = EMG_TEXT[lang];
     Object.keys(t).forEach((id) => {
       const el = document.getElementById(id);
@@ -51,7 +51,7 @@
     if (drawerHandle) drawerHandle.setLanguage(lang, talk);
   }
 
-  drawerHandle = MEDORA_AI.mountFloatingAssistant((lang, talk) => applyEmgLang(lang, talk));
+  drawerHandle = MEDORA_GA.mountFloatingAssistant((lang, talk) => applyEmgLang(lang, talk));
 
   document.querySelectorAll(".lang").forEach((btn) => {
     btn.addEventListener("click", () => applyEmgLang(btn.dataset.lang, true));
@@ -60,7 +60,7 @@
   // Voice-guided first aid buttons
   document.querySelectorAll(".speak-aid").forEach((btn) => {
     btn.addEventListener("click", () => {
-      MEDORA_AI.speakText(btn.dataset.aid, MEDORA_AI.getLang());
+      MEDORA_GA.speakText(btn.dataset.aid, MEDORA_GA.getLang());
     });
   });
 
@@ -76,6 +76,14 @@
       (p) => {
         const link = `https://www.google.com/maps?q=${p.coords.latitude},${p.coords.longitude}`;
         out.innerHTML = `Location link: <a href="${link}" target="_blank" rel="noopener">${link}</a>`;
+        if (window.MEDORA_SB && MEDORA_SB.isConfigured()) {
+          MEDORA_SB.client.from("emergency_logs").insert({
+            id: `SOS-${String(Date.now()).slice(-5)}`,
+            latitude: p.coords.latitude,
+            longitude: p.coords.longitude,
+            maps_url: link
+          }).then(() => {}).catch(() => {});
+        }
         if (navigator.share) {
           navigator.share({ title: "Emergency Location", text: "I need emergency help. My location:", url: link }).catch(() => {});
         } else if (navigator.clipboard) {
@@ -91,5 +99,5 @@
     );
   });
 
-  applyEmgLang(MEDORA_AI.getLang(), false);
+  applyEmgLang(MEDORA_GA.getLang(), false);
 })();

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Doctor Portal | MEDORA Clinical AI</title>
+<title>Doctor Portal | MEDORA · Google Assistant</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ea5e9'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,13 +31,13 @@
       </svg>
       <div class="brand-text">
         <span class="brand-name">MED<span>ORA</span></span>
-        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; Google Assistant</span>
       </div>
     </a>
 
     <nav class="main-nav" aria-label="Primary navigation">
       <a class="nav-link" href="index.html" id="navHome">Home</a>
-      <a class="nav-link" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link" href="patient.html" id="navPatient">Patient Portal</a>
       <a class="nav-link active" href="doctor.html" id="navDoctor">Doctor Portal</a>
       <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
     </nav>
@@ -56,78 +56,183 @@
 </div>
 
 <main class="dash-container">
-  <div class="dash-hero">
-    <div>
-      <h1 id="dTitle">Clinician Triage &amp; AI Copilot</h1>
-      <p id="dSub">Prioritized patient queue, vitals alerts, AI-assisted SOAP documentation, and clinic schedule.</p>
-    </div>
-    <button type="button" class="pill primary-pill" id="openDrawerBtn">Open AI Clinical Copilot</button>
-  </div>
-
-  <!-- Clinical KPIs -->
-  <section class="stats-row" aria-label="Clinic metrics">
-    <div class="stat-card">
-      <div class="stat-label">Waiting Triage</div>
-      <div class="stat-val" id="queueWaitingCount">4</div>
-      <div class="stat-sub">1 High Priority</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-label">Consults Completed</div>
-      <div class="stat-val" id="queueDoneCount">12</div>
-      <div class="stat-sub">Avg 11 min / visit</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-label">AI SOAP Drafts</div>
-      <div class="stat-val">100%</div>
-      <div class="stat-sub">Auto-structured notes</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-label">On-Call Status</div>
-      <div class="stat-val" style="color: var(--teal); font-size: 1.25rem;">Active Shift</div>
-      <div class="stat-sub">General Medicine &amp; Triage</div>
-    </div>
-  </section>
-
-  <div class="dash-grid">
-    <!-- Left: Patient Triage Queue -->
-    <div class="panel-card">
-      <div class="panel-head">
-        <h2>Live Patient Triage Queue</h2>
-        <div class="lang-switch" role="group" aria-label="Priority filter">
-          <button type="button" class="lang active" data-filter="all">All</button>
-          <button type="button" class="lang" data-filter="high">Urgent</button>
-          <button type="button" class="lang" data-filter="medium">Moderate</button>
-        </div>
-      </div>
-      <div class="item-list" id="triageQueueList"></div>
-    </div>
-
-    <!-- Right: Selected Patient Brief + AI SOAP Note Generator -->
-    <div class="panel-card">
-      <div class="panel-head">
-        <h2>AI Clinical Scribe &amp; SOAP Note</h2>
-        <span class="badge info" id="selectedPriorityBadge">Select Patient</span>
+  <!-- Doctor Login ID Gate -->
+  <section class="doc-login-wrap" id="doctorLoginSection" aria-label="Doctor Login">
+    <div class="doc-login-card">
+      <div class="doc-login-head">
+        <span class="badge info" id="docLoginBadge">Clinician Verification</span>
+        <h1 id="docLoginTitle">Doctor Portal Sign In</h1>
+        <p id="docLoginSub">Enter your Doctor Email / Login ID and password, or register a new clinician account.</p>
       </div>
 
-      <div id="patientChartMeta" style="margin-bottom: 14px; font-size: 0.88rem; color: var(--muted);">
-        Click any patient in the queue to load their vitals, AI triage summary, and generate a SOAP note.
+      <div class="auth-mode-tabs" role="tablist">
+        <button type="button" class="tab-btn active" id="showDoctorLoginBtn" role="tab" aria-selected="true">Doctor Login</button>
+        <button type="button" class="tab-btn" id="showDoctorRegBtn" role="tab" aria-selected="false">New Registration</button>
       </div>
 
-      <form id="soapForm">
+      <form id="doctorLoginForm">
         <div class="field">
-          <label for="soapFindings">Clinician Exam / Additional Observations</label>
-          <textarea id="soapFindings" placeholder="e.g., Clear lungs bilaterally, pharynx mildly erythematous, no lymphadenopathy..."></textarea>
+          <label for="docLoginId" id="docLoginIdLabel">Doctor Email or Login ID</label>
+          <input type="text" id="docLoginId" autocomplete="username" placeholder="e.g., doctor@medora.ai or DR-101" required>
         </div>
-        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px;">
-          <button type="submit" class="pill primary-pill">Generate AI SOAP Note</button>
-          <button type="button" class="pill" id="markReviewedBtn">Mark Consult Complete</button>
+        <div class="field">
+          <label for="docPasscode" id="docPasscodeLabel">Password</label>
+          <input type="password" id="docPasscode" autocomplete="current-password" placeholder="Enter your password" required>
+        </div>
+        <p class="doc-login-error" id="docLoginError" role="alert"></p>
+        <p class="doc-login-error" id="docLoginSuccess" style="color:var(--teal);" role="status"></p>
+        <div class="doc-login-actions">
+          <button type="submit" class="pill primary-pill" id="docLoginSubmit">Sign In to Doctor Portal</button>
+          <button type="button" class="pill" id="fillDemoDocBtn">Use Demo ID (DR-101)</button>
         </div>
       </form>
 
-      <div class="soap-box" id="soapOutput">SOAP note draft will appear here.</div>
-      <div class="msg-actions" style="margin-top:12px;">
-        <button type="button" class="pill" id="copySoapBtn">Copy SOAP Note</button>
-        <span id="copyConfirm" style="font-size:0.8rem;color:var(--teal);font-weight:700;align-self:center;"></span>
+      <form id="doctorRegisterForm" hidden>
+        <div class="field">
+          <label for="docRegName">Full Name</label>
+          <input type="text" id="docRegName" placeholder="e.g., Dr. A. Kavitha" required>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="docRegEmail">Email Address</label>
+            <input type="email" id="docRegEmail" placeholder="doctor@medora.ai" required>
+          </div>
+          <div class="field">
+            <label for="docRegPhone">Phone Number</label>
+            <input type="tel" id="docRegPhone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="docRegSpecialty">Specialty</label>
+            <input type="text" id="docRegSpecialty" placeholder="General Medicine" value="General Medicine" required>
+          </div>
+          <div class="field">
+            <label for="docRegPassword">Password (min 6 chars)</label>
+            <input type="password" id="docRegPassword" minlength="6" autocomplete="new-password" placeholder="Minimum 6 characters" required>
+          </div>
+        </div>
+        <p class="doc-login-error" id="docRegError" role="alert"></p>
+        <p class="doc-login-error" id="docRegSuccess" style="color:var(--teal);" role="status"></p>
+        <div class="doc-login-actions">
+          <button type="submit" class="pill primary-pill" id="docRegSubmit">Register &amp; Open Portal</button>
+        </div>
+      </form>
+
+      <div class="doc-demo-box">
+        <strong>Demo Doctor Login IDs:</strong>
+        <span><code>DR-101</code> / <code>medora123</code> (Dr. A. Kavitha)</span>
+        <span><code>DR-102</code> / <code>cardio123</code> (Dr. R. Menon)</span>
+        <span><code>DR-103</code> / <code>pedia123</code> (Dr. S. Priya)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Authenticated Doctor Dashboard -->
+  <div id="doctorDashboardSection" hidden>
+    <div class="dash-hero">
+      <div>
+        <div class="doc-session-bar">
+          <span class="badge low" id="loggedDoctorBadge">Signed In</span>
+        </div>
+        <h1 id="dTitle">Clinician Triage &amp; Google Assistant</h1>
+        <p id="dSub">Prioritized patient queue, vitals alerts, SOAP documentation, and Google Assistant voice support.</p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+        <button type="button" class="pill primary-pill" id="openDrawerBtn">Open Google Assistant</button>
+        <button type="button" class="pill" id="docLogoutBtn">Sign Out</button>
+      </div>
+    </div>
+
+    <!-- Clinical KPIs -->
+    <section class="stats-row" aria-label="Clinic metrics">
+      <div class="stat-card">
+        <div class="stat-label">Waiting Triage</div>
+        <div class="stat-val" id="queueWaitingCount">4</div>
+        <div class="stat-sub">1 High Priority</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Consults Completed</div>
+        <div class="stat-val" id="queueDoneCount">12</div>
+        <div class="stat-sub">Avg 11 min / visit</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">SOAP Drafts</div>
+        <div class="stat-val">100%</div>
+        <div class="stat-sub">Auto-structured notes</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">On-Call Status</div>
+        <div class="stat-val" style="color: var(--teal); font-size: 1.25rem;" id="docOnCallSpec">Active Shift</div>
+        <div class="stat-sub" id="docOnCallSub">General Medicine &amp; Triage</div>
+      </div>
+    </section>
+
+    <div class="dash-grid">
+      <!-- Left: Patient Triage Queue -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Live Patient Triage Queue</h2>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <div class="lang-switch" role="group" aria-label="Priority filter">
+              <button type="button" class="lang active" data-filter="all">All</button>
+              <button type="button" class="lang" data-filter="high">Urgent</button>
+              <button type="button" class="lang" data-filter="medium">Moderate</button>
+              <button type="button" class="lang" data-filter="low">Routine</button>
+            </div>
+            <button type="button" class="pill" id="refreshQueueBtn" title="Refresh live SQLite queue">↻ Refresh</button>
+          </div>
+        </div>
+        <div class="item-list" id="triageQueueList"></div>
+      </div>
+
+      <!-- Right: Selected Patient Brief + SOAP Note Generator -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Clinical Scribe &amp; SOAP Note</h2>
+          <span class="badge info" id="selectedPriorityBadge">Select Patient</span>
+        </div>
+
+        <div id="patientChartMeta" style="margin-bottom: 14px; font-size: 0.88rem; color: var(--muted);">
+          Click any patient in the queue to load their vitals, triage summary, and generate a SOAP note.
+        </div>
+
+        <form id="soapForm">
+          <div class="field">
+            <label for="soapFindings">Clinician Exam / Additional Observations</label>
+            <textarea id="soapFindings" placeholder="e.g., Clear lungs bilaterally, pharynx mildly erythematous, no lymphadenopathy..."></textarea>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px;">
+            <button type="submit" class="pill primary-pill">Generate SOAP Note</button>
+            <button type="button" class="pill" id="markReviewedBtn">Mark Consult Complete</button>
+          </div>
+        </form>
+
+        <div class="soap-box" id="soapOutput">SOAP note draft will appear here.</div>
+        <div class="msg-actions" style="margin-top:12px;">
+          <button type="button" class="pill" id="copySoapBtn">Copy SOAP Note</button>
+          <span id="copyConfirm" style="font-size:0.8rem;color:var(--teal);font-weight:700;align-self:center;"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-grid" style="margin-top: 22px;">
+      <!-- Live Patient Appointments (SQLite) -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Patient Appointments (SQLite)</h2>
+          <span class="badge info" id="docApptCount">0</span>
+        </div>
+        <div class="item-list" id="docApptsList"></div>
+      </div>
+
+      <!-- Live Emergency SOS Alerts (SQLite) -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Emergency SOS Alerts</h2>
+          <span class="badge high" id="docSosCount">0</span>
+        </div>
+        <div class="item-list" id="docSosList"></div>
       </div>
     </div>
   </div>
@@ -138,7 +243,9 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="ai-core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="google-assistant.js"></script>
 <script src="doctor.js"></script>
 </body>
 </html>

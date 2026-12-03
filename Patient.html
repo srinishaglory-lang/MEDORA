@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Patient Portal | MEDORA Clinical AI</title>
+<title>Patient Portal | MEDORA · Google Assistant</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ea5e9'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,13 +31,13 @@
       </svg>
       <div class="brand-text">
         <span class="brand-name">MED<span>ORA</span></span>
-        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; Google Assistant</span>
       </div>
     </a>
 
     <nav class="main-nav" aria-label="Primary navigation">
       <a class="nav-link" href="index.html" id="navHome">Home</a>
-      <a class="nav-link active" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link active" href="patient.html" id="navPatient">Patient Portal</a>
       <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
       <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
     </nav>
@@ -56,33 +56,137 @@
 </div>
 
 <main class="dash-container">
+  <!-- Patient Login & Registration Gate -->
+  <section class="doc-login-wrap" id="patientAuthSection" aria-label="Patient Authentication">
+    <div class="doc-login-card pat-auth-card">
+      <div class="doc-login-head">
+        <span class="badge info" id="patAuthBadge">Patient Access</span>
+        <h1 id="patAuthTitle">Patient Sign In &amp; Registration</h1>
+        <p id="patAuthSub">Sign in with your Patient ID / Email or register a new patient account to manage symptoms, appointments, and records.</p>
+      </div>
+
+      <div class="auth-mode-tabs" role="tablist">
+        <button type="button" class="tab-btn active" id="showPatientLoginBtn" role="tab" aria-selected="true">Patient Login</button>
+        <button type="button" class="tab-btn" id="showPatientRegBtn" role="tab" aria-selected="false">New Registration</button>
+      </div>
+
+      <!-- Patient Login Form -->
+      <form id="patientLoginForm">
+        <div class="field">
+          <label for="patLoginIdentifier" id="patLoginIdLabel">Email or Patient ID</label>
+          <input type="text" id="patLoginIdentifier" autocomplete="username" placeholder="e.g., aarav@medora.ai or PT-1001" required>
+        </div>
+        <div class="field">
+          <label for="patLoginPassword" id="patLoginPassLabel">Password</label>
+          <input type="password" id="patLoginPassword" autocomplete="current-password" placeholder="Enter your password" required>
+        </div>
+        <p class="doc-login-error" id="patLoginError" role="alert"></p>
+        <p class="doc-login-error" id="patLoginSuccess" style="color:var(--teal);" role="status"></p>
+        <div class="doc-login-actions">
+          <button type="submit" class="pill primary-pill" id="patLoginSubmit">Sign In to Patient Portal</button>
+          <button type="button" class="pill" id="fillDemoPatientBtn">Use Demo Patient (PT-1001)</button>
+        </div>
+
+        <div class="doc-demo-box">
+          <strong>Demo Patient Account:</strong>
+          <span><code>PT-1001</code> / <code>aarav@medora.ai</code> · Password: <code>patient123</code></span>
+        </div>
+      </form>
+
+      <!-- Patient Registration Form -->
+      <form id="patientRegisterForm" hidden>
+        <div class="field">
+          <label for="regFullName">Full Name</label>
+          <input type="text" id="regFullName" placeholder="e.g., Priya Natarajan" required>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="regEmail">Email Address</label>
+            <input type="email" id="regEmail" placeholder="priya@example.com" required>
+          </div>
+          <div class="field">
+            <label for="regPhone">Phone Number</label>
+            <input type="tel" id="regPhone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="regAge">Age</label>
+            <input type="number" id="regAge" min="1" max="120" placeholder="28" required>
+          </div>
+          <div class="field">
+            <label for="regGender">Gender</label>
+            <select id="regGender">
+              <option value="Female">Female</option>
+              <option value="Male">Male</option>
+              <option value="Non-binary">Non-binary</option>
+              <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="regBloodGroup">Blood Group</label>
+            <select id="regBloodGroup">
+              <option value="O+">O+</option>
+              <option value="O-">O-</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="regPassword">Create Password (min 6 chars)</label>
+            <input type="password" id="regPassword" minlength="6" autocomplete="new-password" placeholder="Minimum 6 characters" required>
+          </div>
+        </div>
+        <p class="doc-login-error" id="patRegError" role="alert"></p>
+        <p class="doc-login-error" id="patRegSuccess" style="color:var(--teal);" role="status"></p>
+        <div class="doc-login-actions">
+          <button type="submit" class="pill primary-pill" id="patRegSubmit">Register &amp; Open Portal</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Authenticated Patient Dashboard -->
+  <div id="patientDashboardSection" hidden>
   <div class="dash-hero">
     <div>
+      <div class="doc-session-bar">
+        <span class="badge low" id="loggedPatientBadge">Patient Signed In</span>
+      </div>
       <h1 id="pTitle">Patient Care Portal</h1>
-      <p id="pSub">AI symptom triage, appointment booking, medical records, and daily medication tracking.</p>
+      <p id="pSub">Symptom triage, Google Assistant voice help, appointment booking, medical records, and medication tracking.</p>
     </div>
-    <button type="button" class="pill primary-pill" id="openDrawerBtn">Ask MEDORA AI</button>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+      <button type="button" class="pill primary-pill" id="openDrawerBtn">Ask Google Assistant</button>
+      <button type="button" class="pill" id="patientLogoutBtn">Sign Out</button>
+    </div>
   </div>
 
   <!-- Summary KPIs -->
   <section class="stats-row" aria-label="Patient health overview">
     <div class="stat-card">
       <div class="stat-label" id="st1Lbl">Upcoming Visits</div>
-      <div class="stat-val" id="apptCount">1</div>
+      <div class="stat-val" id="apptCount">0</div>
       <div class="stat-sub" id="st1Sub">Confirmed bookings</div>
     </div>
     <div class="stat-card">
       <div class="stat-label" id="st2Lbl">Active Medications</div>
-      <div class="stat-val" id="medCount">3</div>
-      <div class="stat-sub" id="medDoneSub">1 taken today</div>
+      <div class="stat-val" id="medCount">0</div>
+      <div class="stat-sub" id="medDoneSub">0 taken today</div>
     </div>
     <div class="stat-card">
       <div class="stat-label" id="st3Lbl">Medical Records</div>
-      <div class="stat-val">4</div>
+      <div class="stat-val" id="recordsCount">0</div>
       <div class="stat-sub" id="st3Sub">Labs &amp; prescriptions</div>
     </div>
     <div class="stat-card">
-      <div class="stat-label" id="st4Lbl">AI Triage Status</div>
+      <div class="stat-label" id="st4Lbl">Google Assistant</div>
       <div class="stat-val" style="color: var(--teal); font-size: 1.25rem;" id="st4Val">24/7 Ready</div>
       <div class="stat-sub" id="st4Sub">EN · தமிழ் · हिन्दी</div>
     </div>
@@ -90,18 +194,18 @@
 
   <!-- Interactive Tabs -->
   <div class="dash-tabs" role="tablist">
-    <button type="button" class="tab-btn active" data-tab="triage" id="tabTriage">AI Symptom Checker</button>
+    <button type="button" class="tab-btn active" data-tab="triage" id="tabTriage">Symptom Checker</button>
     <button type="button" class="tab-btn" data-tab="appointments" id="tabAppts">Book Appointment</button>
     <button type="button" class="tab-btn" data-tab="records" id="tabRecords">Medical Records</button>
     <button type="button" class="tab-btn" data-tab="reminders" id="tabReminders">Medicine Reminders</button>
   </div>
 
-  <!-- Tab 1: AI Symptom Checker -->
+  <!-- Tab 1: Symptom Checker -->
   <section class="tab-panel active" id="panel-triage">
     <div class="dash-grid">
       <div class="panel-card">
         <div class="panel-head">
-          <h2 id="scFormTitle">Structured AI Symptom Check</h2>
+          <h2 id="scFormTitle">Structured Symptom Check</h2>
           <span class="badge info" id="scBadge">Instant Triage</span>
         </div>
         <form id="symptomCheckForm">
@@ -145,23 +249,39 @@
               </select>
             </div>
           </div>
-          <div class="field">
-            <label for="scNotes">Additional Details (Optional)</label>
-            <textarea id="scNotes" placeholder="e.g., Temp 101°F, mild body ache, no allergies..."></textarea>
+          <div class="field-grid">
+            <div class="field">
+              <label for="scCondition">Pre-existing Condition</label>
+              <select id="scCondition">
+                <option value="none">None</option>
+                <option value="heart disease">Heart Disease</option>
+                <option value="diabetes">Diabetes</option>
+                <option value="asthma">Asthma</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="scExactAge">Age</label>
+              <input type="number" id="scExactAge" min="1" max="120" value="35" placeholder="35">
+            </div>
           </div>
-          <button type="submit" class="pill primary-pill">Run AI Triage Assessment</button>
+          <div class="field">
+            <label for="scNotes">Symptom Message / Additional Details</label>
+            <textarea id="scNotes" placeholder="e.g., I am having shortness of breath when walking around..."></textarea>
+          </div>
+          <button type="submit" class="pill primary-pill">Run Triage Assessment</button>
         </form>
       </div>
 
       <div class="panel-card">
         <div class="panel-head">
-          <h2>AI Assessment Output</h2>
+          <h2>Assessment Output</h2>
           <span class="badge low" id="scResultBadge">Ready</span>
         </div>
-        <div id="scOutput" class="soap-box">Select your symptoms on the left and click "Run AI Triage Assessment" to receive personalized urgency guidance, self-care steps, and red-flag checks.</div>
+        <div id="scOutput" class="soap-box">Select your symptoms on the left and click "Run Triage Assessment" to receive personalized urgency guidance, self-care steps, and red-flag checks.</div>
         <div class="msg-actions" style="margin-top: 14px;">
           <button type="button" class="pill" id="scVoiceBtn">Read Result Aloud</button>
-          <button type="button" class="pill" id="scSendToChatBtn">Continue in AI Chat</button>
+          <button type="button" class="pill" id="scSendToChatBtn">Ask Google Assistant</button>
+          <button type="button" class="pill primary-pill" id="scBookDocBtn">Book Doctor Visit</button>
         </div>
       </div>
     </div>
@@ -233,36 +353,7 @@
         <h2>Recent Medical Records &amp; Lab Reports</h2>
         <span class="badge info">Verified Summary</span>
       </div>
-      <div class="item-list">
-        <div class="item-row">
-          <div class="item-main">
-            <strong>Complete Blood Count (CBC) &amp; CRP Panel</strong>
-            <span>Ordered by Dr. A. Kavitha · 18 Nov 2026 · Hemoglobin 13.8 g/dL, WBC Normal</span>
-          </div>
-          <span class="badge low">Normal</span>
-        </div>
-        <div class="item-row">
-          <div class="item-main">
-            <strong>Lipid &amp; HbA1c Metabolic Check</strong>
-            <span>Ordered by Dr. R. Menon · 02 Nov 2026 · HbA1c 5.6%, LDL 98 mg/dL</span>
-          </div>
-          <span class="badge low">Optimal</span>
-        </div>
-        <div class="item-row">
-          <div class="item-main">
-            <strong>Active Prescription: Seasonal Allergic Rhinitis</strong>
-            <span>Cetirizine 10mg (Bedtime) · Montelukast 10mg · Saline Nasal Spray</span>
-          </div>
-          <span class="badge info">Active Rx</span>
-        </div>
-        <div class="item-row">
-          <div class="item-main">
-            <strong>Chest X-Ray (PA View)</strong>
-            <span>Radiology Dept · 14 Sep 2026 · Clear lung fields, normal cardiac silhouette</span>
-          </div>
-          <span class="badge low">Cleared</span>
-        </div>
-      </div>
+      <div class="item-list" id="recordsList"></div>
     </div>
   </section>
 
@@ -294,6 +385,7 @@
       </div>
     </div>
   </section>
+  </div>
 </main>
 
 <svg class="heartbeat" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
@@ -301,7 +393,9 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="ai-core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="google-assistant.js"></script>
 <script src="patient.js"></script>
 </body>
 </html>

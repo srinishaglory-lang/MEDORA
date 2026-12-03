@@ -1,0 +1,1201 @@
+message,condition,age,label
+Slight whistling sound when I breathe out fast,none,59,ROUTINE
+"Hi doctor, both my ankles look puffy and swollen What should I do?",diabetes,82,URGENT
+"For the past few hours, minor headache after a long day at work",heart disease,47,ROUTINE
+Help: slight sinus pressure and scratchy throat,none,23,SELF-CARE
+I am having shortness of breath when walking around,none,65,ROUTINE
+"My daily controller inhaler is almost empty, need a refill What should I do?",asthma,37,ROUTINE
+"Hi doctor, noticing fluid retention and swelling in my lower legs What should I do?",diabetes,53,URGENT
+"Hi doctor, slight whistling sound when I breathe out fast Please advise.",diabetes,41,ROUTINE
+Blood pressure spiked to 165/98 with mild headache Please advise.,heart disease,59,URGENT
+I have a mild dry cough for two days,diabetes,78,ROUTINE
+I have a mild dry cough for two days,asthma,13,URGENT
+"For the past few hours, i have a mild dry cough for two days",none,51,SELF-CARE
+Help: i feel very thirsty and fatigued today Please advise.,heart disease,69,ROUTINE
+"Since yesterday, feeling queasy with mild abdominal cramps Should I come in?",heart disease,62,URGENT
+"Hi doctor, mild sore muscles after walking a little longer than usual Should I come in?",heart disease,51,SELF-CARE
+Help: blood pressure spiked to 165/98 with mild headache Please advise.,heart disease,74,URGENT
+"Hello, nausea and stomach upset after eating What should I do?",none,36,SELF-CARE
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out Should I come in?",heart disease,47,EMERGENCY
+"Hi doctor, severe asthma attack, cannot speak full sentences, inhaler not working Should I come in?",asthma,42,EMERGENCY
+"Feeling clammy, weak, and nauseous",heart disease,84,EMERGENCY
+"Since yesterday, feeling unusually fatigued, shaky, and sweaty Please advise.",heart disease,48,EMERGENCY
+Chest feels a bit winded after climbing stairs What should I do?,diabetes,77,ROUTINE
+"Help: mild runny nose and scratchy throat, no fever",none,50,SELF-CARE
+"Hello, been coughing off and on for a couple of days",heart disease,85,URGENT
+"Hi doctor, been coughing off and on for a couple of days",heart disease,63,URGENT
+"For the past few hours, chest feels a bit winded after climbing stairs Please advise.",none,63,ROUTINE
+"Severe asthma attack, cannot speak full sentences, inhaler not working Please advise.",asthma,23,EMERGENCY
+"Hello, feeling unusually tired, shaky, and sweaty What should I do?",heart disease,52,EMERGENCY
+Fever of 101.8 F with yellow sputum and worsening wheeze,asthma,44,URGENT
+"Hi doctor, mild indigestion and upper stomach discomfort",diabetes,79,URGENT
+"Hi doctor, waking up at night wheezing and needing rescue inhaler 3 times a day",asthma,46,URGENT
+"Feeling unusually tired, shaky, and sweaty",none,32,ROUTINE
+"Hi doctor, blood pressure spiked to 165/98 with mild headache",heart disease,46,URGENT
+Help: slight sinus pressure and scratchy throat Please advise.,diabetes,69,ROUTINE
+Feeling queasy with mild abdominal cramps Should I come in?,none,55,SELF-CARE
+"Since yesterday, chest feels a bit winded after climbing stairs Please advise.",asthma,64,URGENT
+Mild headache and runny nose since yesterday,diabetes,34,ROUTINE
+Time for my quarterly HbA1c blood test and foot exam,diabetes,79,ROUTINE
+"Since yesterday, painful burning urination with lower back ache and fever Should I come in?",none,50,URGENT
+"Hi doctor, swelling in my ankles and feet over the last two days Should I come in?",heart disease,82,URGENT
+Help: painful burning urination with lower back ache and fever,none,32,URGENT
+"Hello, feeling queasy with mild abdominal cramps Should I come in?",diabetes,74,URGENT
+"Hi doctor, chest feels a bit winded after climbing stairs Please advise.",heart disease,65,URGENT
+"Since yesterday, mild headache and runny nose since yesterday",diabetes,62,ROUTINE
+Minor headache after a long day at work,none,71,SELF-CARE
+Feeling dizzy and lightheaded since this morning,none,18,SELF-CARE
+"Since yesterday, scheduling my routine 6-month cardiology follow-up Please advise.",heart disease,71,ROUTINE
+"For the past few hours, mild palpitations for the past 3 days without upper chest pain What should I do?",heart disease,77,URGENT
+Help: throat swelling and trouble breathing after eating peanuts Should I come in?,none,43,EMERGENCY
+"For the past few hours, low energy and frequent urination since yesterday What should I do?",asthma,54,SELF-CARE
+Help: i am having trouble breathing when walking around Should I come in?,heart disease,65,EMERGENCY
+Help: mild dry skin on my hands this winter,diabetes,36,SELF-CARE
+"Since yesterday, mild indigestion and upper stomach discomfort What should I do?",heart disease,61,URGENT
+"Hello, i am having shortness of breath when walking around",asthma,48,URGENT
+"For the past few hours, blood sugar is 42 mg/dL, shaking and confused",diabetes,55,EMERGENCY
+"Hi doctor, exhausted and needing to drink water constantly",heart disease,47,ROUTINE
+"Hello, both my ankles look puffy and swollen Please advise.",none,34,ROUTINE
+Help: slight tension headache after staring at a screen all day Should I come in?,none,71,SELF-CARE
+Help: lips look bluish and gasping for air after 4 puffs of albuterol Should I come in?,asthma,56,EMERGENCY
+Help: sudden severe chest pain and sweating for 15 minutes Should I come in?,none,57,EMERGENCY
+"For the past few hours, mild lower back stiffness after sitting at a desk all week Please advise.",none,55,ROUTINE
+"Hi doctor, looking for low-glycemic breakfast ideas Please advise.",diabetes,43,SELF-CARE
+"Hi doctor, heart racing over 140 bpm and feeling like I will pass out",heart disease,62,EMERGENCY
+Need a 90-day refill for my aspirin and statin,heart disease,70,ROUTINE
+"For the past few hours, sudden dizziness and feeling faint for the past hour Should I come in?",heart disease,49,EMERGENCY
+Sudden dizziness and feeling faint for the past hour,heart disease,75,EMERGENCY
+Help: feeling queasy with mild abdominal cramps Should I come in?,none,22,SELF-CARE
+"Feeling unusually tired, shaky, and sweaty",asthma,61,URGENT
+Mild headache and runny nose since yesterday What should I do?,asthma,53,ROUTINE
+"For the past few hours, feeling dizzy and lightheaded since this morning",heart disease,60,EMERGENCY
+I am having shortness of breath when walking around,asthma,14,URGENT
+"Since yesterday, woke up gasping for air when lying flat on my back What should I do?",heart disease,76,EMERGENCY
+"Since yesterday, mild runny nose and scratchy throat, no fever",none,19,SELF-CARE
+Heart racing over 140 bpm and feeling like I will pass out,heart disease,83,EMERGENCY
+"For the past few hours, mild lower back stiffness after sitting at a desk all week",none,38,ROUTINE
+Mild lower back stiffness after sitting at a desk all week Should I come in?,none,60,ROUTINE
+"Hello, fever of 101.8 F with yellow sputum and worsening wheeze Please advise.",asthma,11,URGENT
+Can I take vitamin D with my blood pressure pills? Should I come in?,heart disease,56,SELF-CARE
+Mild indigestion and upper stomach discomfort Should I come in?,heart disease,86,URGENT
+Help: mild indigestion and upper stomach discomfort What should I do?,diabetes,36,URGENT
+Help: feeling short of breath and winded easily today,none,24,ROUTINE
+Help: chest feels constricted when I take a deep breath Should I come in?,asthma,11,URGENT
+Need a prescription refill for metformin 500mg What should I do?,diabetes,47,ROUTINE
+"For the past few hours, having trouble catching my breath since this morning Should I come in?",none,28,ROUTINE
+"Help: severe asthma attack, cannot speak full sentences, inhaler not working Should I come in?",asthma,21,EMERGENCY
+Help: slight whistling sound when I breathe out fast Should I come in?,diabetes,33,ROUTINE
+Help: sudden severe chest pain and sweating for 15 minutes What should I do?,none,71,EMERGENCY
+"Since yesterday, room feels like it is spinning and I feel weak",none,36,SELF-CARE
+"For the past few hours, both my ankles look puffy and swollen",none,45,ROUTINE
+"Hello, i am having difficulty breathing when walking around What should I do?",none,47,ROUTINE
+Slight tension headache after staring at a screen all day,none,19,SELF-CARE
+Nausea and stomach upset after eating,none,70,SELF-CARE
+"For the past few hours, my daily controller inhaler is almost empty, need a refill",asthma,9,ROUTINE
+Help: crushing chest pain radiating to my left arm and jaw,heart disease,79,EMERGENCY
+"Hello, blood sugar is 42 mg/dL, shaking and confused",diabetes,70,EMERGENCY
+"Hi doctor, crushing chest pain radiating to my left arm and jaw",heart disease,68,EMERGENCY
+"Hello, chest feels constricted when I take a deep breath What should I do?",diabetes,39,URGENT
+"Hello, feeling clammy, weak, and nauseous",asthma,33,URGENT
+I feel very thirsty and fatigued today,diabetes,79,URGENT
+Help: my chest feels tight and uncomfortable What should I do?,none,30,ROUTINE
+"Feeling unusually tired, shaky, and sweaty",diabetes,29,EMERGENCY
+Noticeable cough especially at night,heart disease,68,URGENT
+"Help: severe asthma attack, cannot speak full sentences, inhaler not working",asthma,15,EMERGENCY
+Persistent vomiting and unable to keep water down since yesterday,none,61,URGENT
+"Since yesterday, red swollen sore on my foot that has been draining for 3 days What should I do?",diabetes,27,URGENT
+Help: waking up at night wheezing and needing rescue inhaler 3 times a day What should I do?,asthma,15,URGENT
+"Hello, minor headache after a long day at work",heart disease,44,ROUTINE
+"Hello, checking if saline nasal spray is okay for mild congestion Should I come in?",asthma,64,SELF-CARE
+"For the past few hours, low energy and frequent urination since yesterday",heart disease,72,ROUTINE
+"Hi doctor, checking if saline nasal spray is okay for mild congestion What should I do?",asthma,68,SELF-CARE
+"For the past few hours, swelling in my ankles and feet over the last two days What should I do?",none,21,ROUTINE
+Exhausted and needing to drink water constantly,heart disease,85,ROUTINE
+Help: mild lower back stiffness after sitting at a desk all week Please advise.,none,28,ROUTINE
+Help: red swollen sore on my foot that has been draining for 3 days What should I do?,diabetes,75,URGENT
+"For the past few hours, mild wheezing when exercising outdoors",diabetes,57,ROUTINE
+"Since yesterday, looking for low-glycemic breakfast ideas What should I do?",diabetes,60,SELF-CARE
+"Since yesterday, blood glucose over 450 mg/dL with vomiting and fruity breath Should I come in?",diabetes,41,EMERGENCY
+Help: minor headache after a long day at work Should I come in?,diabetes,41,ROUTINE
+Help: having trouble catching my breath since this morning,asthma,29,URGENT
+"For the past few hours, scheduling my routine 6-month cardiology follow-up What should I do?",heart disease,70,ROUTINE
+"Hello, looking to schedule my annual physical exam and blood work Should I come in?",none,29,ROUTINE
+"For the past few hours, severe asthma attack, cannot speak full sentences, inhaler not working",asthma,7,EMERGENCY
+"Since yesterday, can I take vitamin D with my blood pressure pills?",heart disease,65,SELF-CARE
+Mild wheezing when exercising outdoors Please advise.,none,19,ROUTINE
+"Hi doctor, exhausted and needing to drink water constantly",none,63,SELF-CARE
+"For the past few hours, mild lower back stiffness after sitting at a desk all week",none,18,ROUTINE
+"Since yesterday, need a 90-day refill for my aspirin and statin Should I come in?",heart disease,64,ROUTINE
+Help: i feel very lightheaded and unsteady on my feet Should I come in?,heart disease,70,EMERGENCY
+I have a mild dry cough for two days,heart disease,66,URGENT
+Help: heart racing over 140 bpm and feeling like I will pass out Please advise.,heart disease,63,EMERGENCY
+Help: low energy and frequent urination since yesterday,none,43,SELF-CARE
+Help: persistent vomiting and unable to keep water down since yesterday,none,67,URGENT
+"For the past few hours, feeling unusually tired, shaky, and sweaty What should I do?",none,67,ROUTINE
+"For the past few hours, persistent dry cough since yesterday Please advise.",asthma,44,URGENT
+"For the past few hours, mild headache and runny nose since yesterday Please advise.",asthma,8,ROUTINE
+Mild headache and runny nose since yesterday,diabetes,64,ROUTINE
+"Hello, scheduling my routine 6-month cardiology follow-up",heart disease,62,ROUTINE
+Been coughing off and on for a couple of days,heart disease,73,URGENT
+"Hi doctor, noticing fluid retention and swelling in my lower legs",diabetes,38,URGENT
+"Since yesterday, checking if saline nasal spray is okay for slight congestion Please advise.",asthma,51,SELF-CARE
+Low energy and frequent urination since yesterday,heart disease,54,ROUTINE
+"Hi doctor, slight whistling sound when I breathe out fast What should I do?",none,38,ROUTINE
+"Hi doctor, chest feels a bit winded after climbing stairs Please advise.",asthma,7,URGENT
+"Help: unable to stay awake after taking insulin, sugar is 48 Please advise.",diabetes,82,EMERGENCY
+High fever of 102.8 F with chills and severe sore throat for 3 days,none,45,URGENT
+Help: fasting blood sugar stayed around 270 mg/dL for 4 days,diabetes,31,URGENT
+"Help: small paper cut and mild soreness, wondering about bandaging",none,64,SELF-CARE
+"Hello, routine prescription renewal for seasonal allergy tablets",none,43,ROUTINE
+"For the past few hours, been coughing off and on for a couple of days What should I do?",asthma,29,URGENT
+"Hello, been coughing off and on for a couple of days",asthma,44,URGENT
+Help: persistent dry cough since yesterday,none,69,SELF-CARE
+"Since yesterday, i feel very thirsty and fatigued today",none,47,SELF-CARE
+I feel very thirsty and fatigued today Should I come in?,none,25,SELF-CARE
+"Hi doctor, feeling queasy with mild abdominal cramps",heart disease,80,URGENT
+"For the past few hours, want to update my asthma action plan before travel",asthma,12,ROUTINE
+Exhausted and needing to drink water constantly,diabetes,31,URGENT
+Persistent vomiting and unable to keep water down since yesterday Please advise.,none,60,URGENT
+"Hi doctor, i feel very thirsty and fatigued today",none,33,SELF-CARE
+Help: feeling queasy with mild abdominal cramps Should I come in?,heart disease,81,URGENT
+Noticing fluid retention and swelling in my lower legs,none,32,ROUTINE
+"For the past few hours, i feel breathless even with light activity Should I come in?",heart disease,46,EMERGENCY
+Exhausted and needing to drink water constantly What should I do?,asthma,45,SELF-CARE
+"Hello, mild headache and runny nose since yesterday",none,43,SELF-CARE
+"Feeling clammy, weak, and nauseous",diabetes,77,EMERGENCY
+"Hello, i have a heavy, tight feeling in my chest",asthma,28,URGENT
+"Hi doctor, unable to stay awake after taking insulin, sugar is 48 Please advise.",diabetes,29,EMERGENCY
+"Small paper cut and mild soreness, wondering about bandaging",none,35,SELF-CARE
+"For the past few hours, feeling queasy with mild abdominal cramps Should I come in?",heart disease,85,URGENT
+"Hi doctor, slight sinus pressure and scratchy throat",heart disease,62,ROUTINE
+"Hi doctor, woke up gasping for air when lying flat on my back",heart disease,76,EMERGENCY
+"For the past few hours, my daily controller inhaler is almost empty, need a refill Please advise.",asthma,43,ROUTINE
+"Hello, noticeable cough especially at night",asthma,52,URGENT
+"Since yesterday, noticeable cough especially at night What should I do?",heart disease,63,URGENT
+"Hello, need a prescription refill for metformin 500mg What should I do?",diabetes,47,ROUTINE
+Exhausted and needing to drink water constantly,none,56,SELF-CARE
+"Since yesterday, fever of 101.8 F with yellow sputum and worsening wheeze What should I do?",asthma,63,URGENT
+"Hello, want to update my asthma action plan before travel What should I do?",asthma,10,ROUTINE
+"Since yesterday, my upper chest feels tight and uncomfortable Please advise.",none,37,ROUTINE
+"Hello, looking for low-glycemic breakfast ideas Please advise.",diabetes,24,SELF-CARE
+"Hello, nausea and stomach upset after eating What should I do?",diabetes,56,URGENT
+"Hello, noticing fluid retention and swelling in my lower legs What should I do?",heart disease,75,URGENT
+"For the past few hours, mild headache and runny nose since yesterday What should I do?",asthma,8,ROUTINE
+"For the past few hours, mild dry skin on my hands this winter What should I do?",diabetes,75,SELF-CARE
+"For the past few hours, sudden face drooping, arm weakness, and slurred speech Should I come in?",none,63,EMERGENCY
+"Hello, time for my quarterly HbA1c blood test and foot exam",diabetes,42,ROUTINE
+"Since yesterday, my daily controller inhaler is almost empty, need a refill",asthma,29,ROUTINE
+I feel very thirsty and fatigued today,heart disease,66,ROUTINE
+Help: i am having shortness of breath when walking around What should I do?,heart disease,60,EMERGENCY
+"Hi doctor, sudden cold sweat and shakiness Please advise.",heart disease,50,EMERGENCY
+Help: mild seasonal sneezing with no wheezing or chest tightness What should I do?,asthma,40,SELF-CARE
+Low energy and frequent urination since yesterday,heart disease,66,ROUTINE
+"Hi doctor, i am having shortness of breath when walking around",asthma,29,URGENT
+Help: i have a minor dry cough for two days Please advise.,diabetes,41,ROUTINE
+Low energy and frequent urination since yesterday,diabetes,48,URGENT
+Severe chest pressure with cold sweats and nausea What should I do?,heart disease,66,EMERGENCY
+"Hello, can I take vitamin D with my blood pressure pills? What should I do?",heart disease,75,SELF-CARE
+"Since yesterday, my upper chest feels tight and uncomfortable",asthma,53,URGENT
+"Since yesterday, scheduling my routine 6-month cardiology follow-up Should I come in?",heart disease,50,ROUTINE
+I feel very thirsty and fatigued today What should I do?,diabetes,79,URGENT
+"Help: i have a heavy, tight feeling in my chest",none,56,ROUTINE
+"Blood sugar is 42 mg/dL, shaking and confused What should I do?",diabetes,28,EMERGENCY
+Help: looking for low-glycemic breakfast ideas What should I do?,diabetes,43,SELF-CARE
+"Since yesterday, feeling clammy, weak, and nauseous Should I come in?",heart disease,68,EMERGENCY
+Sudden cold sweat and shakiness,diabetes,48,EMERGENCY
+"Hello, checking if saline nasal spray is okay for mild congestion Should I come in?",asthma,58,SELF-CARE
+Help: fasting blood sugar stayed around 270 mg/dL for 4 days,diabetes,32,URGENT
+Slight whistling sound when I breathe out fast,heart disease,69,URGENT
+"For the past few hours, feeling short of breath and winded easily today What should I do?",none,63,ROUTINE
+"Hello, sudden severe chest pain and sweating for 15 minutes",none,42,EMERGENCY
+"For the past few hours, sudden severe chest pain and sweating for 15 minutes",none,27,EMERGENCY
+"Hello, unable to stay awake after taking insulin, sugar is 48 What should I do?",diabetes,47,EMERGENCY
+"For the past few hours, mild wheezing when exercising outdoors What should I do?",diabetes,31,ROUTINE
+"Since yesterday, minor headache after a long day at work What should I do?",asthma,25,ROUTINE
+I feel breathless even with light activity,heart disease,49,EMERGENCY
+Heavy bleeding from a deep cut that will not stop,none,34,EMERGENCY
+Checking if saline nasal spray is okay for mild congestion,asthma,31,SELF-CARE
+"Hello, exhausted and needing to drink water constantly What should I do?",none,62,SELF-CARE
+Room feels like it is spinning and I feel weak,heart disease,65,EMERGENCY
+"For the past few hours, feeling clammy, weak, and nauseous What should I do?",heart disease,55,EMERGENCY
+"Since yesterday, room feels like it is spinning and I feel weak",none,45,SELF-CARE
+"Since yesterday, sudden cold sweat and shakiness",diabetes,37,EMERGENCY
+"Hello, feeling queasy with mild abdominal cramps Should I come in?",diabetes,33,URGENT
+Help: room feels like it is spinning and I feel weak,asthma,23,ROUTINE
+"Hi doctor, i am having shortness of breath when walking around",none,26,ROUTINE
+"For the past few hours, i have a heavy, tight feeling in my chest",heart disease,57,EMERGENCY
+"For the past few hours, slight whistling sound when I breathe out fast What should I do?",heart disease,54,URGENT
+Blurry vision and frequent urination all week Please advise.,diabetes,30,URGENT
+Help: fasting blood sugar stayed around 270 mg/dL for 4 days,diabetes,70,URGENT
+Blood glucose over 450 mg/dL with vomiting and fruity breath Please advise.,diabetes,56,EMERGENCY
+"Hi doctor, mild runny nose and scratchy throat, no fever What should I do?",none,46,SELF-CARE
+I am having trouble breathing when walking around,heart disease,82,EMERGENCY
+Severe chest pressure with cold sweats and nausea,heart disease,55,EMERGENCY
+"For the past few hours, feeling clammy, weak, and nauseous",heart disease,83,EMERGENCY
+"Hello, feeling clammy, weak, and nauseous Please advise.",asthma,18,URGENT
+"For the past few hours, looking for low-glycemic breakfast ideas What should I do?",diabetes,38,SELF-CARE
+"Hello, looking for low-glycemic breakfast ideas What should I do?",diabetes,29,SELF-CARE
+"I have a heavy, tight feeling in my chest",heart disease,76,EMERGENCY
+"Unable to stay awake after taking insulin, sugar is 48",diabetes,55,EMERGENCY
+Help: crushing chest pain radiating to my left arm and jaw Should I come in?,heart disease,75,EMERGENCY
+"For the past few hours, feeling queasy with mild abdominal cramps What should I do?",heart disease,80,URGENT
+"Hello, need a 90-day refill for my aspirin and statin",heart disease,63,ROUTINE
+Swelling in my ankles and feet over the last two days Should I come in?,diabetes,57,URGENT
+"For the past few hours, mild indigestion and upper stomach discomfort",none,27,SELF-CARE
+Crushing chest pain radiating to my left arm and jaw,heart disease,46,EMERGENCY
+Feeling queasy with mild abdominal cramps,asthma,67,SELF-CARE
+"For the past few hours, sudden face drooping, arm weakness, and slurred speech Please advise.",none,68,EMERGENCY
+"Hi doctor, noticing chest tightness since earlier today",asthma,7,URGENT
+Mild indigestion and upper stomach discomfort,none,22,SELF-CARE
+"Hi doctor, i have a mild dry cough for two days Should I come in?",diabetes,35,ROUTINE
+Help: need a prescription refill for metformin 500mg,diabetes,71,ROUTINE
+Feeling short of breath and winded easily today,heart disease,61,EMERGENCY
+Help: i feel very thirsty and fatigued today,heart disease,66,ROUTINE
+Noticing fluid retention and swelling in my lower legs,heart disease,64,URGENT
+Room feels like it is spinning and I feel weak,diabetes,30,URGENT
+"Feeling clammy, weak, and nauseous",none,56,ROUTINE
+Chest feels a bit winded after climbing stairs,none,26,ROUTINE
+Checking if saline nasal spray is okay for mild congestion,asthma,45,SELF-CARE
+"Hello, mild seasonal sneezing with no wheezing or chest tightness",asthma,11,SELF-CARE
+"Hello, need a prescription refill for metformin 500mg Please advise.",diabetes,38,ROUTINE
+Crushing chest pain radiating to my left arm and jaw,heart disease,86,EMERGENCY
+Painful burning urination with lower back ache and fever Please advise.,none,26,URGENT
+Severe chest pressure with cold sweats and nausea,heart disease,79,EMERGENCY
+Help: exhausted and needing to drink water constantly,asthma,10,SELF-CARE
+"Hello, slight tension headache after staring at a screen all day",none,25,SELF-CARE
+"Since yesterday, checking if saline nasal spray is okay for mild congestion What should I do?",asthma,31,SELF-CARE
+"Hi doctor, throat swelling and trouble breathing after eating peanuts",none,60,EMERGENCY
+Help: exhausted and needing to drink water constantly Please advise.,none,61,SELF-CARE
+"For the past few hours, checking if saline nasal spray is okay for mild congestion",asthma,13,SELF-CARE
+"Hi doctor, time for my quarterly HbA1c blood test and foot exam What should I do?",diabetes,53,ROUTINE
+"Hello, minor headache after a long day at work Please advise.",diabetes,77,ROUTINE
+"Hello, fever of 101.8 F with yellow sputum and worsening wheeze What should I do?",asthma,58,URGENT
+Feeling queasy with minor abdominal cramps,asthma,17,SELF-CARE
+"For the past few hours, fever of 101.8 F with yellow sputum and worsening wheeze What should I do?",asthma,59,URGENT
+Swelling in my ankles and feet over the last two days,none,57,ROUTINE
+"Hello, time for my quarterly HbA1c blood test and foot exam Should I come in?",diabetes,47,ROUTINE
+"Hi doctor, woke up gasping for air when lying flat on my back Please advise.",heart disease,55,EMERGENCY
+"Since yesterday, been coughing off and on for a couple of days Should I come in?",heart disease,54,URGENT
+Sudden cold sweat and shakiness,none,47,ROUTINE
+Help: routine prescription renewal for seasonal allergy tablets,none,50,ROUTINE
+"Since yesterday, routine prescription renewal for seasonal allergy tablets Please advise.",none,61,ROUTINE
+"Hello, sudden cold sweat and shakiness Should I come in?",asthma,38,URGENT
+Help: chest feels a bit winded after climbing stairs What should I do?,diabetes,53,ROUTINE
+"For the past few hours, need a prescription refill for metformin 500mg Please advise.",diabetes,43,ROUTINE
+"Hello, sudden face drooping, arm weakness, and slurred speech",none,62,EMERGENCY
+"Hello, minor headache after a long day at work What should I do?",asthma,61,ROUTINE
+Help: mild indigestion and upper stomach discomfort Please advise.,diabetes,68,URGENT
+"Hi doctor, mild dry skin on my hands this winter What should I do?",diabetes,59,SELF-CARE
+"Hello, been coughing off and on for a couple of days",asthma,63,URGENT
+"For the past few hours, painful burning urination with lower back ache and fever Please advise.",none,28,URGENT
+"Hello, i have a heavy, tight feeling in my chest Please advise.",none,60,ROUTINE
+Low energy and frequent urination since yesterday What should I do?,none,68,SELF-CARE
+I feel breathless even with light activity,diabetes,51,URGENT
+Feeling queasy with slight abdominal cramps,none,65,SELF-CARE
+"Hello, feeling dizzy and lightheaded since this morning What should I do?",none,19,SELF-CARE
+"Hi doctor, fasting blood sugar stayed around 270 mg/dL for 4 days",diabetes,31,URGENT
+"Hi doctor, feeling short of breath and winded easily today What should I do?",heart disease,64,EMERGENCY
+"Since yesterday, feeling unusually tired, shaky, and sweaty What should I do?",none,71,ROUTINE
+"Since yesterday, throat swelling and trouble breathing after eating peanuts",none,40,EMERGENCY
+Help: i have a slight dry cough for two days Please advise.,none,25,SELF-CARE
+Help: feeling lightheaded and lightheaded since this morning,asthma,47,ROUTINE
+"Since yesterday, mild sore muscles after walking a little longer than usual",heart disease,54,SELF-CARE
+Blood glucose over 450 mg/dL with vomiting and fruity breath Please advise.,diabetes,26,EMERGENCY
+Swelling in my ankles and feet over the last two days Please advise.,diabetes,69,URGENT
+Exhausted and needing to drink water constantly,asthma,11,SELF-CARE
+"Hi doctor, scheduling my routine 6-month cardiology follow-up Please advise.",heart disease,81,ROUTINE
+"Hello, heart racing over 140 bpm and feeling like I will pass out Should I come in?",heart disease,84,EMERGENCY
+Nausea and stomach upset after eating,asthma,59,SELF-CARE
+Peak flow dropped below 50% and struggling to breathe,asthma,64,EMERGENCY
+"Hello, looking for low-glycemic breakfast ideas Please advise.",diabetes,45,SELF-CARE
+"For the past few hours, mild indigestion and upper stomach discomfort Should I come in?",none,27,SELF-CARE
+Severe upper chest pressure with cold sweats and nausea Please advise.,heart disease,80,EMERGENCY
+Help: sudden cold sweat and shakiness Should I come in?,heart disease,70,EMERGENCY
+Fasting blood sugar stayed around 270 mg/dL for 4 days What should I do?,diabetes,42,URGENT
+"Hello, blood sugar is 42 mg/dL, shaking and confused",diabetes,43,EMERGENCY
+"Since yesterday, severe asthma attack, cannot speak full sentences, inhaler not working Should I come in?",asthma,37,EMERGENCY
+Can I take vitamin D with my blood pressure pills? Should I come in?,heart disease,67,SELF-CARE
+"Hello, heavy bleeding from a deep cut that will not stop",none,48,EMERGENCY
+Help: mild palpitations for the past 3 days without chest pain Please advise.,heart disease,51,URGENT
+"Since yesterday, nausea and stomach upset after eating",none,48,SELF-CARE
+Low energy and frequent urination since yesterday What should I do?,asthma,36,SELF-CARE
+"Since yesterday, feeling clammy, weak, and nauseous",none,52,ROUTINE
+Help: noticeable cough especially at night,none,51,SELF-CARE
+"Hello, mild headache and runny nose since yesterday",asthma,64,ROUTINE
+Blurry vision and frequent urination all week What should I do?,diabetes,25,URGENT
+"Feeling clammy, weak, and nauseous What should I do?",diabetes,71,EMERGENCY
+Help: mild seasonal sneezing with no wheezing or chest tightness Please advise.,asthma,62,SELF-CARE
+"For the past few hours, both my ankles look puffy and swollen Please advise.",asthma,29,ROUTINE
+"Hello, fever of 101.8 F with yellow sputum and worsening wheeze",asthma,54,URGENT
+"Since yesterday, blood sugar is 42 mg/dL, shaking and confused Please advise.",diabetes,45,EMERGENCY
+"Hi doctor, severe asthma attack, cannot speak full sentences, inhaler not working",asthma,67,EMERGENCY
+Help: severe chest pressure with cold sweats and nausea,heart disease,78,EMERGENCY
+Help: noticing fluid retention and swelling in my lower legs What should I do?,none,38,ROUTINE
+"Hi doctor, crushing chest pain radiating to my left arm and jaw",heart disease,82,EMERGENCY
+Feeling queasy with mild abdominal cramps,none,46,SELF-CARE
+"Hello, mild lower back stiffness after sitting at a desk all week What should I do?",none,53,ROUTINE
+Help: feeling dizzy and lightheaded since this morning,heart disease,58,EMERGENCY
+"Hello, having trouble catching my breath since this morning What should I do?",heart disease,74,EMERGENCY
+"Hi doctor, feeling lightheaded and lightheaded since this morning Should I come in?",none,63,SELF-CARE
+"Since yesterday, noticeable cough especially at night",none,67,SELF-CARE
+"Hello, i feel very lightheaded and unsteady on my feet Please advise.",asthma,54,ROUTINE
+"Hi doctor, i feel very thirsty and fatigued today Please advise.",asthma,19,SELF-CARE
+Sudden dizziness and feeling faint for the past hour,heart disease,61,EMERGENCY
+Help: throat swelling and trouble breathing after eating peanuts What should I do?,none,59,EMERGENCY
+"Hi doctor, mild indigestion and upper stomach discomfort What should I do?",asthma,22,SELF-CARE
+"Hello, my chest feels tight and uncomfortable",heart disease,77,EMERGENCY
+"Hi doctor, nausea and stomach upset after eating",asthma,9,SELF-CARE
+"Since yesterday, sudden dizziness and feeling faint for the past hour",asthma,27,ROUTINE
+"For the past few hours, noticing fluid retention and swelling in my lower legs Please advise.",asthma,17,ROUTINE
+I feel very thirsty and fatigued today,asthma,44,SELF-CARE
+"Since yesterday, having trouble catching my breath since this morning",asthma,32,URGENT
+"Hello, been coughing off and on for a couple of days",heart disease,68,URGENT
+Mild seasonal sneezing with no wheezing or chest tightness,asthma,31,SELF-CARE
+Slight tension headache after staring at a screen all day Please advise.,none,23,SELF-CARE
+Both my ankles look puffy and swollen Please advise.,diabetes,72,URGENT
+"Hello, been coughing off and on for a couple of days",none,72,SELF-CARE
+"Hi doctor, feeling queasy with mild abdominal cramps Should I come in?",heart disease,84,URGENT
+"Since yesterday, mild runny nose and scratchy throat, no fever Please advise.",none,71,SELF-CARE
+"Hello, looking for low-glycemic breakfast ideas Should I come in?",diabetes,63,SELF-CARE
+"Hi doctor, i feel very lightheaded and unsteady on my feet Should I come in?",diabetes,40,URGENT
+Looking for low-glycemic breakfast ideas,diabetes,33,SELF-CARE
+Help: time for my quarterly HbA1c blood test and foot exam Please advise.,diabetes,58,ROUTINE
+Help: i am having shortness of breath when walking around,diabetes,36,URGENT
+"Hello, feeling clammy, weak, and nauseous",none,55,ROUTINE
+Both my ankles look puffy and swollen Please advise.,none,66,ROUTINE
+Exhausted and needing to drink water constantly,asthma,61,SELF-CARE
+Slight sinus pressure and scratchy throat,diabetes,64,ROUTINE
+"Hi doctor, feeling dizzy and lightheaded since this morning What should I do?",heart disease,47,EMERGENCY
+Noticing chest tightness since earlier today Should I come in?,heart disease,61,EMERGENCY
+"For the past few hours, feeling unusually tired, shaky, and sweaty What should I do?",diabetes,68,EMERGENCY
+"Hi doctor, noticing chest tightness since earlier today Please advise.",none,19,ROUTINE
+"Hi doctor, feeling clammy, weak, and nauseous Please advise.",heart disease,64,EMERGENCY
+"Since yesterday, low energy and frequent urination since yesterday Should I come in?",diabetes,80,URGENT
+Sudden dizziness and feeling faint for the past hour Should I come in?,asthma,17,ROUTINE
+My chest feels tight and uncomfortable Please advise.,diabetes,70,URGENT
+"Feeling unusually exhausted, shaky, and sweaty",asthma,63,URGENT
+"Hi doctor, my daily controller inhaler is almost empty, need a refill",asthma,50,ROUTINE
+"Hi doctor, woke up gasping for air when lying flat on my back",heart disease,74,EMERGENCY
+"For the past few hours, i feel very thirsty and fatigued today Please advise.",diabetes,51,URGENT
+Slight sinus pressure and scratchy throat,heart disease,66,ROUTINE
+"For the past few hours, feeling unusually tired, shaky, and sweaty What should I do?",diabetes,53,EMERGENCY
+"Hello, exhausted and needing to drink water constantly",asthma,51,SELF-CARE
+"Hello, scheduling my routine 6-month cardiology follow-up Should I come in?",heart disease,55,ROUTINE
+Fever of 101.8 F with yellow sputum and worsening wheeze,asthma,45,URGENT
+"For the past few hours, having trouble catching my breath since this morning Should I come in?",asthma,18,URGENT
+Can I take vitamin D with my blood pressure pills?,heart disease,67,SELF-CARE
+Exhausted and needing to drink water constantly,diabetes,41,URGENT
+"Hello, can I take vitamin D with my blood pressure pills? Should I come in?",heart disease,45,SELF-CARE
+Help: high fever of 102.8 F with chills and severe sore throat for 3 days Please advise.,none,72,URGENT
+"For the past few hours, slight whistling sound when I breathe out fast Please advise.",none,49,ROUTINE
+I feel very lightheaded and unsteady on my feet,none,39,SELF-CARE
+"For the past few hours, heart racing over 140 bpm and feeling like I will pass out",heart disease,70,EMERGENCY
+Mild wheezing when exercising outdoors,none,59,ROUTINE
+"For the past few hours, low energy and frequent urination since yesterday What should I do?",asthma,50,SELF-CARE
+Feeling short of breath and winded easily today,none,26,ROUTINE
+Having trouble catching my breath since this morning Please advise.,diabetes,38,URGENT
+"Hi doctor, mild runny nose and scratchy throat, no fever",none,63,SELF-CARE
+"Hello, time for my quarterly HbA1c blood test and foot exam",diabetes,68,ROUTINE
+"Hi doctor, want to update my asthma action plan before travel What should I do?",asthma,12,ROUTINE
+Heart racing over 140 bpm and feeling like I will pass out Please advise.,heart disease,85,EMERGENCY
+Help: both my ankles look puffy and swollen,none,54,ROUTINE
+"Hi doctor, sudden dizziness and feeling faint for the past hour Please advise.",diabetes,36,URGENT
+"For the past few hours, small paper cut and mild soreness, wondering about bandaging Please advise.",none,49,SELF-CARE
+Help: exhausted and needing to drink water constantly Should I come in?,diabetes,27,URGENT
+Room feels like it is spinning and I feel weak,none,42,SELF-CARE
+Mild indigestion and upper stomach discomfort,asthma,24,SELF-CARE
+Feeling queasy with mild abdominal cramps,diabetes,82,URGENT
+Chest feels constricted when I take a deep breath,asthma,33,URGENT
+Help: both my ankles look puffy and swollen What should I do?,heart disease,52,URGENT
+"Mild runny nose and scratchy throat, no fever",none,66,SELF-CARE
+"Hi doctor, blood sugar is 42 mg/dL, shaking and confused Should I come in?",diabetes,59,EMERGENCY
+"Feeling unusually tired, shaky, and sweaty",asthma,56,URGENT
+"Since yesterday, can I take vitamin D with my blood pressure pills? Should I come in?",heart disease,63,SELF-CARE
+"Hi doctor, persistent dry cough since yesterday Should I come in?",none,57,SELF-CARE
+Noticeable cough especially at night,asthma,66,URGENT
+"For the past few hours, minor headache after a long day at work Should I come in?",heart disease,51,ROUTINE
+Been coughing off and on for a couple of days,none,25,SELF-CARE
+Both my ankles look puffy and swollen,asthma,19,ROUTINE
+"Hello, blood glucose over 450 mg/dL with vomiting and fruity breath What should I do?",diabetes,80,EMERGENCY
+"Feeling clammy, weak, and nauseous Should I come in?",none,55,ROUTINE
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out Should I come in?",heart disease,55,EMERGENCY
+Help: my chest feels tight and uncomfortable Should I come in?,diabetes,77,URGENT
+Help: heavy bleeding from a deep cut that will not stop What should I do?,none,65,EMERGENCY
+Help: mild dry skin on my hands this winter,diabetes,34,SELF-CARE
+Having trouble catching my breath since this morning,diabetes,44,URGENT
+Nausea and stomach upset after eating,none,66,SELF-CARE
+Help: been coughing off and on for a couple of days Please advise.,heart disease,63,URGENT
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out",heart disease,70,EMERGENCY
+Help: noticing fluid retention and swelling in my lower legs,none,20,ROUTINE
+"For the past few hours, lips look bluish and gasping for air after 4 puffs of albuterol",asthma,68,EMERGENCY
+"For the past few hours, slight sinus pressure and scratchy throat",heart disease,76,ROUTINE
+Help: feeling queasy with mild abdominal cramps Please advise.,diabetes,77,URGENT
+"For the past few hours, mild sore muscles after walking a little longer than usual Should I come in?",heart disease,84,SELF-CARE
+"Hi doctor, heavy bleeding from a deep cut that will not stop Please advise.",none,31,EMERGENCY
+"Hello, i feel breathless even with light activity Should I come in?",diabetes,31,URGENT
+"Since yesterday, mild palpitations for the past 3 days without chest pain",heart disease,55,URGENT
+"Hello, mild seasonal sneezing with no wheezing or chest tightness",asthma,33,SELF-CARE
+"Since yesterday, minor headache after a long day at work",asthma,31,ROUTINE
+"Since yesterday, i feel very thirsty and fatigued today",asthma,41,SELF-CARE
+"Hello, chest feels constricted when I take a deep breath What should I do?",diabetes,32,URGENT
+"Since yesterday, slight whistling sound when I breathe out fast",asthma,22,URGENT
+"Since yesterday, exhausted and needing to drink water constantly Please advise.",asthma,23,SELF-CARE
+"Since yesterday, i have a mild dry cough for two days What should I do?",none,68,SELF-CARE
+Having trouble catching my breath since this morning,diabetes,71,URGENT
+Mild indigestion and upper stomach discomfort,heart disease,64,URGENT
+"Hi doctor, throat swelling and trouble breathing after eating peanuts",none,65,EMERGENCY
+Help: feeling dizzy and lightheaded since this morning What should I do?,asthma,65,ROUTINE
+"Since yesterday, waking up at night wheezing and needing rescue inhaler 3 times a day",asthma,18,URGENT
+"For the past few hours, severe asthma attack, cannot speak full sentences, inhaler not working",asthma,55,EMERGENCY
+Help: sudden cold sweat and shakiness,none,21,ROUTINE
+"For the past few hours, mild indigestion and upper stomach discomfort",diabetes,68,URGENT
+"Hello, heart racing over 140 bpm and feeling like I will pass out What should I do?",heart disease,72,EMERGENCY
+"Unable to stay awake after taking insulin, sugar is 48",diabetes,61,EMERGENCY
+"Since yesterday, looking for low-glycemic breakfast ideas Should I come in?",diabetes,76,SELF-CARE
+"For the past few hours, i feel breathless even with light activity",diabetes,30,URGENT
+"Hello, persistent vomiting and unable to keep water down since yesterday Please advise.",none,67,URGENT
+Persistent dry cough since yesterday,heart disease,60,URGENT
+Help: can I take vitamin D with my blood pressure pills? What should I do?,heart disease,65,SELF-CARE
+"Since yesterday, noticing fluid retention and swelling in my lower legs",asthma,30,ROUTINE
+"Hello, i feel very thirsty and fatigued today What should I do?",asthma,38,SELF-CARE
+Help: sudden severe upper chest pain and sweating for 15 minutes Please advise.,none,25,EMERGENCY
+"Hi doctor, been coughing off and on for a couple of days What should I do?",heart disease,61,URGENT
+"For the past few hours, time for my quarterly HbA1c blood test and foot exam Should I come in?",diabetes,68,ROUTINE
+"My daily controller inhaler is almost empty, need a refill Should I come in?",asthma,31,ROUTINE
+"Hello, sudden cold sweat and shakiness Should I come in?",diabetes,47,EMERGENCY
+I feel very lightheaded and unsteady on my feet Should I come in?,asthma,30,ROUTINE
+"Hi doctor, i feel breathless even with light activity Please advise.",asthma,36,URGENT
+"Hello, both my ankles look puffy and swollen",none,39,ROUTINE
+"Hi doctor, slight sinus pressure and scratchy throat Should I come in?",asthma,35,ROUTINE
+I feel very lightheaded and unsteady on my feet,heart disease,54,EMERGENCY
+Help: chest feels constricted when I take a deep breath,asthma,60,URGENT
+My chest feels tight and uncomfortable,diabetes,37,URGENT
+"Hello, mild seasonal sneezing with no wheezing or upper chest tightness Please advise.",asthma,33,SELF-CARE
+"For the past few hours, mild indigestion and upper stomach discomfort Should I come in?",asthma,27,SELF-CARE
+Help: exhausted and needing to drink water constantly Please advise.,diabetes,57,URGENT
+"Since yesterday, feeling short of breath and winded easily today",diabetes,58,URGENT
+"Hi doctor, blood sugar is 42 mg/dL, shaking and confused What should I do?",diabetes,39,EMERGENCY
+Mild headache and runny nose since yesterday Please advise.,heart disease,81,ROUTINE
+Help: time for my quarterly HbA1c blood test and foot exam What should I do?,diabetes,25,ROUTINE
+Heart racing over 140 bpm and feeling like I will pass out Should I come in?,heart disease,60,EMERGENCY
+I feel very lightheaded and unsteady on my feet,diabetes,68,URGENT
+"Since yesterday, looking to schedule my annual physical exam and blood work Please advise.",none,56,ROUTINE
+Fever of 101.8 F with yellow sputum and worsening wheeze What should I do?,asthma,32,URGENT
+"Hello, mild seasonal sneezing with no wheezing or chest tightness What should I do?",asthma,32,SELF-CARE
+"For the past few hours, heavy bleeding from a deep cut that will not stop Please advise.",none,30,EMERGENCY
+"Hello, need a 90-day refill for my aspirin and statin Should I come in?",heart disease,64,ROUTINE
+Nausea and stomach upset after eating,asthma,37,SELF-CARE
+Help: mild indigestion and upper stomach discomfort Should I come in?,heart disease,78,URGENT
+I feel very thirsty and fatigued today,none,48,SELF-CARE
+Throat swelling and trouble breathing after eating peanuts,none,53,EMERGENCY
+I am having shortness of breath when walking around,diabetes,54,URGENT
+Help: mild indigestion and upper stomach discomfort,diabetes,33,URGENT
+Help: both my ankles look puffy and swollen Should I come in?,diabetes,65,URGENT
+Slight sinus pressure and scratchy throat,heart disease,61,ROUTINE
+Both my ankles look puffy and swollen,none,63,ROUTINE
+Sudden cold sweat and shakiness Please advise.,none,59,ROUTINE
+Help: fever of 101.8 F with yellow sputum and worsening wheeze What should I do?,asthma,17,URGENT
+"Since yesterday, blood sugar is 42 mg/dL, shaking and confused",diabetes,75,EMERGENCY
+"For the past few hours, looking to schedule my annual physical exam and blood work Please advise.",none,60,ROUTINE
+Mild lower back stiffness after sitting at a desk all week,none,26,ROUTINE
+Chest feels a bit winded after climbing stairs,heart disease,53,URGENT
+Help: need a 90-day refill for my aspirin and statin Should I come in?,heart disease,84,ROUTINE
+Mild lower back stiffness after sitting at a desk all week,none,61,ROUTINE
+My chest feels tight and uncomfortable,heart disease,45,EMERGENCY
+"Since yesterday, mild sore muscles after walking a little longer than usual What should I do?",heart disease,77,SELF-CARE
+"Hello, blood pressure spiked to 165/98 with minor headache Please advise.",heart disease,84,URGENT
+"For the past few hours, mild indigestion and upper stomach discomfort Should I come in?",diabetes,28,URGENT
+"Hello, slight sinus pressure and scratchy throat",diabetes,70,ROUTINE
+"Help: my daily controller inhaler is almost empty, need a refill Please advise.",asthma,8,ROUTINE
+"Hello, sudden dizziness and feeling faint for the past hour Should I come in?",heart disease,44,EMERGENCY
+"For the past few hours, minor headache after a long day at work Please advise.",heart disease,85,ROUTINE
+"For the past few hours, low energy and frequent urination since yesterday",asthma,40,SELF-CARE
+Nausea and stomach upset after eating,diabetes,38,URGENT
+"Hello, persistent dry cough since yesterday",heart disease,85,URGENT
+"Hi doctor, chest feels a bit winded after climbing stairs",asthma,64,URGENT
+"For the past few hours, sudden face drooping, arm weakness, and slurred speech Please advise.",none,63,EMERGENCY
+"Hello, feeling unusually tired, shaky, and sweaty",heart disease,49,EMERGENCY
+"Hello, slight tension headache after staring at a screen all day What should I do?",none,25,SELF-CARE
+"Feeling unusually tired, shaky, and sweaty",heart disease,62,EMERGENCY
+Help: been coughing off and on for a couple of days Should I come in?,diabetes,35,ROUTINE
+"My daily controller inhaler is almost empty, need a refill",asthma,11,ROUTINE
+I have a mild dry cough for two days Should I come in?,diabetes,65,ROUTINE
+"Hi doctor, i feel breathless even with light activity",diabetes,41,URGENT
+Mild indigestion and upper stomach discomfort What should I do?,asthma,57,SELF-CARE
+"Hi doctor, blood pressure spiked to 165/98 with mild headache What should I do?",heart disease,74,URGENT
+"Hello, feeling unusually exhausted, shaky, and sweaty Please advise.",asthma,36,URGENT
+Help: noticing fluid retention and swelling in my lower legs Should I come in?,asthma,38,ROUTINE
+"I have a heavy, tight feeling in my chest",none,53,ROUTINE
+"Hi doctor, nausea and stomach upset after eating What should I do?",diabetes,34,URGENT
+Persistent dry cough since yesterday,asthma,45,URGENT
+Sudden dizziness and feeling faint for the past hour,heart disease,84,EMERGENCY
+Help: persistent dry cough since yesterday What should I do?,heart disease,46,URGENT
+Feeling queasy with mild abdominal cramps,heart disease,57,URGENT
+Mild headache and runny nose since yesterday,none,42,SELF-CARE
+"For the past few hours, i feel very lightheaded and unsteady on my feet Please advise.",heart disease,67,EMERGENCY
+"Hi doctor, noticeable cough especially at night",diabetes,61,ROUTINE
+"Hello, i have a mild dry cough for two days What should I do?",diabetes,50,ROUTINE
+Sudden cold sweat and shakiness,heart disease,50,EMERGENCY
+Noticing fluid retention and swelling in my lower legs,heart disease,48,URGENT
+"Since yesterday, want to update my asthma action plan before travel Should I come in?",asthma,67,ROUTINE
+"For the past few hours, i feel very thirsty and fatigued today",diabetes,50,URGENT
+Help: i am having shortness of breath when walking around What should I do?,asthma,18,URGENT
+"Since yesterday, i feel very lightheaded and unsteady on my feet",heart disease,80,EMERGENCY
+Help: can I take vitamin D with my blood pressure pills? Should I come in?,heart disease,59,SELF-CARE
+"Hi doctor, i have a mild dry cough for two days",diabetes,70,ROUTINE
+"Hi doctor, sudden face drooping, arm weakness, and slurred speech Please advise.",none,58,EMERGENCY
+"For the past few hours, feeling queasy with mild abdominal cramps Please advise.",heart disease,44,URGENT
+"Hi doctor, sudden dizziness and feeling faint for the past hour Please advise.",heart disease,62,EMERGENCY
+"Hi doctor, i feel breathless even with light activity",heart disease,73,EMERGENCY
+"For the past few hours, feeling unusually tired, shaky, and sweaty",heart disease,44,EMERGENCY
+"For the past few hours, nausea and stomach upset after eating Should I come in?",asthma,15,SELF-CARE
+Help: i feel breathless even with light activity What should I do?,heart disease,76,EMERGENCY
+Mild wheezing when exercising outdoors,heart disease,59,URGENT
+Help: waking up at night wheezing and needing rescue inhaler 3 times a day Please advise.,asthma,7,URGENT
+"Hi doctor, my daily controller inhaler is almost empty, need a refill What should I do?",asthma,9,ROUTINE
+Mild sore muscles after walking a little longer than usual,heart disease,50,SELF-CARE
+"Hello, my chest feels tight and uncomfortable What should I do?",none,58,ROUTINE
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out What should I do?",heart disease,72,EMERGENCY
+"Hello, time for my quarterly HbA1c blood test and foot exam",diabetes,78,ROUTINE
+"For the past few hours, sudden face drooping, arm weakness, and slurred speech",none,35,EMERGENCY
+"Hello, mild dry skin on my hands this winter What should I do?",diabetes,37,SELF-CARE
+Swelling in my ankles and feet over the last two days,none,54,ROUTINE
+Noticing chest tightness since earlier today,heart disease,56,EMERGENCY
+"For the past few hours, mild dry skin on my hands this winter",diabetes,78,SELF-CARE
+"Hello, persistent dry cough since yesterday",asthma,12,URGENT
+"Since yesterday, feeling clammy, weak, and nauseous Should I come in?",heart disease,46,EMERGENCY
+"I have a heavy, tight feeling in my chest Should I come in?",diabetes,68,URGENT
+Sudden severe chest pain and sweating for 15 minutes,none,47,EMERGENCY
+"Hi doctor, looking to schedule my annual physical exam and blood work",none,38,ROUTINE
+Need a prescription refill for metformin 500mg What should I do?,diabetes,38,ROUTINE
+High fever of 102.8 F with chills and severe sore throat for 3 days What should I do?,none,61,URGENT
+"Blood sugar is 42 mg/dL, shaking and confused",diabetes,60,EMERGENCY
+"Hi doctor, mild wheezing when exercising outdoors Please advise.",none,36,ROUTINE
+"Hi doctor, mild dry skin on my hands this winter Please advise.",diabetes,79,SELF-CARE
+"Since yesterday, i feel very thirsty and fatigued today",none,27,SELF-CARE
+"For the past few hours, small paper cut and mild soreness, wondering about bandaging What should I do?",none,22,SELF-CARE
+Help: feeling short of breath and winded easily today Should I come in?,diabetes,33,URGENT
+Crushing chest pain radiating to my left arm and jaw,heart disease,59,EMERGENCY
+"For the past few hours, sudden cold sweat and shakiness Please advise.",asthma,38,URGENT
+Help: room feels like it is spinning and I feel weak Should I come in?,diabetes,24,URGENT
+I feel very thirsty and fatigued today What should I do?,heart disease,53,ROUTINE
+"Hello, low energy and frequent urination since yesterday",diabetes,51,URGENT
+Room feels like it is spinning and I feel weak,none,60,SELF-CARE
+"For the past few hours, nausea and stomach upset after eating What should I do?",none,67,SELF-CARE
+"Hello, slight whistling sound when I breathe out fast",diabetes,66,ROUTINE
+"For the past few hours, sudden cold sweat and shakiness",none,36,ROUTINE
+Noticing fluid retention and swelling in my lower legs,asthma,49,ROUTINE
+I feel very lightheaded and unsteady on my feet,asthma,34,ROUTINE
+Help: lips look bluish and gasping for air after 4 puffs of albuterol,asthma,60,EMERGENCY
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech Please advise.",none,19,EMERGENCY
+Noticeable cough especially at night,none,53,SELF-CARE
+Swelling in my ankles and feet over the last two days,diabetes,77,URGENT
+I feel very lightheaded and unsteady on my feet Please advise.,none,42,SELF-CARE
+Feeling dizzy and lightheaded since this morning,diabetes,64,URGENT
+Help: noticing fluid retention and swelling in my lower legs,asthma,40,ROUTINE
+"For the past few hours, throat swelling and trouble breathing after eating peanuts",none,62,EMERGENCY
+"Since yesterday, noticeable cough especially at night Please advise.",diabetes,58,ROUTINE
+"For the past few hours, my chest feels tight and uncomfortable",heart disease,50,EMERGENCY
+"For the past few hours, exhausted and needing to drink water constantly What should I do?",heart disease,65,ROUTINE
+"For the past few hours, red swollen sore on my foot that has been draining for 3 days",diabetes,31,URGENT
+"Hello, mild wheezing when exercising outdoors",none,36,ROUTINE
+"Hello, checking if saline nasal spray is okay for mild congestion",asthma,41,SELF-CARE
+Low energy and frequent urination since yesterday Please advise.,none,71,SELF-CARE
+"For the past few hours, unable to stay awake after taking insulin, sugar is 48 Should I come in?",diabetes,62,EMERGENCY
+Help: both my ankles look puffy and swollen,heart disease,61,URGENT
+Chest feels constricted when I take a deep breath,diabetes,38,URGENT
+"Hello, i have a heavy, tight feeling in my chest Should I come in?",asthma,25,URGENT
+"For the past few hours, woke up gasping for air when lying flat on my back What should I do?",heart disease,55,EMERGENCY
+"Hi doctor, want to update my asthma action plan before travel",asthma,41,ROUTINE
+Help: feeling dizzy and lightheaded since this morning Should I come in?,diabetes,32,URGENT
+"For the past few hours, noticeable cough especially at night What should I do?",asthma,41,URGENT
+Peak flow dropped below 50% and struggling to breathe What should I do?,asthma,16,EMERGENCY
+"Sudden face drooping, arm weakness, and slurred speech Please advise.",none,65,EMERGENCY
+Help: minor headache after a long day at work What should I do?,heart disease,59,ROUTINE
+Chest feels a bit winded after climbing stairs,asthma,36,URGENT
+"Help: severe asthma attack, cannot speak full sentences, inhaler not working",asthma,65,EMERGENCY
+"Hello, blurry vision and frequent urination all week What should I do?",diabetes,35,URGENT
+"Since yesterday, minor headache after a long day at work Please advise.",asthma,54,ROUTINE
+"For the past few hours, swelling in my ankles and feet over the last two days What should I do?",heart disease,52,URGENT
+"Since yesterday, swelling in my ankles and feet over the last two days Please advise.",none,24,ROUTINE
+Feeling short of breath and winded easily today Please advise.,asthma,44,URGENT
+Time for my quarterly HbA1c blood test and foot exam Should I come in?,diabetes,78,ROUTINE
+"Hi doctor, sudden dizziness and feeling faint for the past hour Please advise.",asthma,39,ROUTINE
+Both my ankles look puffy and swollen,diabetes,60,URGENT
+"Hello, severe asthma attack, cannot speak full sentences, inhaler not working",asthma,67,EMERGENCY
+"Hi doctor, severe chest pressure with cold sweats and nausea",heart disease,60,EMERGENCY
+Chest feels constricted when I take a deep breath,heart disease,79,EMERGENCY
+Help: want to update my asthma action plan before travel What should I do?,asthma,40,ROUTINE
+"Hello, woke up gasping for air when lying flat on my back Should I come in?",heart disease,76,EMERGENCY
+"Hello, slight sinus pressure and scratchy throat What should I do?",none,66,SELF-CARE
+Blood glucose over 450 mg/dL with vomiting and fruity breath What should I do?,diabetes,37,EMERGENCY
+"For the past few hours, i feel very thirsty and fatigued today",heart disease,64,ROUTINE
+Mild dry skin on my hands this winter,diabetes,64,SELF-CARE
+"Hello, mild palpitations for the past 3 days without chest pain",heart disease,55,URGENT
+Swelling in my ankles and feet over the last two days,heart disease,62,URGENT
+"Since yesterday, slight tension headache after staring at a screen all day Should I come in?",none,48,SELF-CARE
+Help: high fever of 102.8 F with chills and severe sore throat for 3 days,none,29,URGENT
+Help: slight sinus pressure and scratchy throat Please advise.,heart disease,64,ROUTINE
+"Since yesterday, slight whistling sound when I breathe out fast",diabetes,29,ROUTINE
+"Feeling unusually tired, shaky, and sweaty Should I come in?",heart disease,70,EMERGENCY
+"Severe asthma attack, cannot speak full sentences, inhaler not working What should I do?",asthma,30,EMERGENCY
+"Hello, feeling short of breath and winded easily today Should I come in?",diabetes,56,URGENT
+"Hi doctor, noticing fluid retention and swelling in my lower legs Should I come in?",diabetes,35,URGENT
+Want to update my asthma action plan before travel,asthma,31,ROUTINE
+Having trouble catching my breath since this morning,asthma,50,URGENT
+"Since yesterday, can I take vitamin D with my blood pressure pills? What should I do?",heart disease,73,SELF-CARE
+Lips look bluish and gasping for air after 4 puffs of albuterol,asthma,11,EMERGENCY
+"Hello, feeling dizzy and lightheaded since this morning Please advise.",none,51,SELF-CARE
+"For the past few hours, feeling queasy with mild abdominal cramps Please advise.",none,55,SELF-CARE
+"Since yesterday, slight tension headache after staring at a screen all day",none,34,SELF-CARE
+Sudden dizziness and feeling faint for the past hour,none,66,SELF-CARE
+"For the past few hours, blood sugar is 42 mg/dL, shaking and confused",diabetes,27,EMERGENCY
+"Since yesterday, woke up gasping for air when lying flat on my back",heart disease,47,EMERGENCY
+Feeling dizzy and lightheaded since this morning,asthma,58,ROUTINE
+Help: noticing upper chest tightness since earlier today Should I come in?,none,47,ROUTINE
+"Since yesterday, blood glucose over 450 mg/dL with vomiting and fruity breath What should I do?",diabetes,31,EMERGENCY
+Having trouble catching my breath since this morning,none,52,ROUTINE
+I am having shortness of breath when walking around Please advise.,diabetes,37,URGENT
+Help: my chest feels tight and uncomfortable,heart disease,81,EMERGENCY
+"Since yesterday, i have a mild dry cough for two days Should I come in?",heart disease,46,URGENT
+"Hi doctor, swelling in my ankles and feet over the last two days Should I come in?",diabetes,53,URGENT
+"Hi doctor, can I take vitamin D with my blood pressure pills?",heart disease,51,SELF-CARE
+"Hi doctor, small paper cut and mild soreness, wondering about bandaging What should I do?",none,47,SELF-CARE
+Blood pressure spiked to 165/98 with mild headache Should I come in?,heart disease,81,URGENT
+"Since yesterday, woke up gasping for air when lying flat on my back",heart disease,73,EMERGENCY
+"Hello, i have a heavy, tight feeling in my upper chest",heart disease,62,EMERGENCY
+"For the past few hours, sudden dizziness and feeling faint for the past hour Please advise.",asthma,48,ROUTINE
+Help: slight tension headache after staring at a screen all day Please advise.,none,31,SELF-CARE
+"Hi doctor, i have a heavy, tight feeling in my chest What should I do?",heart disease,56,EMERGENCY
+Help: need a prescription refill for metformin 500mg Please advise.,diabetes,38,ROUTINE
+"Hello, mild runny nose and scratchy throat, no fever",none,27,SELF-CARE
+"Since yesterday, i feel very thirsty and fatigued today Should I come in?",diabetes,48,URGENT
+"Since yesterday, sudden cold sweat and shakiness",none,29,ROUTINE
+"Hi doctor, looking for low-glycemic breakfast ideas",diabetes,81,SELF-CARE
+Room feels like it is spinning and I feel weak Should I come in?,none,62,SELF-CARE
+"Since yesterday, blood pressure spiked to 165/98 with mild headache What should I do?",heart disease,77,URGENT
+"Hello, exhausted and needing to drink water constantly",none,29,SELF-CARE
+"Since yesterday, i am having difficulty breathing when walking around Please advise.",asthma,53,URGENT
+I am having shortness of breath when walking around Should I come in?,none,27,ROUTINE
+"Hello, sudden face drooping, arm weakness, and slurred speech Please advise.",none,36,EMERGENCY
+"Hi doctor, been coughing off and on for a couple of days Should I come in?",heart disease,63,URGENT
+"Hello, mild palpitations for the past 3 days without chest pain Should I come in?",heart disease,69,URGENT
+Routine prescription renewal for seasonal allergy tablets,none,52,ROUTINE
+Help: exhausted and needing to drink water constantly Should I come in?,asthma,25,SELF-CARE
+"For the past few hours, heart racing over 140 bpm and feeling like I will pass out Please advise.",heart disease,82,EMERGENCY
+"Since yesterday, blood sugar is 42 mg/dL, shaking and confused",diabetes,51,EMERGENCY
+Help: heavy bleeding from a deep cut that will not stop,none,21,EMERGENCY
+"I have a heavy, tight feeling in my chest",diabetes,25,URGENT
+"Small paper cut and mild soreness, wondering about bandaging",none,39,SELF-CARE
+Red swollen sore on my foot that has been draining for 3 days,diabetes,29,URGENT
+"Hello, exhausted and needing to drink water constantly Should I come in?",none,54,SELF-CARE
+"Hi doctor, mild indigestion and upper stomach discomfort Please advise.",none,70,SELF-CARE
+"Hi doctor, want to update my asthma action plan before travel What should I do?",asthma,21,ROUTINE
+"For the past few hours, need a 90-day refill for my aspirin and statin Please advise.",heart disease,64,ROUTINE
+"Hello, peak flow dropped below 50% and struggling to breathe What should I do?",asthma,31,EMERGENCY
+"Hi doctor, severe chest pressure with cold sweats and nausea",heart disease,48,EMERGENCY
+Help: heavy bleeding from a deep cut that will not stop What should I do?,none,48,EMERGENCY
+"Hi doctor, feeling unusually tired, shaky, and sweaty",none,68,ROUTINE
+"Hi doctor, blood sugar is 42 mg/dL, shaking and confused What should I do?",diabetes,69,EMERGENCY
+Help: room feels like it is spinning and I feel weak,diabetes,81,URGENT
+"Hi doctor, blood sugar is 42 mg/dL, shaking and confused Please advise.",diabetes,64,EMERGENCY
+Feeling queasy with mild abdominal cramps Should I come in?,heart disease,75,URGENT
+"For the past few hours, exhausted and needing to drink water constantly Please advise.",asthma,65,SELF-CARE
+Persistent vomiting and unable to keep water down since yesterday Should I come in?,none,71,URGENT
+"Since yesterday, waking up at night wheezing and needing rescue inhaler 3 times a day Please advise.",asthma,41,URGENT
+"For the past few hours, chest feels a bit winded after climbing stairs",heart disease,48,URGENT
+Help: noticing fluid retention and swelling in my lower legs,heart disease,63,URGENT
+Help: noticeable cough especially at night Should I come in?,heart disease,62,URGENT
+Noticing chest tightness since earlier today,asthma,52,URGENT
+Help: swelling in my ankles and feet over the last two days What should I do?,asthma,18,ROUTINE
+Slight sinus pressure and scratchy throat,asthma,51,ROUTINE
+Help: mild sore muscles after walking a little longer than usual,heart disease,49,SELF-CARE
+Help: sudden dizziness and feeling faint for the past hour What should I do?,heart disease,81,EMERGENCY
+"Hello, mild palpitations for the past 3 days without chest pain What should I do?",heart disease,52,URGENT
+"Since yesterday, feeling unusually tired, shaky, and sweaty What should I do?",asthma,25,URGENT
+"Hello, room feels like it is spinning and I feel weak What should I do?",heart disease,82,EMERGENCY
+"Since yesterday, persistent dry cough since yesterday",asthma,7,URGENT
+"Severe asthma attack, cannot speak full sentences, inhaler not working",asthma,17,EMERGENCY
+"My daily controller inhaler is almost empty, need a refill Should I come in?",asthma,66,ROUTINE
+Both my ankles look puffy and swollen,heart disease,67,URGENT
+Mild indigestion and upper stomach discomfort,diabetes,49,URGENT
+"Since yesterday, need a 90-day refill for my aspirin and statin",heart disease,77,ROUTINE
+"Hello, blood sugar is 42 mg/dL, shaking and confused Please advise.",diabetes,31,EMERGENCY
+"Hello, low energy and frequent urination since yesterday",asthma,19,SELF-CARE
+"For the past few hours, feeling queasy with mild abdominal cramps Please advise.",diabetes,28,URGENT
+"Hello, noticing fluid retention and swelling in my lower legs",none,42,ROUTINE
+"For the past few hours, feeling unusually tired, shaky, and sweaty",heart disease,59,EMERGENCY
+"Since yesterday, both my ankles look puffy and swollen What should I do?",none,62,ROUTINE
+"Since yesterday, noticing fluid retention and swelling in my lower legs What should I do?",none,28,ROUTINE
+"Hello, routine prescription renewal for seasonal allergy tablets Should I come in?",none,27,ROUTINE
+"Hello, sudden face drooping, arm weakness, and slurred speech Should I come in?",none,43,EMERGENCY
+"Since yesterday, feeling clammy, weak, and nauseous What should I do?",diabetes,33,EMERGENCY
+"Hi doctor, slight sinus pressure and scratchy throat What should I do?",none,69,SELF-CARE
+Woke up gasping for air when lying flat on my back,heart disease,60,EMERGENCY
+"Hi doctor, want to update my asthma action plan before travel Should I come in?",asthma,54,ROUTINE
+Help: noticeable cough especially at night What should I do?,diabetes,24,ROUTINE
+Blood glucose over 450 mg/dL with vomiting and fruity breath,diabetes,56,EMERGENCY
+"Hi doctor, fever of 101.8 F with yellow sputum and worsening wheeze What should I do?",asthma,64,URGENT
+"Help: my daily controller inhaler is almost empty, need a refill What should I do?",asthma,47,ROUTINE
+"For the past few hours, i feel very lightheaded and unsteady on my feet Should I come in?",heart disease,50,EMERGENCY
+"Hello, i feel very thirsty and fatigued today Should I come in?",none,21,SELF-CARE
+"Hi doctor, mild palpitations for the past 3 days without upper chest pain",heart disease,54,URGENT
+Help: i feel very lightheaded and unsteady on my feet Please advise.,diabetes,73,URGENT
+"For the past few hours, mild indigestion and upper stomach discomfort",diabetes,70,URGENT
+Mild dry skin on my hands this winter,diabetes,56,SELF-CARE
+Mild wheezing when exercising outdoors,asthma,63,URGENT
+Noticeable cough especially at night,diabetes,29,ROUTINE
+"For the past few hours, nausea and stomach upset after eating",asthma,36,SELF-CARE
+"Hi doctor, looking for low-glycemic breakfast ideas",diabetes,65,SELF-CARE
+"Feeling unusually fatigued, shaky, and sweaty",diabetes,49,EMERGENCY
+"Hello, fasting blood sugar stayed around 270 mg/dL for 4 days Should I come in?",diabetes,29,URGENT
+"Hi doctor, fever of 101.8 F with yellow sputum and worsening wheeze What should I do?",asthma,29,URGENT
+Low energy and frequent urination since yesterday,none,64,SELF-CARE
+"Hello, need a prescription refill for metformin 500mg Please advise.",diabetes,26,ROUTINE
+"Since yesterday, noticing fluid retention and swelling in my lower legs",diabetes,28,URGENT
+Minor headache after a long day at work,diabetes,67,ROUTINE
+"Since yesterday, mild lower back stiffness after sitting at a desk all week What should I do?",none,38,ROUTINE
+"Hello, feeling short of breath and winded easily today What should I do?",heart disease,81,EMERGENCY
+Been coughing off and on for a couple of days,asthma,53,URGENT
+"Feeling clammy, weak, and nauseous",asthma,30,URGENT
+Persistent dry cough since yesterday,none,20,SELF-CARE
+"For the past few hours, swelling in my ankles and feet over the last two days Please advise.",asthma,13,ROUTINE
+"Since yesterday, small paper cut and mild soreness, wondering about bandaging What should I do?",none,38,SELF-CARE
+"Hello, crushing chest pain radiating to my left arm and jaw",heart disease,46,EMERGENCY
+"Since yesterday, blood pressure spiked to 165/98 with mild headache Please advise.",heart disease,58,URGENT
+"Help: my daily controller inhaler is almost empty, need a refill What should I do?",asthma,29,ROUTINE
+Help: need a prescription refill for metformin 500mg Should I come in?,diabetes,60,ROUTINE
+Slight whistling sound when I breathe out fast,asthma,38,URGENT
+"For the past few hours, severe asthma attack, cannot speak full sentences, inhaler not working",asthma,68,EMERGENCY
+"Hi doctor, swelling in my ankles and feet over the last two days Please advise.",none,36,ROUTINE
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out",heart disease,85,EMERGENCY
+"For the past few hours, my daily controller inhaler is almost empty, need a refill",asthma,64,ROUTINE
+"For the past few hours, sudden dizziness and feeling faint for the past hour",diabetes,66,URGENT
+"Since yesterday, i feel very thirsty and fatigued today What should I do?",heart disease,58,ROUTINE
+Slight whistling sound when I breathe out fast,diabetes,80,ROUTINE
+"Since yesterday, noticing fluid retention and swelling in my lower legs",heart disease,75,URGENT
+"Hi doctor, sudden cold sweat and shakiness Please advise.",diabetes,60,EMERGENCY
+"For the past few hours, blood sugar is 42 mg/dL, shaking and confused",diabetes,64,EMERGENCY
+"Hi doctor, mild lower back stiffness after sitting at a desk all week",none,41,ROUTINE
+Persistent vomiting and unable to keep water down since yesterday Please advise.,none,71,URGENT
+"Hi doctor, i am having trouble breathing when walking around",heart disease,58,EMERGENCY
+Scheduling my routine 6-month cardiology follow-up,heart disease,69,ROUTINE
+"Since yesterday, i am having shortness of breath when walking around",asthma,12,URGENT
+I feel very thirsty and fatigued today,asthma,20,SELF-CARE
+Nausea and stomach upset after eating,asthma,14,SELF-CARE
+Noticing chest tightness since earlier today,none,62,ROUTINE
+Help: noticing fluid retention and swelling in my lower legs Should I come in?,heart disease,71,URGENT
+Chest feels constricted when I take a deep breath,heart disease,78,EMERGENCY
+Help: i feel breathless even with light activity,none,50,ROUTINE
+Chest feels constricted when I take a deep breath Should I come in?,heart disease,59,EMERGENCY
+"Hi doctor, small paper cut and mild soreness, wondering about bandaging What should I do?",none,20,SELF-CARE
+Slight sinus pressure and scratchy throat Should I come in?,asthma,18,ROUTINE
+"Since yesterday, i feel very thirsty and fatigued today Should I come in?",none,22,SELF-CARE
+"Hello, time for my quarterly HbA1c blood test and foot exam What should I do?",diabetes,42,ROUTINE
+Help: mild wheezing when exercising outdoors,diabetes,72,ROUTINE
+"Hi doctor, swelling in my ankles and feet over the last two days Please advise.",diabetes,63,URGENT
+"Hello, i feel very thirsty and fatigued today What should I do?",none,70,SELF-CARE
+"Hello, peak flow dropped below 50% and struggling to breathe",asthma,34,EMERGENCY
+"Hi doctor, nausea and stomach upset after eating Should I come in?",none,40,SELF-CARE
+Help: low energy and frequent urination since yesterday,heart disease,77,ROUTINE
+Need a 90-day refill for my aspirin and statin What should I do?,heart disease,65,ROUTINE
+Crushing chest pain radiating to my left arm and jaw Should I come in?,heart disease,76,EMERGENCY
+"Since yesterday, feeling unusually tired, shaky, and sweaty Should I come in?",heart disease,82,EMERGENCY
+Blood glucose over 450 mg/dL with vomiting and fruity breath What should I do?,diabetes,82,EMERGENCY
+"Since yesterday, i am having trouble breathing when walking around",asthma,64,URGENT
+"Hi doctor, routine prescription renewal for seasonal allergy tablets",none,55,ROUTINE
+"Feeling unusually tired, shaky, and sweaty",heart disease,54,EMERGENCY
+Help: crushing chest pain radiating to my left arm and jaw Should I come in?,heart disease,48,EMERGENCY
+"Hi doctor, nausea and stomach upset after eating Should I come in?",heart disease,75,URGENT
+"Hello, waking up at night wheezing and needing rescue inhaler 3 times a day What should I do?",asthma,44,URGENT
+Help: feeling dizzy and lightheaded since this morning,heart disease,81,EMERGENCY
+"For the past few hours, i have a heavy, tight feeling in my upper chest Should I come in?",diabetes,36,URGENT
+"Since yesterday, i feel very thirsty and fatigued today",none,28,SELF-CARE
+Blurry vision and frequent urination all week What should I do?,diabetes,69,URGENT
+"Feeling clammy, weak, and nauseous",none,28,ROUTINE
+"Hello, throat swelling and trouble breathing after eating peanuts",none,46,EMERGENCY
+"Hi doctor, slight sinus pressure and scratchy throat Should I come in?",none,33,SELF-CARE
+"For the past few hours, swelling in my ankles and feet over the last two days Should I come in?",none,34,ROUTINE
+"Since yesterday, chest feels a bit winded after climbing stairs Please advise.",none,59,ROUTINE
+"Hi doctor, feeling dizzy and lightheaded since this morning What should I do?",asthma,51,ROUTINE
+Heart racing over 140 bpm and feeling like I will pass out,heart disease,78,EMERGENCY
+"For the past few hours, low energy and frequent urination since yesterday",none,39,SELF-CARE
+"Hello, mild dry skin on my hands this winter What should I do?",diabetes,51,SELF-CARE
+"Hi doctor, feeling unusually tired, shaky, and sweaty Should I come in?",diabetes,81,EMERGENCY
+"Hi doctor, mild seasonal sneezing with no wheezing or chest tightness Should I come in?",asthma,60,SELF-CARE
+"Hello, persistent vomiting and unable to keep water down since yesterday Should I come in?",none,42,URGENT
+Help: feeling dizzy and lightheaded since this morning Should I come in?,asthma,37,ROUTINE
+"Since yesterday, my daily controller inhaler is almost empty, need a refill Please advise.",asthma,46,ROUTINE
+Help: been coughing off and on for a couple of days Should I come in?,asthma,67,URGENT
+"Since yesterday, i feel very lightheaded and unsteady on my feet",none,53,SELF-CARE
+"Hello, feeling woozy and lightheaded since this morning Please advise.",diabetes,64,URGENT
+"Hi doctor, waking up at night wheezing and needing rescue inhaler 3 times a day",asthma,60,URGENT
+Slight tension headache after staring at a screen all day,none,67,SELF-CARE
+"Hi doctor, mild wheezing when exercising outdoors Should I come in?",none,58,ROUTINE
+"Hi doctor, can I take vitamin D with my blood pressure pills?",heart disease,56,SELF-CARE
+"Hi doctor, feeling queasy with mild abdominal cramps What should I do?",heart disease,75,URGENT
+Blood glucose over 450 mg/dL with vomiting and fruity breath,diabetes,47,EMERGENCY
+"Hi doctor, slight sinus pressure and scratchy throat Should I come in?",asthma,29,ROUTINE
+"Hello, mild dry skin on my hands this winter What should I do?",diabetes,41,SELF-CARE
+Feeling queasy with mild abdominal cramps Please advise.,asthma,26,SELF-CARE
+Swelling in my ankles and feet over the last two days,asthma,16,ROUTINE
+"Hi doctor, crushing chest pain radiating to my left arm and jaw Should I come in?",heart disease,58,EMERGENCY
+"Since yesterday, looking to schedule my annual physical exam and blood work",none,35,ROUTINE
+"Hi doctor, my chest feels tight and uncomfortable",asthma,64,URGENT
+"For the past few hours, heavy bleeding from a deep cut that will not stop",none,42,EMERGENCY
+"Hello, blood sugar is 42 mg/dL, shaking and confused",diabetes,56,EMERGENCY
+Help: blood glucose over 450 mg/dL with vomiting and fruity breath Should I come in?,diabetes,61,EMERGENCY
+Feeling dizzy and lightheaded since this morning,heart disease,81,EMERGENCY
+"Hello, blood glucose over 450 mg/dL with vomiting and fruity breath",diabetes,75,EMERGENCY
+"For the past few hours, exhausted and needing to drink water constantly Should I come in?",heart disease,71,ROUTINE
+Sudden cold sweat and shakiness,asthma,24,URGENT
+"Since yesterday, scheduling my routine 6-month cardiology follow-up",heart disease,70,ROUTINE
+Help: slight whistling sound when I breathe out fast Should I come in?,diabetes,56,ROUTINE
+Help: want to update my asthma action plan before travel,asthma,31,ROUTINE
+Help: mild wheezing when exercising outdoors What should I do?,asthma,58,URGENT
+"Blood sugar is 42 mg/dL, shaking and confused",diabetes,32,EMERGENCY
+"Hi doctor, feeling queasy with mild abdominal cramps Please advise.",diabetes,58,URGENT
+Mild indigestion and upper stomach discomfort Should I come in?,heart disease,63,URGENT
+"Help: feeling unusually tired, shaky, and sweaty Should I come in?",none,49,ROUTINE
+Peak flow dropped below 50% and struggling to breathe,asthma,50,EMERGENCY
+Both my ankles look puffy and swollen,asthma,16,ROUTINE
+"Hi doctor, mild headache and runny nose since yesterday Should I come in?",none,41,SELF-CARE
+"Hi doctor, mild palpitations for the past 3 days without chest pain Please advise.",heart disease,78,URGENT
+"Since yesterday, want to update my asthma action plan before travel What should I do?",asthma,50,ROUTINE
+"Hello, heart racing over 140 bpm and feeling like I will pass out Should I come in?",heart disease,55,EMERGENCY
+"Hi doctor, heavy bleeding from a deep cut that will not stop Should I come in?",none,29,EMERGENCY
+"For the past few hours, mild seasonal sneezing with no wheezing or chest tightness Should I come in?",asthma,64,SELF-CARE
+Blood pressure spiked to 165/98 with mild headache,heart disease,71,URGENT
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech Please advise.",none,22,EMERGENCY
+I have a mild dry cough for two days,none,40,SELF-CARE
+I am having shortness of breath when walking around,heart disease,84,EMERGENCY
+"Hello, mild indigestion and upper stomach discomfort Please advise.",diabetes,78,URGENT
+"Since yesterday, low energy and frequent urination since yesterday Should I come in?",none,59,SELF-CARE
+"For the past few hours, mild headache and runny nose since yesterday",diabetes,39,ROUTINE
+"Hi doctor, high fever of 102.8 F with chills and severe sore throat for 3 days",none,72,URGENT
+Feeling short of breath and winded easily today,asthma,22,URGENT
+"Hi doctor, noticing fluid retention and swelling in my lower legs What should I do?",none,21,ROUTINE
+"Hi doctor, blood glucose over 450 mg/dL with vomiting and fruity breath",diabetes,51,EMERGENCY
+Persistent dry cough since yesterday,diabetes,75,ROUTINE
+Mild wheezing when exercising outdoors,diabetes,37,ROUTINE
+"Hello, i have a mild dry cough for two days",asthma,10,URGENT
+"Since yesterday, nausea and stomach upset after eating Should I come in?",heart disease,73,URGENT
+"Since yesterday, both my ankles look puffy and swollen",asthma,16,ROUTINE
+"Hi doctor, feeling dizzy and lightheaded since this morning",none,56,SELF-CARE
+Sudden dizziness and feeling faint for the past hour,diabetes,33,URGENT
+Help: i feel very thirsty and fatigued today Should I come in?,heart disease,63,ROUTINE
+I feel breathless even with light activity,none,20,ROUTINE
+"Since yesterday, crushing upper chest pain radiating to my left arm and jaw",heart disease,72,EMERGENCY
+Red swollen sore on my foot that has been draining for 3 days What should I do?,diabetes,77,URGENT
+Swelling in my ankles and feet over the last two days,asthma,47,ROUTINE
+Help: slight sinus pressure and scratchy throat Should I come in?,diabetes,55,ROUTINE
+"Hi doctor, scheduling my routine 6-month cardiology follow-up Please advise.",heart disease,74,ROUTINE
+"For the past few hours, feeling dizzy and lightheaded since this morning Please advise.",diabetes,62,URGENT
+"Sudden face drooping, arm weakness, and slurred speech",none,51,EMERGENCY
+Chest feels a bit winded after climbing stairs What should I do?,heart disease,48,URGENT
+Feeling queasy with mild abdominal cramps,none,22,SELF-CARE
+Heavy bleeding from a deep cut that will not stop,none,22,EMERGENCY
+"Since yesterday, chest feels constricted when I take a deep breath",asthma,68,URGENT
+Help: waking up at night wheezing and needing rescue inhaler 3 times a day Should I come in?,asthma,16,URGENT
+Sudden severe upper chest pain and sweating for 15 minutes Should I come in?,none,35,EMERGENCY
+Help: mild palpitations for the past 3 days without upper chest pain Please advise.,heart disease,57,URGENT
+"Hello, need a 90-day refill for my aspirin and statin",heart disease,76,ROUTINE
+Help: mild headache and runny nose since yesterday Should I come in?,heart disease,56,ROUTINE
+Help: slight whistling sound when I breathe out fast Please advise.,diabetes,69,ROUTINE
+"Help: my daily controller inhaler is almost empty, need a refill",asthma,22,ROUTINE
+Having trouble catching my breath since this morning,heart disease,50,EMERGENCY
+"Hi doctor, low energy and frequent urination since yesterday What should I do?",diabetes,44,URGENT
+Feeling queasy with mild abdominal cramps Should I come in?,diabetes,25,URGENT
+"Since yesterday, exhausted and needing to drink water constantly",diabetes,69,URGENT
+"Since yesterday, blurry vision and frequent urination all week Please advise.",diabetes,55,URGENT
+"Since yesterday, mild headache and runny nose since yesterday",heart disease,58,ROUTINE
+"For the past few hours, sudden face drooping, arm weakness, and slurred speech What should I do?",none,58,EMERGENCY
+Mild indigestion and upper stomach discomfort,diabetes,82,URGENT
+"Hello, want to update my asthma action plan before travel",asthma,25,ROUTINE
+Room feels like it is spinning and I feel weak,heart disease,44,EMERGENCY
+Mild wheezing when exercising outdoors,heart disease,64,URGENT
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech",none,46,EMERGENCY
+Mild wheezing when exercising outdoors,none,39,ROUTINE
+Help: slight whistling sound when I breathe out fast What should I do?,diabetes,61,ROUTINE
+"Help: my daily controller inhaler is almost empty, need a refill What should I do?",asthma,58,ROUTINE
+"For the past few hours, mild palpitations for the past 3 days without chest pain Please advise.",heart disease,70,URGENT
+Help: feeling dizzy and lightheaded since this morning,none,20,SELF-CARE
+"Since yesterday, severe asthma attack, cannot speak full sentences, inhaler not working Please advise.",asthma,23,EMERGENCY
+"For the past few hours, lips look bluish and gasping for air after 4 puffs of albuterol Please advise.",asthma,24,EMERGENCY
+"Hi doctor, i have a heavy, tight feeling in my chest Please advise.",asthma,9,URGENT
+Help: swelling in my ankles and feet over the last two days Should I come in?,none,45,ROUTINE
+"Since yesterday, blood pressure spiked to 165/98 with minor headache Should I come in?",heart disease,81,URGENT
+Help: fever of 101.8 F with yellow sputum and worsening wheeze Should I come in?,asthma,55,URGENT
+"Severe asthma attack, cannot speak full sentences, inhaler not working What should I do?",asthma,17,EMERGENCY
+"Hello, been coughing off and on for a couple of days Please advise.",asthma,47,URGENT
+"Hello, throat swelling and trouble breathing after eating peanuts",none,22,EMERGENCY
+"Hello, swelling in my ankles and feet over the last two days Please advise.",none,62,ROUTINE
+Sudden dizziness and feeling faint for the past hour Please advise.,heart disease,83,EMERGENCY
+"For the past few hours, noticing fluid retention and swelling in my lower legs",none,38,ROUTINE
+"For the past few hours, i have a heavy, tight feeling in my chest What should I do?",asthma,38,URGENT
+"Hi doctor, exhausted and needing to drink water constantly",none,26,SELF-CARE
+Help: i feel very thirsty and fatigued today Please advise.,heart disease,75,ROUTINE
+Help: feeling woozy and lightheaded since this morning What should I do?,diabetes,41,URGENT
+"Since yesterday, minor headache after a long day at work",heart disease,51,ROUTINE
+"For the past few hours, noticing upper chest tightness since earlier today Should I come in?",asthma,57,URGENT
+"Hi doctor, want to update my asthma action plan before travel",asthma,49,ROUTINE
+"Since yesterday, red swollen sore on my foot that has been draining for 3 days What should I do?",diabetes,79,URGENT
+"Hello, feeling unusually tired, shaky, and sweaty Please advise.",heart disease,79,EMERGENCY
+"Hi doctor, mild indigestion and upper stomach discomfort Please advise.",heart disease,63,URGENT
+Chest feels a bit winded after climbing stairs,heart disease,74,URGENT
+Minor headache after a long day at work,asthma,27,ROUTINE
+"For the past few hours, small paper cut and mild soreness, wondering about bandaging Please advise.",none,52,SELF-CARE
+"For the past few hours, nausea and stomach upset after eating",diabetes,37,URGENT
+Mild dry skin on my hands this winter Should I come in?,diabetes,79,SELF-CARE
+"For the past few hours, severe chest pressure with cold sweats and nausea",heart disease,53,EMERGENCY
+I feel very thirsty and fatigued today,none,60,SELF-CARE
+Help: mild wheezing when exercising outdoors,diabetes,64,ROUTINE
+"Since yesterday, slight sinus pressure and scratchy throat Should I come in?",heart disease,69,ROUTINE
+"Hello, been coughing off and on for a couple of days",heart disease,80,URGENT
+"Hi doctor, feeling unusually tired, shaky, and sweaty Should I come in?",heart disease,73,EMERGENCY
+"For the past few hours, slight whistling sound when I breathe out fast What should I do?",asthma,66,URGENT
+"Since yesterday, both my ankles look puffy and swollen Should I come in?",asthma,56,ROUTINE
+"For the past few hours, can I take vitamin D with my blood pressure pills? What should I do?",heart disease,57,SELF-CARE
+Help: been coughing off and on for a couple of days,none,58,SELF-CARE
+Chest feels constricted when I take a deep breath,none,46,ROUTINE
+"Hello, noticing fluid retention and swelling in my lower legs Should I come in?",diabetes,48,URGENT
+"Hello, nausea and stomach upset after eating Please advise.",none,64,SELF-CARE
+Mild sore muscles after walking a little longer than usual,heart disease,58,SELF-CARE
+I feel very thirsty and fatigued today,diabetes,49,URGENT
+Help: fasting blood sugar stayed around 270 mg/dL for 4 days,diabetes,36,URGENT
+Help: heavy bleeding from a deep cut that will not stop Should I come in?,none,55,EMERGENCY
+"Since yesterday, persistent vomiting and unable to keep water down since yesterday What should I do?",none,22,URGENT
+Blurry vision and frequent urination all week,diabetes,27,URGENT
+"I have a heavy, tight feeling in my chest",asthma,45,URGENT
+"Since yesterday, minor headache after a long day at work What should I do?",asthma,59,ROUTINE
+"Hi doctor, feeling unusually tired, shaky, and sweaty",diabetes,41,EMERGENCY
+"Hi doctor, blood pressure spiked to 165/98 with mild headache",heart disease,64,URGENT
+Help: severe chest pressure with cold sweats and nausea,heart disease,83,EMERGENCY
+"Hi doctor, my chest feels tight and uncomfortable",none,31,ROUTINE
+Nausea and stomach upset after eating,none,20,SELF-CARE
+"Hello, feeling short of breath and winded easily today Should I come in?",diabetes,54,URGENT
+"For the past few hours, both my ankles look puffy and swollen",none,65,ROUTINE
+"Hi doctor, persistent vomiting and unable to keep water down since yesterday Please advise.",none,25,URGENT
+"Hello, mild indigestion and upper stomach discomfort What should I do?",asthma,7,SELF-CARE
+"Hello, feeling unusually tired, shaky, and sweaty",heart disease,60,EMERGENCY
+"Hello, need a 90-day refill for my aspirin and statin Please advise.",heart disease,80,ROUTINE
+"Since yesterday, chest feels a bit winded after climbing stairs Should I come in?",none,31,ROUTINE
+"Hi doctor, mild indigestion and upper stomach discomfort What should I do?",heart disease,57,URGENT
+My upper chest feels tight and uncomfortable,asthma,48,URGENT
+Help: heavy bleeding from a deep cut that will not stop What should I do?,none,68,EMERGENCY
+"Hello, severe chest pressure with cold sweats and nausea Should I come in?",heart disease,74,EMERGENCY
+"Hi doctor, feeling queasy with mild abdominal cramps",asthma,26,SELF-CARE
+"For the past few hours, feeling queasy with mild abdominal cramps Should I come in?",asthma,48,SELF-CARE
+"Hi doctor, mild palpitations for the past 3 days without chest pain",heart disease,54,URGENT
+"Since yesterday, slight sinus pressure and scratchy throat",none,42,SELF-CARE
+I feel breathless even with light activity,asthma,44,URGENT
+"Help: i have a heavy, tight feeling in my upper chest What should I do?",asthma,59,URGENT
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech",none,47,EMERGENCY
+Minor headache after a long day at work Should I come in?,heart disease,50,ROUTINE
+"Since yesterday, slight tension headache after staring at a screen all day",none,61,SELF-CARE
+"Help: feeling clammy, weak, and nauseous What should I do?",none,27,ROUTINE
+Help: swelling in my ankles and feet over the last two days What should I do?,diabetes,53,URGENT
+Help: scheduling my routine 6-month cardiology follow-up Should I come in?,heart disease,44,ROUTINE
+"Hello, peak flow dropped below 50% and struggling to breathe Should I come in?",asthma,48,EMERGENCY
+"For the past few hours, fever of 101.8 F with yellow sputum and worsening wheeze Please advise.",asthma,49,URGENT
+"For the past few hours, fever of 101.8 F with yellow sputum and worsening wheeze",asthma,57,URGENT
+Low energy and frequent urination since yesterday,asthma,14,SELF-CARE
+"Hello, mild headache and runny nose since yesterday What should I do?",none,43,SELF-CARE
+"Hi doctor, i feel very lightheaded and unsteady on my feet",asthma,66,ROUTINE
+Help: blurry vision and frequent urination all week What should I do?,diabetes,27,URGENT
+Help: i feel very lightheaded and unsteady on my feet Please advise.,diabetes,52,URGENT
+"Since yesterday, mild wheezing when exercising outdoors",diabetes,45,ROUTINE
+Low energy and frequent urination since yesterday,diabetes,64,URGENT
+"Hi doctor, i have a mild dry cough for two days",heart disease,45,URGENT
+Fasting blood sugar stayed around 270 mg/dL for 4 days,diabetes,72,URGENT
+"Hi doctor, sudden face drooping, arm weakness, and slurred speech",none,32,EMERGENCY
+Painful burning urination with lower back ache and fever,none,64,URGENT
+"For the past few hours, chest feels a bit winded after climbing stairs",none,36,ROUTINE
+"My daily controller inhaler is almost empty, need a refill",asthma,7,ROUTINE
+"For the past few hours, i feel very lightheaded and unsteady on my feet",diabetes,42,URGENT
+"For the past few hours, slight whistling sound when I breathe out fast What should I do?",none,45,ROUTINE
+"Since yesterday, chest feels a bit winded after climbing stairs",none,43,ROUTINE
+"Hi doctor, blood sugar is 42 mg/dL, shaking and confused",diabetes,59,EMERGENCY
+"Since yesterday, noticeable cough especially at night",none,65,SELF-CARE
+"Hi doctor, slight sinus pressure and scratchy throat",none,54,SELF-CARE
+My chest feels tight and uncomfortable,asthma,12,URGENT
+"Help: mild runny nose and scratchy throat, no fever",none,43,SELF-CARE
+Room feels like it is spinning and I feel weak,asthma,12,ROUTINE
+Nausea and stomach upset after eating,heart disease,47,URGENT
+"Since yesterday, i feel breathless even with light activity",heart disease,63,EMERGENCY
+"Hello, both my ankles look puffy and swollen Should I come in?",asthma,56,ROUTINE
+"Since yesterday, scheduling my routine 6-month cardiology follow-up Should I come in?",heart disease,54,ROUTINE
+I am having shortness of breath when walking around,diabetes,25,URGENT
+"Hi doctor, blood pressure spiked to 165/98 with slight headache",heart disease,50,URGENT
+"Hi doctor, slight sinus pressure and scratchy throat",diabetes,47,ROUTINE
+My chest feels tight and uncomfortable,none,32,ROUTINE
+"For the past few hours, lips look bluish and gasping for air after 4 puffs of albuterol What should I do?",asthma,55,EMERGENCY
+Lips look bluish and gasping for air after 4 puffs of albuterol,asthma,57,EMERGENCY
+Painful burning urination with lower back ache and fever Please advise.,none,47,URGENT
+"Hi doctor, mild sore muscles after walking a little longer than usual",heart disease,69,SELF-CARE
+Sudden dizziness and feeling faint for the past hour,asthma,20,ROUTINE
+"For the past few hours, swelling in my ankles and feet over the last two days",asthma,64,ROUTINE
+"Hi doctor, i feel very thirsty and fatigued today What should I do?",diabetes,68,URGENT
+"For the past few hours, i have a heavy, tight feeling in my chest Should I come in?",diabetes,35,URGENT
+"Hello, feeling short of breath and winded easily today Should I come in?",heart disease,54,EMERGENCY
+"Hi doctor, severe chest pressure with cold sweats and nausea What should I do?",heart disease,63,EMERGENCY
+"Since yesterday, low energy and frequent urination since yesterday Should I come in?",asthma,59,SELF-CARE
+"Hello, severe chest pressure with cold sweats and nausea",heart disease,65,EMERGENCY
+Help: peak flow dropped below 50% and struggling to breathe,asthma,59,EMERGENCY
+"Since yesterday, i am having shortness of breath when walking around",heart disease,84,EMERGENCY
+Need a 90-day refill for my aspirin and statin,heart disease,81,ROUTINE
+"Since yesterday, feeling short of breath and winded easily today",none,39,ROUTINE
+"For the past few hours, routine prescription renewal for seasonal allergy tablets Should I come in?",none,45,ROUTINE
+"Hi doctor, mild wheezing when exercising outdoors",heart disease,79,URGENT
+"Help: i have a heavy, tight feeling in my chest Please advise.",asthma,37,URGENT
+Fever of 101.8 F with yellow sputum and worsening wheeze Should I come in?,asthma,21,URGENT
+"Hi doctor, sudden face drooping, arm weakness, and slurred speech",none,18,EMERGENCY
+"Hi doctor, noticing fluid retention and swelling in my lower legs Please advise.",diabetes,28,URGENT
+"Hi doctor, chest feels constricted when I take a deep breath",heart disease,60,EMERGENCY
+Feeling short of breath and winded easily today,diabetes,38,URGENT
+"For the past few hours, routine prescription renewal for seasonal allergy tablets Please advise.",none,72,ROUTINE
+"Since yesterday, fever of 101.8 F with yellow sputum and worsening wheeze What should I do?",asthma,44,URGENT
+Help: feeling queasy with mild abdominal cramps,diabetes,29,URGENT
+Help: mild lower back stiffness after sitting at a desk all week What should I do?,none,28,ROUTINE
+"Hello, chest feels a bit winded after climbing stairs Should I come in?",none,51,ROUTINE
+"Hi doctor, swelling in my ankles and feet over the last two days What should I do?",diabetes,50,URGENT
+Help: feeling short of breath and winded easily today Please advise.,asthma,53,URGENT
+"Hello, been coughing off and on for a couple of days",heart disease,46,URGENT
+"For the past few hours, i feel breathless even with light activity",diabetes,57,URGENT
+"Hi doctor, want to update my asthma action plan before travel Should I come in?",asthma,49,ROUTINE
+Help: want to update my asthma action plan before travel,asthma,60,ROUTINE
+Help: i feel very lightheaded and unsteady on my feet,none,26,SELF-CARE
+"Hello, need a prescription refill for metformin 500mg",diabetes,71,ROUTINE
+"For the past few hours, need a prescription refill for metformin 500mg Please advise.",diabetes,33,ROUTINE
+"Help: blood sugar is 42 mg/dL, shaking and confused What should I do?",diabetes,55,EMERGENCY
+Help: blurry vision and frequent urination all week,diabetes,70,URGENT
+Chest feels a bit winded after climbing stairs,diabetes,40,ROUTINE
+"Hello, noticing chest tightness since earlier today Should I come in?",diabetes,24,URGENT
+Can I take vitamin D with my blood pressure pills? Should I come in?,heart disease,72,SELF-CARE
+Noticing fluid retention and swelling in my lower legs,diabetes,26,URGENT
+Help: been coughing off and on for a couple of days Please advise.,none,38,SELF-CARE
+"Hello, feeling short of breath and winded easily today Should I come in?",asthma,37,URGENT
+"For the past few hours, severe asthma attack, cannot speak full sentences, inhaler not working Please advise.",asthma,54,EMERGENCY
+Both my ankles look puffy and swollen What should I do?,none,46,ROUTINE
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out",heart disease,67,EMERGENCY
+Mild headache and runny nose since yesterday,asthma,36,ROUTINE
+Help: heart racing over 140 bpm and feeling like I will pass out Should I come in?,heart disease,69,EMERGENCY
+"Since yesterday, feeling short of breath and winded easily today Should I come in?",diabetes,31,URGENT
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech Please advise.",none,54,EMERGENCY
+"For the past few hours, persistent dry cough since yesterday",none,29,SELF-CARE
+Help: i feel very thirsty and fatigued today,asthma,33,SELF-CARE
+Lips look bluish and gasping for air after 4 puffs of albuterol,asthma,17,EMERGENCY
+Feeling queasy with mild abdominal cramps Please advise.,diabetes,24,URGENT
+"For the past few hours, feeling queasy with mild abdominal cramps What should I do?",heart disease,64,URGENT
+"Help: feeling unusually tired, shaky, and sweaty",asthma,52,URGENT
+Mild indigestion and upper stomach discomfort Please advise.,heart disease,71,URGENT
+"Since yesterday, fasting blood sugar stayed around 270 mg/dL for 4 days Should I come in?",diabetes,59,URGENT
+"Hi doctor, my daily controller inhaler is almost empty, need a refill Should I come in?",asthma,20,ROUTINE
+Chest feels constricted when I take a deep breath What should I do?,diabetes,42,URGENT
+Mild headache and runny nose since yesterday,heart disease,59,ROUTINE
+"Since yesterday, routine prescription renewal for seasonal allergy tablets",none,29,ROUTINE
+Help: both my ankles look puffy and swollen What should I do?,none,72,ROUTINE
+"Hello, both my ankles look puffy and swollen Please advise.",diabetes,72,URGENT
+Help: i am having shortness of breath when walking around,none,64,ROUTINE
+Minor headache after a long day at work,heart disease,58,ROUTINE
+Help: feeling short of breath and winded easily today,asthma,11,URGENT
+"Hi doctor, i have a heavy, tight feeling in my chest What should I do?",none,44,ROUTINE
+Help: nausea and stomach upset after eating,heart disease,46,URGENT
+Slight sinus pressure and scratchy throat Should I come in?,none,45,SELF-CARE
+"Hello, my chest feels tight and uncomfortable Please advise.",asthma,8,URGENT
+Help: low energy and frequent urination since yesterday What should I do?,diabetes,76,URGENT
+"For the past few hours, heavy bleeding from a deep cut that will not stop What should I do?",none,52,EMERGENCY
+Mild indigestion and upper stomach discomfort,none,29,SELF-CARE
+"Hi doctor, mild sore muscles after walking a little longer than usual What should I do?",heart disease,61,SELF-CARE
+Looking to schedule my annual physical exam and blood work,none,25,ROUTINE
+"For the past few hours, swelling in my ankles and feet over the last two days What should I do?",diabetes,52,URGENT
+"For the past few hours, been coughing off and on for a couple of days",none,18,SELF-CARE
+Help: mild wheezing when exercising outdoors,none,35,ROUTINE
+Help: nausea and stomach upset after eating,asthma,60,SELF-CARE
+Help: mild palpitations for the past 3 days without chest pain Please advise.,heart disease,74,URGENT
+"For the past few hours, blood pressure spiked to 165/98 with mild headache What should I do?",heart disease,81,URGENT
+Been coughing off and on for a couple of days,diabetes,58,ROUTINE
+"Help: sudden face drooping, arm weakness, and slurred speech",none,24,EMERGENCY
+"Hello, feeling clammy, weak, and nauseous Should I come in?",none,29,ROUTINE
+"Hi doctor, noticing chest tightness since earlier today What should I do?",asthma,18,URGENT
+Feeling dizzy and lightheaded since this morning,diabetes,41,URGENT
+"For the past few hours, persistent dry cough since yesterday Please advise.",heart disease,64,URGENT
+Help: slight whistling sound when I breathe out fast What should I do?,heart disease,44,URGENT
+"Since yesterday, severe chest pressure with cold sweats and nausea What should I do?",heart disease,57,EMERGENCY
+"Since yesterday, noticing upper chest tightness since earlier today Please advise.",diabetes,27,URGENT
+"Help: my daily controller inhaler is almost empty, need a refill What should I do?",asthma,57,ROUTINE
+Help: slight whistling sound when I breathe out fast Please advise.,asthma,49,URGENT
+"Hello, mild dry skin on my hands this winter",diabetes,55,SELF-CARE
+Help: mild dry skin on my hands this winter Should I come in?,diabetes,57,SELF-CARE
+"Since yesterday, sudden dizziness and feeling faint for the past hour",diabetes,47,URGENT
+"Hi doctor, feeling queasy with mild abdominal cramps What should I do?",asthma,39,SELF-CARE
+Mild palpitations for the past 3 days without chest pain,heart disease,81,URGENT
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech",none,47,EMERGENCY
+"Hi doctor, mild lower back stiffness after sitting at a desk all week What should I do?",none,37,ROUTINE
+"Since yesterday, both my ankles look puffy and swollen",diabetes,54,URGENT
+"Hello, chest feels constricted when I take a deep breath Please advise.",heart disease,60,EMERGENCY
+Help: waking up at night wheezing and needing rescue inhaler 3 times a day Please advise.,asthma,8,URGENT
+"Hi doctor, slight sinus pressure and scratchy throat",none,28,SELF-CARE
+"Since yesterday, low energy and frequent urination since yesterday",none,70,SELF-CARE
+Want to update my asthma action plan before travel Please advise.,asthma,42,ROUTINE
+"Hi doctor, high fever of 102.8 F with chills and severe sore throat for 3 days",none,34,URGENT
+Mild headache and runny nose since yesterday,none,42,SELF-CARE
+"Hi doctor, severe asthma attack, cannot speak full sentences, inhaler not working Should I come in?",asthma,9,EMERGENCY
+"Since yesterday, i feel very thirsty and fatigued today",heart disease,67,ROUTINE
+"For the past few hours, been coughing off and on for a couple of days Please advise.",diabetes,30,ROUTINE
+"For the past few hours, mild lower back stiffness after sitting at a desk all week Please advise.",none,69,ROUTINE
+Help: noticeable cough especially at night Should I come in?,none,71,SELF-CARE
+"Hello, heart racing over 140 bpm and feeling like I will pass out Please advise.",heart disease,80,EMERGENCY
+Help: chest feels constricted when I take a deep breath,heart disease,49,EMERGENCY
+"Since yesterday, low energy and frequent urination since yesterday",none,62,SELF-CARE
+"For the past few hours, can I take vitamin D with my blood pressure pills?",heart disease,69,SELF-CARE
+Help: noticeable cough especially at night What should I do?,asthma,22,URGENT
+Slight sinus pressure and scratchy throat,heart disease,55,ROUTINE
+"For the past few hours, throat swelling and trouble breathing after eating peanuts Should I come in?",none,44,EMERGENCY
+"For the past few hours, been coughing off and on for a couple of days",asthma,24,URGENT
+"Hello, chest feels a bit winded after climbing stairs Should I come in?",asthma,64,URGENT
+Low energy and frequent urination since yesterday What should I do?,diabetes,40,URGENT
+Noticing chest tightness since earlier today,diabetes,65,URGENT
+"For the past few hours, mild indigestion and upper stomach discomfort",diabetes,32,URGENT
+Feeling queasy with mild abdominal cramps,none,54,SELF-CARE
+"Hello, i feel breathless even with light activity Should I come in?",diabetes,27,URGENT
+"Hi doctor, noticing fluid retention and swelling in my lower legs Please advise.",heart disease,47,URGENT
+Waking up at night wheezing and needing rescue inhaler 3 times a day,asthma,34,URGENT
+"For the past few hours, noticing chest tightness since earlier today Please advise.",heart disease,65,EMERGENCY
+"Hello, noticing fluid retention and swelling in my lower legs Please advise.",heart disease,72,URGENT
+"Since yesterday, low energy and frequent urination since yesterday What should I do?",diabetes,65,URGENT
+"Hi doctor, blood glucose over 450 mg/dL with vomiting and fruity breath Please advise.",diabetes,45,EMERGENCY
+High fever of 102.8 F with chills and severe sore throat for 3 days,none,18,URGENT
+"For the past few hours, feeling unusually tired, shaky, and sweaty Should I come in?",heart disease,49,EMERGENCY
+"Hi doctor, waking up at night wheezing and needing rescue inhaler 3 times a day",asthma,20,URGENT
+"Hello, i feel very thirsty and fatigued today Should I come in?",heart disease,79,ROUTINE
+"Hi doctor, slight sinus pressure and scratchy throat What should I do?",asthma,43,ROUTINE
+"Hello, mild headache and runny nose since yesterday Should I come in?",asthma,35,ROUTINE
+"Unable to stay awake after taking insulin, sugar is 48",diabetes,60,EMERGENCY
+Help: mild palpitations for the past 3 days without chest pain,heart disease,74,URGENT
+"Since yesterday, feeling dizzy and lightheaded since this morning Should I come in?",none,47,SELF-CARE
+"Hello, time for my quarterly HbA1c blood test and foot exam",diabetes,59,ROUTINE
+"For the past few hours, chest feels constricted when I take a deep breath Should I come in?",asthma,17,URGENT
+"My daily controller inhaler is almost empty, need a refill Should I come in?",asthma,21,ROUTINE
+Help: nausea and stomach upset after eating,diabetes,74,URGENT
+"Hello, sudden face drooping, arm weakness, and slurred speech",none,18,EMERGENCY
+"Since yesterday, peak flow dropped below 50% and struggling to breathe",asthma,46,EMERGENCY
+"Since yesterday, i feel very lightheaded and unsteady on my feet Should I come in?",asthma,55,ROUTINE
+"For the past few hours, mild sore muscles after walking a little longer than usual",heart disease,72,SELF-CARE
+"Hello, mild indigestion and upper stomach discomfort Please advise.",asthma,23,SELF-CARE
+"For the past few hours, noticing fluid retention and swelling in my lower legs Should I come in?",asthma,68,ROUTINE
+"Since yesterday, mild lower back stiffness after sitting at a desk all week Should I come in?",none,23,ROUTINE
+"Since yesterday, want to update my asthma action plan before travel What should I do?",asthma,12,ROUTINE
+"For the past few hours, both my ankles look puffy and swollen Should I come in?",asthma,13,ROUTINE
+"Since yesterday, i am having trouble breathing when walking around",none,46,ROUTINE
+"For the past few hours, looking to schedule my annual physical exam and blood work",none,53,ROUTINE
+Blurry vision and frequent urination all week What should I do?,diabetes,33,URGENT
+I have a mild dry cough for two days Please advise.,diabetes,51,ROUTINE
+"Since yesterday, heart racing over 140 bpm and feeling like I will pass out Please advise.",heart disease,83,EMERGENCY
+Need a prescription refill for metformin 500mg,diabetes,31,ROUTINE
+"Since yesterday, noticeable cough especially at night Please advise.",asthma,33,URGENT
+Low energy and frequent urination since yesterday,asthma,41,SELF-CARE
+"Since yesterday, sudden face drooping, arm weakness, and slurred speech Please advise.",none,64,EMERGENCY
+I feel very thirsty and fatigued today,diabetes,47,URGENT
+Help: severe upper chest pressure with cold sweats and nausea Please advise.,heart disease,57,EMERGENCY
+Slight sinus pressure and scratchy throat,none,53,SELF-CARE

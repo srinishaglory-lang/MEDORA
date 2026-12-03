@@ -1,0 +1,7 @@
+.env
+*.db
+node_modules/
+__pycache__/
+*.joblib
+patient-portal/node_modules/
+patient-portal/*.db

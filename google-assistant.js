@@ -1,78 +1,95 @@
-/* ===== MEDORA Clinical AI Core (Multilingual Triage, Voice & BYOK LLM) ===== */
+/* ===== MEDORA Google Assistant Integration (Multilingual Voice, Google Search/Maps & Triage) ===== */
 (function (global) {
   "use strict";
+
+  const GA_LOGO_SVG = `
+    <svg class="mini-logo ga-logo" viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="11" cy="12" r="5.5" fill="#4285F4"/>
+      <circle cx="22" cy="10" r="2.6" fill="#EA4335"/>
+      <circle cx="21" cy="18" r="3.4" fill="#FBBC05"/>
+      <circle cx="27" cy="14" r="1.6" fill="#34A853"/>
+    </svg>`;
+
+  const GA_FAB_SVG = `
+    <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="8.5" cy="9.5" r="4.5" fill="#4285F4"/>
+      <circle cx="16.5" cy="7.5" r="2" fill="#EA4335"/>
+      <circle cx="16" cy="14.5" r="2.6" fill="#FBBC05"/>
+      <circle cx="20.5" cy="11" r="1.3" fill="#34A853"/>
+    </svg>`;
 
   const I18N = {
     en: {
       htmlLang: "en",
       voiceLang: "en-IN",
-      brandSub: "Clinical Voice & AI Triage",
+      brandSub: "Clinical Voice & Google Assistant",
       navHome: "Home",
       navPatient: "Patient Portal",
       navDoctor: "Doctor Portal",
       navEmergency: "Emergency",
       emergency: "EMERGENCY",
-      assistantName: "MEDORA Clinical AI",
-      assistantSub: "Multilingual Triage Assistant",
+      assistantName: "Google Assistant",
+      assistantSub: "Hey Google · Voice & Health Help",
       ready: "Ready",
       speakingState: "Speaking",
       listeningState: "Listening",
-      thinkingState: "Analyzing...",
-      orbTitle: "Voice & Text Triage",
-      orbIdle: "Tap mic or orb to speak, or type a symptom below.",
-      listening: 'Listening... say a symptom or "Patient", "Doctor", "Emergency"',
+      thinkingState: "Searching...",
+      orbTitle: "Hey Google · Voice & Text",
+      orbIdle: 'Tap mic or orb to say "Hey Google", ask a health question, or search Google.',
+      listening: 'Listening... say a symptom, "Search ...", or "Patient", "Doctor", "Emergency"',
       heard: "Heard:",
       speakBtn: "Speak",
       stopSpeakBtn: "Stop Mic",
       hearBtn: "Read Aloud",
       muteLabel: "Auto-Voice",
       clearLabel: "Clear",
-      settingsLabel: "AI Model",
-      inputPlaceholder: "Describe symptoms, ask a health question, or say a command...",
-      send: "Ask AI",
+      settingsLabel: "Google Assistant Settings",
+      inputPlaceholder: "Ask Google Assistant a health question, search, or say a command...",
+      send: "Ask Google",
       noMic: "Voice recognition is supported in Chrome/Edge. You can type your question below.",
       micDenied: "Microphone permission was denied. Please allow mic access or type below.",
       noVoice: "Device voice unavailable for this language; text response shown.",
       welcome: {
         urgency: "consult",
-        badge: "MEDORA AI Ready",
-        title: "Hello! I am MEDORA, your AI Clinical Assistant.",
-        body: "Tell me your symptoms (e.g., fever, headache, chest pain, cough), ask about medications or appointments, or say Patient, Doctor, or Emergency.",
+        badge: "Google Assistant Ready",
+        title: "Hi! I'm your Google Assistant for MEDORA.",
+        body: "Ask me about symptoms (fever, headache, chest pain, cough), search Google or Google Maps for nearby hospitals, or say Patient, Doctor, or Emergency.",
         steps: [
-          "Multilingual triage in English, Tamil & Hindi",
-          "Instant urgency assessment & self-care guidance",
-          "Direct escalation to 108 / 112 in emergencies"
+          "Voice & text support in English, Tamil & Hindi",
+          "Instant symptom triage & Google Search / Maps links",
+          "Quick launch to Google Assistant & 108 / 112 emergencies"
         ],
         actions: [
-          { label: "Open Patient Portal", href: "Patient.html" },
-          { label: "Book Appointment", href: "Patient.html#appointments" }
+          { label: "Open Google Assistant", href: "https://assistant.google.com/", external: true },
+          { label: "Nearby Hospitals (Maps)", href: "https://www.google.com/maps/search/hospitals+near+me", external: true },
+          { label: "Patient Portal", href: "patient.html" }
         ]
       },
       chips: [
         { label: "I have a fever & body ache", cmd: "I have a fever and body ache since yesterday" },
         { label: "Chest pain", cmd: "Sudden chest pain and shortness of breath" },
-        { label: "Headache & dizziness", cmd: "I have a throbbing headache and feel dizzy" },
+        { label: "Find hospitals near me", cmd: "Find hospitals near me on Google Maps" },
         { label: "Open Patient Portal", cmd: "Open patient portal" }
       ],
-      fabLabel: "Ask MEDORA AI"
+      fabLabel: "Google Assistant"
     },
     ta: {
       htmlLang: "ta",
       voiceLang: "ta-IN",
-      brandSub: "மருத்துவ குரல் & AI உதவி",
+      brandSub: "மருத்துவ குரல் & Google Assistant",
       navHome: "முகப்பு",
       navPatient: "நோயாளி பகுதி",
       navDoctor: "மருத்துவர் பகுதி",
       navEmergency: "அவசரம்",
       emergency: "அவசரம்",
-      assistantName: "MEDORA மருத்துவ AI",
-      assistantSub: "பன்மொழி மருத்துவ உதவியாளர்",
+      assistantName: "Google Assistant",
+      assistantSub: "Hey Google · குரல் & மருத்துவ உதவி",
       ready: "தயார்",
       speakingState: "பேசுகிறது",
       listeningState: "கேட்கிறது",
-      thinkingState: "ஆய்வு செய்கிறது...",
-      orbTitle: "குரல் & உரை மருத்துவ உதவி",
-      orbIdle: "மைக்கை அழுத்திப் பேசவும் அல்லது கீழே அறிகுறியை தட்டச்சு செய்யவும்.",
+      thinkingState: "தேடுகிறது...",
+      orbTitle: "Hey Google · குரல் & உரை",
+      orbIdle: "மைக்கை அழுத்திப் பேசவும் அல்லது கீழே உங்கள் கேள்வியைத் தட்டச்சு செய்யவும்.",
       listening: 'கேட்கிறேன்... அறிகுறி அல்லது "நோயாளி", "மருத்துவர்" என்று சொல்லுங்கள்',
       heard: "நீங்கள் சொன்னது:",
       speakBtn: "பேசுங்கள்",
@@ -80,52 +97,53 @@
       hearBtn: "மீண்டும் கேள்",
       muteLabel: "தானியங்கி குரல்",
       clearLabel: "அழி",
-      settingsLabel: "AI அமைப்பு",
-      inputPlaceholder: "உங்கள் அறிகுறி அல்லது மருத்துவக் கேள்வியை தட்டச்சு செய்யவும்...",
+      settingsLabel: "Google Assistant அமைப்புகள்",
+      inputPlaceholder: "Google Assistant-இடம் அறிகுறி அல்லது கேள்வியைக் கேளுங்கள்...",
       send: "கேள்",
       noMic: "குரல் பதிவு Chrome அல்லது Edge-இல் வேலை செய்யும். கீழே தட்டச்சு செய்யலாம்.",
       micDenied: "மைக்ரோஃபோன் அனுமதி தேவை. கீழே தட்டச்சு செய்யவும்.",
       noVoice: "இந்த சாதனத்தில் தமிழ் குரல் இல்லை; உரை பதில் காட்டப்பட்டுள்ளது.",
       welcome: {
         urgency: "consult",
-        badge: "MEDORA AI தயார்",
-        title: "வணக்கம்! நான் MEDORA, உங்கள் மருத்துவ AI உதவியாளர்.",
-        body: "காய்ச்சல், தலைவலி, இருமல் போன்ற அறிகுறிகளைச் சொல்லுங்கள் அல்லது நோயாளி, மருத்துவர், அவசரம் எனக் கேளுங்கள்.",
+        badge: "Google Assistant தயார்",
+        title: "வணக்கம்! நான் உங்கள் MEDORA Google Assistant.",
+        body: "காய்ச்சல், தலைவலி, இருமல் போன்ற அறிகுறிகளைச் சொல்லுங்கள், Google Maps-இல் மருத்துவமனைகளைத் தேடுங்கள் அல்லது நோயாளி, மருத்துவர், அவசரம் எனக் கேளுங்கள்.",
         steps: [
-          "தமிழ், ஆங்கிலம், இந்தியில் உடனடி மருத்துவ வழிகாட்டுதல்",
-          "அறிகுறி தீவிரத்தை அறியும் AI பரிசோதனை",
+          "தமிழ், ஆங்கிலம், இந்தியில் குரல் & உரை உதவி",
+          "அறிகுறி வழிகாட்டுதல் & Google Search / Maps இணைப்புகள்",
           "அவசர நிலையில் 108 / 112 நேரடி உதவி"
         ],
         actions: [
-          { label: "நோயாளி பகுதி", href: "Patient.html" },
-          { label: "நேரம் முன்பதிவு", href: "Patient.html#appointments" }
+          { label: "Google Assistant திற", href: "https://assistant.google.com/", external: true },
+          { label: "அருகிலுள்ள மருத்துவமனைகள்", href: "https://www.google.com/maps/search/hospitals+near+me", external: true },
+          { label: "நோயாளி பகுதி", href: "patient.html" }
         ]
       },
       chips: [
         { label: "காய்ச்சல் & உடல் வலி", cmd: "எனக்கு காய்ச்சல் மற்றும் உடல் வலி உள்ளது" },
         { label: "நெஞ்சு வலி", cmd: "திடீர் நெஞ்சு வலி மற்றும் மூச்சுத் திணறல்" },
-        { label: "தலைவலி & மயக்கம்", cmd: "கடுமையான தலைவலி மற்றும் மயக்கம்" },
+        { label: "அருகிலுள்ள மருத்துவமனை", cmd: "அருகிலுள்ள மருத்துவமனைகளைக் காட்டு" },
         { label: "நோயாளி பகுதி", cmd: "நோயாளி பகுதியைத் திற" }
       ],
-      fabLabel: "MEDORA AI உதவி"
+      fabLabel: "Google Assistant"
     },
     hi: {
       htmlLang: "hi",
       voiceLang: "hi-IN",
-      brandSub: "क्लिनिकल वॉइस व AI ट्रायज",
+      brandSub: "क्लिनिकल वॉइस व Google Assistant",
       navHome: "होम",
       navPatient: "मरीज़ पोर्टल",
       navDoctor: "डॉक्टर पोर्टल",
       navEmergency: "आपातकाल",
       emergency: "आपातकाल",
-      assistantName: "MEDORA क्लिनिकल AI",
-      assistantSub: "बहुभाषी स्वास्थ्य सहायक",
+      assistantName: "Google Assistant",
+      assistantSub: "Hey Google · वॉइस और स्वास्थ्य मदद",
       ready: "तैयार",
       speakingState: "बोल रहा है",
       listeningState: "सुन रहा है",
-      thinkingState: "विश्लेषण...",
-      orbTitle: "वॉइस और टेक्स्ट ट्रायज",
-      orbIdle: "बोलने के लिए माइक दबाएँ या नीचे अपने लक्षण लिखें।",
+      thinkingState: "खोज रहा है...",
+      orbTitle: "Hey Google · वॉइस और टेक्स्ट",
+      orbIdle: "बोलने के लिए माइक दबाएँ या नीचे अपने लक्षण या सवाल लिखें।",
       listening: 'सुन रहा हूँ... लक्षण बताएं या "मरीज़", "डॉक्टर", "आपातकाल" बोलें',
       heard: "आपने कहा:",
       speakBtn: "बोलें",
@@ -133,34 +151,35 @@
       hearBtn: "फिर सुनें",
       muteLabel: "ऑटो-वॉइस",
       clearLabel: "साफ़ करें",
-      settingsLabel: "AI मॉडल",
-      inputPlaceholder: "लक्षण लिखें, स्वास्थ्य प्रश्न पूछें या कमांड दें...",
+      settingsLabel: "Google Assistant सेटिंग्स",
+      inputPlaceholder: "Google Assistant से स्वास्थ्य प्रश्न पूछें या सर्च करें...",
       send: "पूछें",
       noMic: "वॉइस पहचान Chrome या Edge में चलती है। आप नीचे टाइप कर सकते हैं।",
       micDenied: "माइक्रोफ़ोन अनुमति नहीं मिली। कृपया नीचे टाइप करें।",
       noVoice: "इस डिवाइस में हिन्दी आवाज़ उपलब्ध नहीं है; टेक्स्ट उत्तर दिखाया गया है।",
       welcome: {
         urgency: "consult",
-        badge: "MEDORA AI तैयार",
-        title: "नमस्ते! मैं MEDORA, आपका क्लिनिकल AI सहायक हूँ।",
-        body: "अपने लक्षण (जैसे बुखार, सिरदर्द, खांसी, सीने में दर्द) बताएं, या मरीज़, डॉक्टर या आपातकाल पोर्टल खोलने को कहें।",
+        badge: "Google Assistant तैयार",
+        title: "नमस्ते! मैं MEDORA के लिए आपका Google Assistant हूँ।",
+        body: "अपने लक्षण (बुखार, सिरदर्द, खांसी, सीने में दर्द) बताएं, Google Maps पर नजदीकी अस्पताल खोजें, या मरीज़, डॉक्टर या आपातकाल पोर्टल खोलें।",
         steps: [
-          "हिन्दी, अंग्रेज़ी और तमिल में तुरंत स्वास्थ्य मार्गदर्शन",
-          "लक्षणों की गंभीरता के अनुसार प्राथमिक ट्रायज",
-          "आपात स्थिति में 108 / 112 पर तुरंत सहायता"
+          "हिन्दी, अंग्रेज़ी और तमिल में वॉइस व टेक्स्ट सहायता",
+          "तुरंत लक्षण मार्गदर्शन व Google Search / Maps लिंक",
+          "आपात स्थिति में 108 / 112 पर सीधी मदद"
         ],
         actions: [
-          { label: "मरीज़ पोर्टल खोलें", href: "Patient.html" },
-          { label: "अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }
+          { label: "Google Assistant खोलें", href: "https://assistant.google.com/", external: true },
+          { label: "नजदीकी अस्पताल (Maps)", href: "https://www.google.com/maps/search/hospitals+near+me", external: true },
+          { label: "मरीज़ पोर्टल", href: "patient.html" }
         ]
       },
       chips: [
         { label: "बुखार और बदन दर्द", cmd: "मुझे कल से बुखार और बदन दर्द है" },
         { label: "सीने में दर्द", cmd: "अचानक सीने में दर्द और सांस फूलना" },
-        { label: "सिरदर्द और चक्कर", cmd: "मुझे तेज सिरदर्द और चक्कर आ रहे हैं" },
+        { label: "नजदीकी अस्पताल खोजें", cmd: "नजदीकी अस्पताल खोजें" },
         { label: "मरीज़ पोर्टल", cmd: "मरीज़ पोर्टल खोलें" }
       ],
-      fabLabel: "MEDORA AI पूछें"
+      fabLabel: "Google Assistant"
     }
   };
 
@@ -189,22 +208,22 @@
     return code;
   }
 
-  function getAiConfig() {
+  function getGoogleConfig() {
     try {
-      const raw = localStorage.getItem("medoraAiConfig");
-      return raw ? JSON.parse(raw) : { provider: "builtin", apiKey: "", model: "" };
+      const raw = localStorage.getItem("medoraGaConfig");
+      return raw ? JSON.parse(raw) : { mode: "builtin", apiKey: "", model: "" };
     } catch (e) {
-      return { provider: "builtin", apiKey: "", model: "" };
+      return { mode: "builtin", apiKey: "", model: "" };
     }
   }
 
-  function saveAiConfig(cfg) {
+  function saveGoogleConfig(cfg) {
     try {
-      localStorage.setItem("medoraAiConfig", JSON.stringify(cfg));
+      localStorage.setItem("medoraGaConfig", JSON.stringify(cfg));
     } catch (e) {}
   }
 
-  /* ===== Knowledge Base for Clinical Triage ===== */
+  /* ===== Knowledge Base for Clinical Triage & Google Actions ===== */
   const CLINICAL_RULES = [
     {
       id: "emergency_redflag",
@@ -229,7 +248,8 @@
           warning: "Every minute matters for chest pain, breathing trouble, heavy bleeding, or stroke signs.",
           actions: [
             { label: "Open Emergency SOS", href: "emergency.html", danger: true },
-            { label: "Call 108 Now", href: "tel:108", danger: true }
+            { label: "Call 108 Now", href: "tel:108", danger: true },
+            { label: "Nearest Hospitals (Google Maps)", href: "https://www.google.com/maps/search/emergency+hospital+near+me", external: true }
           ]
         },
         ta: {
@@ -244,7 +264,8 @@
           warning: "நெஞ்சு வலி, மூச்சுத் திணறல், அதிக ரத்தப்போக்கு அல்லது பக்கவாத அறிகுறிகளில் ஒவ்வொரு நிமிடமும் முக்கியம்.",
           actions: [
             { label: "அவசர உதவி பக்கம்", href: "emergency.html", danger: true },
-            { label: "108 அழைக்கவும்", href: "tel:108", danger: true }
+            { label: "108 அழைக்கவும்", href: "tel:108", danger: true },
+            { label: "அருகிலுள்ள மருத்துவமனைகள்", href: "https://www.google.com/maps/search/emergency+hospital+near+me", external: true }
           ]
         },
         hi: {
@@ -259,7 +280,104 @@
           warning: "सीने में दर्द, सांस फूलना, भारी रक्तस्राव या स्ट्रोक के संकेतों में हर मिनट कीमती है।",
           actions: [
             { label: "आपातकाल SOS खोलें", href: "emergency.html", danger: true },
-            { label: "108 पर कॉल करें", href: "tel:108", danger: true }
+            { label: "108 पर कॉल करें", href: "tel:108", danger: true },
+            { label: "नजदीकी अस्पताल (Google Maps)", href: "https://www.google.com/maps/search/emergency+hospital+near+me", external: true }
+          ]
+        }
+      }
+    },
+    {
+      id: "google_maps_hospitals",
+      urgency: "consult",
+      keywords: [
+        "hospital", "clinic", "pharmacy", "near me", "nearby", "google maps", "maps",
+        "மருத்துவமனை", "அருகிலுள்ள", "अस्पताल", "नजदीकी"
+      ],
+      reply: {
+        en: {
+          badge: "Google Maps · Nearby Care",
+          title: "Find Nearby Hospitals & Clinics on Google Maps",
+          body: "Open Google Maps to view emergency rooms, hospitals, clinics, and pharmacies near your current location with live directions.",
+          steps: [
+            "Tap below to search hospitals or pharmacies near you on Google Maps.",
+            "In an emergency, also use MEDORA Emergency SOS to share your GPS coordinates."
+          ],
+          actions: [
+            { label: "Hospitals Near Me (Maps)", href: "https://www.google.com/maps/search/hospitals+near+me", external: true },
+            { label: "Pharmacies Near Me (Maps)", href: "https://www.google.com/maps/search/pharmacy+near+me", external: true },
+            { label: "Emergency SOS", href: "emergency.html" }
+          ]
+        },
+        ta: {
+          badge: "Google Maps · அருகிலுள்ள சேவை",
+          title: "அருகிலுள்ள மருத்துவமனைகள் (Google Maps)",
+          body: "உங்கள் இருப்பிடத்திற்கு அருகிலுள்ள மருத்துவமனைகள் மற்றும் மருந்தகங்களை Google Maps-இல் உடனே பார்க்கலாம்.",
+          steps: [
+            "கீழேயுள்ள இணைப்பைத் தட்டி Google Maps-இல் வழியைப் பார்க்கவும்.",
+            "அவசர நிலையில் MEDORA அவசரப் பக்கத்தில் GPS இருப்பிடத்தைப் பகிரவும்."
+          ],
+          actions: [
+            { label: "மருத்துவமனைகள் (Maps)", href: "https://www.google.com/maps/search/hospitals+near+me", external: true },
+            { label: "மருந்தகங்கள் (Maps)", href: "https://www.google.com/maps/search/pharmacy+near+me", external: true }
+          ]
+        },
+        hi: {
+          badge: "Google Maps · नजदीकी देखभाल",
+          title: "Google Maps पर नजदीकी अस्पताल खोजें",
+          body: "अपने वर्तमान स्थान के पास अस्पताल, क्लिनिक और मेडिकल स्टोर देखने के लिए Google Maps खोलें।",
+          steps: [
+            "दिशा और दूरी देखने के लिए नीचे Google Maps बटन पर टैप करें।",
+            "आपातकाल में GPS लोकेशन साझा करने के लिए Emergency SOS खोलें।"
+          ],
+          actions: [
+            { label: "नजदीकी अस्पताल (Maps)", href: "https://www.google.com/maps/search/hospitals+near+me", external: true },
+            { label: "नजदीकी मेडिकल स्टोर (Maps)", href: "https://www.google.com/maps/search/pharmacy+near+me", external: true }
+          ]
+        }
+      }
+    },
+    {
+      id: "google_assistant_launch",
+      urgency: "consult",
+      keywords: ["hey google", "ok google", "google assistant", "open google", "கூகுள்", "गूगल"],
+      reply: {
+        en: {
+          badge: "Google Assistant",
+          title: "Connected to Google Assistant",
+          body: "You can speak or type any health question right here, search Google, or open the official Google Assistant app/portal.",
+          steps: [
+            "Say symptoms like 'fever and cough' or 'chest pain' for instant guidance.",
+            "Say 'Find hospitals near me' to open Google Maps, or launch Google Assistant directly below."
+          ],
+          actions: [
+            { label: "Launch Google Assistant", href: "https://assistant.google.com/", external: true },
+            { label: "Open Google Search", href: "https://www.google.com/", external: true }
+          ]
+        },
+        ta: {
+          badge: "Google Assistant",
+          title: "Google Assistant இணைக்கப்பட்டது",
+          body: "நீங்கள் இங்கேயே உங்கள் மருத்துவக் கேள்விகளைக் கேட்கலாம் அல்லது Google Assistant / Google தேடலைத் திறக்கலாம்.",
+          steps: [
+            "காய்ச்சல், தலைவலி போன்ற அறிகுறிகளைக் கேட்டால் உடனடி வழிகாட்டுதல் கிடைக்கும்.",
+            "கீழேயுள்ள பொத்தான் மூலம் Google Assistant-ஐ நேரடியாகத் திறக்கலாம்."
+          ],
+          actions: [
+            { label: "Google Assistant திற", href: "https://assistant.google.com/", external: true },
+            { label: "Google தேடல்", href: "https://www.google.com/", external: true }
+          ]
+        },
+        hi: {
+          badge: "Google Assistant",
+          title: "Google Assistant सक्रिय है",
+          body: "आप यहीं बोलकर या लिखकर अपने लक्षण पूछ सकते हैं, या सीधे आधिकारिक Google Assistant व Google Search खोल सकते हैं।",
+          steps: [
+            "बुखार, सिरदर्द या खांसी जैसे लक्षण बताएं या पोर्टल खोलने को कहें।",
+            "नीचे दिए लिंक से Google Assistant या Google Search खोलें।"
+          ],
+          actions: [
+            { label: "Google Assistant खोलें", href: "https://assistant.google.com/", external: true },
+            { label: "Google Search खोलें", href: "https://www.google.com/", external: true }
           ]
         }
       }
@@ -296,7 +414,7 @@
     {
       id: "nav_patient",
       urgency: "consult",
-      navigateTo: "Patient.html",
+      navigateTo: "patient.html",
       keywords: ["open patient", "patient portal", "patient dashboard", "book appointment", "appointment", "medical record", "medicine reminder", "நோயாளி", "நேரம் முன்பதிவு", "मरीज़", "अपॉइंटमेंट"],
       reply: {
         en: {
@@ -305,23 +423,23 @@
           body: "You can book doctor appointments, review your medical records, track medication reminders, and run detailed symptom checks.",
           steps: ["Interactive Symptom Checker", "Doctor Appointment Scheduler", "Prescription & Medicine Tracker"],
           actions: [
-            { label: "Go to Patient Portal", href: "Patient.html" },
-            { label: "Book Appointment", href: "Patient.html#appointments" }
+            { label: "Go to Patient Portal", href: "patient.html" },
+            { label: "Book Appointment", href: "patient.html#appointments" }
           ]
         },
         ta: {
           badge: "வழிகாட்டி · நோயாளி பகுதி",
           title: "நோயாளி பகுதியைத் திறக்கிறேன்",
           body: "மருத்துவர் நேரம் முன்பதிவு, மருத்துவ ஆவணங்கள் மற்றும் மருந்து நினைவூட்டல்களை இங்கே பார்க்கலாம்.",
-          steps: ["AI அறிகுறி பரிசோதனை", "மருத்துவர் நேரம் முன்பதிவு", "மருந்து நினைவூட்டல்"],
-          actions: [{ label: "நோயாளி பகுதிக்குச் செல்", href: "Patient.html" }]
+          steps: ["அறிகுறி பரிசோதனை", "மருத்துவர் நேரம் முன்பதிவு", "மருந்து நினைவூட்டல்"],
+          actions: [{ label: "நோயாளி பகுதிக்குச் செல்", href: "patient.html" }]
         },
         hi: {
           badge: "नेविगेशन · मरीज़ पोर्टल",
           title: "मरीज़ पोर्टल खोल रहा हूँ",
           body: "यहाँ आप डॉक्टर अपॉइंटमेंट बुक कर सकते हैं, मेडिकल रिकॉर्ड देख सकते हैं और दवा रिमाइंडर सेट कर सकते हैं।",
-          steps: ["AI लक्षण जांच", "अपॉइंटमेंट बुकिंग", "दवा रिमाइंडर ट्रैकर"],
-          actions: [{ label: "मरीज़ पोर्टल खोलें", href: "Patient.html" }]
+          steps: ["लक्षण जांच", "अपॉइंटमेंट बुकिंग", "दवा रिमाइंडर ट्रैकर"],
+          actions: [{ label: "मरीज़ पोर्टल खोलें", href: "patient.html" }]
         }
       }
     },
@@ -334,22 +452,22 @@
         en: {
           badge: "Navigation · Doctor Portal",
           title: "Opening Clinician Workspace",
-          body: "Access the live patient triage queue, AI SOAP note generator, differential decision support, and today's clinic schedule.",
-          steps: ["Prioritized Triage Queue", "AI Clinical Scribe & SOAP Notes", "Appointment Schedule Overview"],
+          body: "Access the live patient triage queue, SOAP note generator, differential decision support, and today's clinic schedule.",
+          steps: ["Prioritized Triage Queue", "Clinical Scribe & SOAP Notes", "Appointment Schedule Overview"],
           actions: [{ label: "Go to Doctor Portal", href: "doctor.html" }]
         },
         ta: {
           badge: "வழிகாட்டி · மருத்துவர் பகுதி",
           title: "மருத்துவர் பணிப்பகுதியைத் திறக்கிறேன்",
-          body: "நோயாளி முன்னுரிமைப் பட்டியல், AI SOAP குறிப்பு உருவாக்கி மற்றும் இன்றைய அட்டவணையைப் பார்க்கலாம்.",
-          steps: ["நோயாளி வரிசை", "AI மருத்துவ குறிப்பு (SOAP)", "மருத்துவ அட்டவணை"],
+          body: "நோயாளி முன்னுரிமைப் பட்டியல், SOAP குறிப்பு உருவாக்கி மற்றும் இன்றைய அட்டவணையைப் பார்க்கலாம்.",
+          steps: ["நோயாளி வரிசை", "மருத்துவ குறிப்பு (SOAP)", "மருத்துவ அட்டவணை"],
           actions: [{ label: "மருத்துவர் பகுதிக்குச் செல்", href: "doctor.html" }]
         },
         hi: {
           badge: "नेविगेशन · डॉक्टर पोर्टल",
           title: "डॉक्टर क्लिनिकल डैशबोर्ड खोल रहा हूँ",
-          body: "यहाँ मरीज़ ट्रायज कतार, AI SOAP नोट जनरेटर और आज का क्लिनिक शेड्यूल उपलब्ध है।",
-          steps: ["प्राथमिकता ट्रायज कतार", "AI क्लिनिकल SOAP नोट्स", "क्लिनिक शेड्यूल"],
+          body: "यहाँ मरीज़ ट्रायज कतार, SOAP नोट जनरेटर और आज का क्लिनिक शेड्यूल उपलब्ध है।",
+          steps: ["प्राथमिकता ट्रायज कतार", "क्लिनिकल SOAP नोट्स", "क्लिनिक शेड्यूल"],
           actions: [{ label: "डॉक्टर पोर्टल खोलें", href: "doctor.html" }]
         }
       }
@@ -370,7 +488,7 @@
           ],
           warning: "Seek urgent care immediately if fever comes with stiff neck, confusion, persistent vomiting, or breathing trouble.",
           actions: [
-            { label: "Book General Physician", href: "Patient.html#appointments" },
+            { label: "Book General Physician", href: "patient.html#appointments" },
             { label: "Check Emergency Signs", href: "emergency.html" }
           ]
         },
@@ -384,7 +502,7 @@
             "102°F-க்கு மேல் காய்ச்சல் இருந்தாலோ 2 நாட்களுக்கு மேல் நீடித்தாலோ மருத்துவரை அணுகவும்."
           ],
           warning: "கழுத்து விறைப்பு, மயக்கம், தொடர்ந்து வாந்தி அல்லது மூச்சுத் திணறல் இருந்தால் உடனே அவசர உதவி பெறவும்.",
-          actions: [{ label: "மருத்துவரை முன்பதிவு செய்", href: "Patient.html#appointments" }]
+          actions: [{ label: "மருத்துவரை முன்பதிவு செய்", href: "patient.html#appointments" }]
         },
         hi: {
           badge: "ट्रायज · निगरानी आवश्यक",
@@ -396,7 +514,7 @@
             "यदि बुखार 102°F (38.9°C) से अधिक है या 48 घंटे से ज्यादा रहे तो डॉक्टर को दिखाएं।"
           ],
           warning: "गर्दन में अकड़न, भ्रम, लगातार उल्टी या सांस लेने में तकलीफ हो तो तुरंत आपातकालीन देखभाल लें।",
-          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }]
+          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "patient.html#appointments" }]
         }
       }
     },
@@ -415,7 +533,7 @@
             "Avoid bright screens and skip caffeine overload until symptoms settle."
           ],
           warning: "Call 108 if headache is sudden & severe, or accompanied by vision loss, slurred speech, weakness on one side, or high fever.",
-          actions: [{ label: "Schedule Neuro / GP Visit", href: "Patient.html#appointments" }]
+          actions: [{ label: "Schedule Neuro / GP Visit", href: "patient.html#appointments" }]
         },
         ta: {
           badge: "ஆலோசனை · சுய பராமரிப்பு",
@@ -427,7 +545,7 @@
             "மொபைல்/கணினி திரையைத் தவிர்த்து ஓய்வெடுக்கவும்."
           ],
           warning: "திடீர் கடுமையான தலைவலி, பார்வை மங்கல், பேச்சு குழறல் அல்லது ஒரு பக்க பலவீனம் இருந்தால் உடனே 108 அழைக்கவும்.",
-          actions: [{ label: "மருத்துவர் ஆலோசனை", href: "Patient.html#appointments" }]
+          actions: [{ label: "மருத்துவர் ஆலோசனை", href: "patient.html#appointments" }]
         },
         hi: {
           badge: "ट्रायज · स्व-देखभाल / परामर्श",
@@ -439,7 +557,7 @@
             "स्क्रीन से दूरी रखें और पूरी नींद लें।"
           ],
           warning: "यदि सिरदर्द अचानक बहुत तेज हो या धुंधला दिखना, बोलने में दिक्कत या कमजोरी हो, तो तुरंत 108 पर कॉल करें।",
-          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }]
+          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "patient.html#appointments" }]
         }
       }
     },
@@ -458,7 +576,7 @@
             "Book a doctor review if cough persists beyond 10 days, produces blood, or causes wheezing."
           ],
           warning: "Seek urgent care if breathing becomes fast/labored, lips turn bluish, or chest pain develops.",
-          actions: [{ label: "Book ENT / Physician", href: "Patient.html#appointments" }]
+          actions: [{ label: "Book ENT / Physician", href: "patient.html#appointments" }]
         },
         ta: {
           badge: "ஆலோசனை · சுவாசப் பராமரிப்பு",
@@ -470,7 +588,7 @@
             "10 நாட்களுக்கு மேல் இருமல் தொடர்ந்தால் மருத்துவரைச் சந்திக்கவும்."
           ],
           warning: "மூச்சு விடுவதில் சிரமம், இளைப்பு அல்லது நெஞ்சு வலி ஏற்பட்டால் உடனே மருத்துவ உதவி பெறவும்.",
-          actions: [{ label: "மருத்துவர் நேரம் முன்பதிவு", href: "Patient.html#appointments" }]
+          actions: [{ label: "மருத்துவர் நேரம் முன்பதிவு", href: "patient.html#appointments" }]
         },
         hi: {
           badge: "ट्रायज · श्वसन देखभाल",
@@ -482,7 +600,7 @@
             "यदि खांसी 10 दिन से अधिक रहे या बलगम में खून आए तो डॉक्टर को दिखाएं।"
           ],
           warning: "सांस लेने में कठिनाई, सीटी जैसी आवाज (व्हीज़िंग) या सीने में दर्द होने पर तुरंत डॉक्टर से मिलें।",
-          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }]
+          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "patient.html#appointments" }]
         }
       }
     },
@@ -501,7 +619,7 @@
             "Seek care if pain localizes sharply to the lower-right abdomen or vomiting prevents keeping fluids down."
           ],
           warning: "Urgent evaluation is needed for severe rigid abdominal pain, black/bloody stools, or signs of dehydration.",
-          actions: [{ label: "Book Gastroenterology / GP", href: "Patient.html#appointments" }]
+          actions: [{ label: "Book Gastroenterology / GP", href: "patient.html#appointments" }]
         },
         ta: {
           badge: "ஆலோசனை · செரிமான நலம்",
@@ -513,7 +631,7 @@
             "தொடர்ந்து வாந்தி அல்லது கடுமையான வலி இருந்தால் மருத்துவரை அணுகவும்."
           ],
           warning: "வயிற்றுப் பகுதியில் கடுமையான வலி, மலத்தில் ரத்தம் அல்லது அதிக மயக்கம் இருந்தால் உடனே மருத்துவமனை செல்லவும்.",
-          actions: [{ label: "மருத்துவர் நேரம் முன்பதிவு", href: "Patient.html#appointments" }]
+          actions: [{ label: "மருத்துவர் நேரம் முன்பதிவு", href: "patient.html#appointments" }]
         },
         hi: {
           badge: "ट्रायज · पाचन स्वास्थ्य",
@@ -525,7 +643,7 @@
             "यदि लगातार उल्टी हो या 24 घंटे से अधिक दस्त रहें तो डॉक्टर से सलाह लें।"
           ],
           warning: "पेट में असहनीय दर्द, मल में खून या गंभीर कमजोरी होने पर तुरंत चिकित्सा सहायता लें।",
-          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }]
+          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "patient.html#appointments" }]
         }
       }
     },
@@ -545,8 +663,8 @@
           ],
           warning: "BP ≥ 180/120 with headache/chest pain, or severe confusion from low sugar requires emergency care.",
           actions: [
-            { label: "View Medical Records", href: "Patient.html#records" },
-            { label: "Medicine Reminders", href: "Patient.html#reminders" }
+            { label: "View Medical Records", href: "patient.html#records" },
+            { label: "Medicine Reminders", href: "patient.html#reminders" }
           ]
         },
         ta: {
@@ -559,7 +677,7 @@
             "மருந்து நேரத்தை நோயாளி பகுதியில் பதிவு செய்யவும்."
           ],
           warning: "BP 180/120-க்கு மேல் நெஞ்சு வலியுடன் இருந்தால் உடனே அவசர உதவி பெறவும்.",
-          actions: [{ label: "மருந்து நினைவூட்டல்", href: "Patient.html#reminders" }]
+          actions: [{ label: "மருந்து நினைவூட்டல்", href: "patient.html#reminders" }]
         },
         hi: {
           badge: "ट्रायज · क्रॉनिक केयर",
@@ -571,7 +689,7 @@
             "अपनी दवा का समय मरीज़ पोर्टल में ट्रैक करें।"
           ],
           warning: "BP ≥ 180/120 के साथ सीने में दर्द या बेहोशी होने पर तुरंत 108 पर कॉल करें।",
-          actions: [{ label: "दवा रिमाइंडर देखें", href: "Patient.html#reminders" }]
+          actions: [{ label: "दवा रिमाइंडर देखें", href: "patient.html#reminders" }]
         }
       }
     },
@@ -590,7 +708,7 @@
             "Consult a doctor if pain limits mobility or a rash spreads rapidly with fever."
           ],
           warning: "Swelling of lips/tongue or trouble breathing with a rash indicates anaphylaxis — call 108 immediately.",
-          actions: [{ label: "Book Specialist Visit", href: "Patient.html#appointments" }]
+          actions: [{ label: "Book Specialist Visit", href: "patient.html#appointments" }]
         },
         ta: {
           badge: "ஆலோசனை · வலி / தோல் பராமரிப்பு",
@@ -602,7 +720,7 @@
             "வலி அதிகமானால் மருத்துவரை அணுகவும்."
           ],
           warning: "உதடு/நாக்கு வீக்கம் அல்லது மூச்சுத் திணறலுடன் தடிப்பு இருந்தால் உடனே 108 அழைக்கவும்.",
-          actions: [{ label: "மருத்துவர் முன்பதிவு", href: "Patient.html#appointments" }]
+          actions: [{ label: "மருத்துவர் முன்பதிவு", href: "patient.html#appointments" }]
         },
         hi: {
           badge: "ट्रायज · दर्द / त्वचा देखभाल",
@@ -614,7 +732,7 @@
             "यदि सूजन बढ़े या बुखार साथ हो तो डॉक्टर से परामर्श लें।"
           ],
           warning: "चकत्तों के साथ होंठ/जीभ सूजने या सांस फूलने पर तुरंत 108 पर कॉल करें।",
-          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }]
+          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "patient.html#appointments" }]
         }
       }
     },
@@ -633,8 +751,8 @@
             "For sleep or stress support, maintain regular sleep hours and reduce caffeine after 2 PM."
           ],
           actions: [
-            { label: "Open Medicine Reminders", href: "Patient.html#reminders" },
-            { label: "View Prescriptions", href: "Patient.html#records" }
+            { label: "Open Medicine Reminders", href: "patient.html#reminders" },
+            { label: "View Prescriptions", href: "patient.html#records" }
           ]
         },
         ta: {
@@ -646,7 +764,7 @@
             "உங்கள் மருந்துப் பட்டியல் மற்றும் ஒவ்வாமை விவரங்களை தயாராக வைத்திருக்கவும்.",
             "நல்ல தூக்கத்திற்கு தினமும் ஒரே நேரத்தில் தூங்கும் பழக்கத்தை கடைப்பிடிக்கவும்."
           ],
-          actions: [{ label: "மருந்து நினைவூட்டல்", href: "Patient.html#reminders" }]
+          actions: [{ label: "மருந்து நினைவூட்டல்", href: "patient.html#reminders" }]
         },
         hi: {
           badge: "मार्गदर्शन · दवा और स्वास्थ्य",
@@ -657,17 +775,19 @@
             "डॉक्टर से मिलते समय अपनी सभी दवाओं और एलर्जी की सूची साथ रखें।",
             "बेहतर नींद व तनाव कम करने के लिए नियमित दिनचर्या अपनाएँ।"
           ],
-          actions: [{ label: "दवा रिमाइंडर खोलें", href: "Patient.html#reminders" }]
+          actions: [{ label: "दवा रिमाइंडर खोलें", href: "patient.html#reminders" }]
         }
       }
     }
   ];
 
+  function buildGoogleSearchUrl(query) {
+    return `https://www.google.com/search?q=${encodeURIComponent(query)}`;
+  }
+
   function buildFallbackResponse(raw, lang, history) {
-    const t = I18N[lang];
     const n = norm(raw);
 
-    // Check if user is following up with duration or severity (e.g., "since 3 days", "102", "for a child")
     const hasDurationOrSeverity = /\b(\d+\s*(day|days|hr|hours|week|நாள்|दिन|घंटे)|10[0-5]|child|kid|baby|elderly|pregnant)\b/i.test(raw);
     const lastUserSymptom = [...(history || [])].reverse().find((m) => m.role === "user" && !/\b(\d+\s*(day|days)|child|10[0-5])\b/i.test(m.text));
 
@@ -675,32 +795,38 @@
       if (lang === "ta") {
         return {
           urgency: "consult",
-          badge: "தொடர் மருத்துவ மதிப்பீடு",
+          badge: "Google Assistant · தொடர் மதிப்பீடு",
           title: "கூடுதல் தகவலுடன் ஆலோசனை",
           body: `"${lastUserSymptom.text}" உடன் "${raw}" என்ற தகவலைக் கணக்கில் கொண்டு, மருத்துவரை நேரடியாகவோ தொலைபேசி மூலமோ கலந்தாலோசிப்பது பாதுகாப்பானது.`,
           steps: [
             "அறிகுறி 48 மணி நேரத்திற்கு மேல் இருந்தாலோ குழந்தை/முதியவர் பாதிப்படைந்தாலோ மருத்துவர் பரிசோதனை அவசியம்.",
             "உங்கள் வெப்பநிலை மற்றும் அறிகுறிகளின் நேரத்தை நோயாளி பகுதியில் பதிவு செய்யவும்."
           ],
-          actions: [{ label: "மருத்துவர் நேரம் முன்பதிவு", href: "Patient.html#appointments" }]
+          actions: [
+            { label: "மருத்துவர் நேரம் முன்பதிவு", href: "patient.html#appointments" },
+            { label: "Google-இல் தேடு", href: buildGoogleSearchUrl(`${lastUserSymptom.text} ${raw}`), external: true }
+          ]
         };
       }
       if (lang === "hi") {
         return {
           urgency: "consult",
-          badge: "फॉलो-अप क्लिनिकल मूल्यांकन",
+          badge: "Google Assistant · फॉलो-अप सलाह",
           title: "अतिरिक्त विवरण के आधार पर सलाह",
           body: `"${lastUserSymptom.text}" के साथ "${raw}" को देखते हुए, डॉक्टर से परामर्श लेना सबसे सुरक्षित कदम है।`,
           steps: [
             "यदि लक्षण 48 घंटे से अधिक रहें, या बुखार 102°F+ हो, या मामला बच्चे/बुजुर्ग का हो तो तुरंत डॉक्टर को दिखाएं।",
             "मरीज़ पोर्टल में अपॉइंटमेंट बुक करें और लक्षण नोट कर लें।"
           ],
-          actions: [{ label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "Patient.html#appointments" }]
+          actions: [
+            { label: "डॉक्टर अपॉइंटमेंट बुक करें", href: "patient.html#appointments" },
+            { label: "Google पर खोजें", href: buildGoogleSearchUrl(`${lastUserSymptom.text} ${raw}`), external: true }
+          ]
         };
       }
       return {
         urgency: "consult",
-        badge: "Follow-Up Assessment",
+        badge: "Google Assistant · Follow-Up",
         title: "Updated Clinical Guidance",
         body: `Noting "${raw}" alongside your earlier symptom ("${lastUserSymptom.text}"): prolonged symptoms, high temperatures (≥102°F), or vulnerable age groups warrant timely clinical review.`,
         steps: [
@@ -708,13 +834,13 @@
           "Continue hydration and monitor for any red-flag changes (breathing difficulty, confusion, severe pain)."
         ],
         actions: [
-          { label: "Book Same-Day Consult", href: "Patient.html#appointments" },
-          { label: "Emergency Checklist", href: "emergency.html" }
+          { label: "Book Same-Day Consult", href: "patient.html#appointments" },
+          { label: "Search on Google", href: buildGoogleSearchUrl(`${lastUserSymptom.text} ${raw}`), external: true }
         ]
       };
     }
 
-    // Match clinical rules
+    // Match clinical & Google rules
     for (const rule of CLINICAL_RULES) {
       if (rule.keywords.some((kw) => n.includes(norm(kw)))) {
         const localized = rule.reply[lang] || rule.reply.en;
@@ -726,19 +852,21 @@
       }
     }
 
-    // General smart guidance fallback
+    // Google Search / general query fallback
+    const searchUrl = buildGoogleSearchUrl(raw);
     if (lang === "ta") {
       return {
         urgency: "consult",
-        badge: "MEDORA AI வழிகாட்டி",
-        title: "உங்கள் கேள்விக்கான மருத்துவ உதவி",
-        body: `"${raw}" பற்றி மேலும் தெளிவாக உதவ, உங்கள் முக்கிய அறிகுறி (எ.கா. காய்ச்சல், தலைவலி, இருமல், வயிற்று வலி), எத்தனை நாட்களாக உள்ளது என்பதைப் பகிரவும்.`,
+        badge: "Google Assistant",
+        title: "உங்கள் கேள்விக்கான Google Assistant பதில்",
+        body: `"${raw}" பற்றி Google-இல் தேடலாம் அல்லது முக்கிய அறிகுறி (எ.கா. காய்ச்சல், தலைவலி, இருமல், வயிற்று வலி) மற்றும் நாட்களைப் பகிரலாம்.`,
         steps: [
           "அறிகுறியையும் அதன் கால அளவையும் தட்டச்சு செய்யவும் அல்லது பேசவும்.",
-          "மருத்துவர் ஆலோசனைக்கு நோயாளி பகுதியைத் திறக்கலாம்."
+          "கீழேயுள்ள பொத்தான் மூலம் Google-இல் உடனடியாகத் தேடலாம்."
         ],
         actions: [
-          { label: "நோயாளி பகுதி", href: "Patient.html" },
+          { label: "Google-இல் தேடு", href: searchUrl, external: true },
+          { label: "நோயாளி பகுதி", href: "patient.html" },
           { label: "அவசர உதவி", href: "emergency.html", danger: true }
         ]
       };
@@ -746,40 +874,42 @@
     if (lang === "hi") {
       return {
         urgency: "consult",
-        badge: "MEDORA AI सहायक",
-        title: "आपके प्रश्न पर स्वास्थ्य मार्गदर्शन",
-        body: `"${raw}" पर सटीक सहायता के लिए कृपया अपना मुख्य लक्षण (जैसे बुखार, सिरदर्द, खांसी, पेट दर्द) और कितने दिनों से है, यह बताएं।`,
+        badge: "Google Assistant",
+        title: "आपके प्रश्न पर Google Assistant सहायता",
+        body: `"${raw}" के लिए आप सीधे Google पर खोज सकते हैं या अपना मुख्य लक्षण (बुखार, सिरदर्द, खांसी, पेट दर्द) और अवधि बताएं।`,
         steps: [
           "अपने लक्षण और अवधि विस्तार से लिखें या बोलें।",
-          "डॉक्टर से परामर्श के लिए मरीज़ पोर्टल खोलें।"
+          "नीचे दिए बटन से Google पर तुरंत खोजें।"
         ],
         actions: [
-          { label: "मरीज़ पोर्टल", href: "Patient.html" },
+          { label: "Google पर खोजें", href: searchUrl, external: true },
+          { label: "मरीज़ पोर्टल", href: "patient.html" },
           { label: "आपातकाल सहायता", href: "emergency.html", danger: true }
         ]
       };
     }
     return {
       urgency: "consult",
-      badge: "MEDORA AI Assistant",
-      title: "Tell Me a Bit More About How You Feel",
-      body: `I received "${raw}". To give you structured triage guidance, describe your main symptom (e.g., fever, headache, cough, stomach pain, rash) and how long it has lasted.`,
+      badge: "Google Assistant",
+      title: `Google Assistant Results for "${raw}"`,
+      body: `To get structured clinical triage here, describe your main symptom (e.g., fever, headache, cough, stomach pain) and duration—or search Google directly below.`,
       steps: [
-        "Mention duration & severity (e.g., 'fever 101F for 2 days')",
-        "Or ask me to open Patient Portal, Doctor Portal, or Emergency Help"
+        "Search Google directly for instant web results",
+        "Or ask me to open Patient Portal, Doctor Portal, Google Maps hospitals, or Emergency Help"
       ],
       actions: [
-        { label: "Patient Symptom Checker", href: "Patient.html" },
-        { label: "Emergency SOS", href: "emergency.html", danger: true }
+        { label: "Search on Google", href: searchUrl, external: true },
+        { label: "Open Google Assistant", href: "https://assistant.google.com/", external: true },
+        { label: "Patient Portal", href: "patient.html" }
       ]
     };
   }
 
-  /* ===== Optional Live Generative AI (Gemini / OpenAI BYOK) ===== */
-  async function queryExternalLLM(prompt, lang, history, cfg) {
+  /* ===== Optional Google Gemini Integration (Google-Only) ===== */
+  async function queryGoogleGemini(prompt, lang, history, cfg) {
     const langName = lang === "ta" ? "Tamil" : lang === "hi" ? "Hindi" : "English";
     const systemPrompt =
-      `You are MEDORA, a professional, empathetic clinical AI health assistant. Respond strictly in ${langName}. ` +
+      `You are Google Assistant integrated into MEDORA, a helpful, empathetic clinical health and navigation assistant. Respond strictly in ${langName}. ` +
       `Provide structured, safe triage guidance (not a definitive diagnosis). ` +
       `Return ONLY valid JSON with keys: ` +
       `"urgency" ("self-care" | "consult" | "urgent" | "emergency"), ` +
@@ -789,86 +919,57 @@
       `"steps" (array of 2-3 actionable bullet strings), ` +
       `"warning" (optional string for red flags, or empty string).`;
 
-    if (cfg.provider === "gemini") {
-      const model = cfg.model || "gemini-2.5-flash";
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(cfg.apiKey)}`;
-      const histText = (history || []).slice(-4).map((m) => `${m.role}: ${m.text}`).join("\n");
-      const res = await fetch(url, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: `${systemPrompt}\n\nRecent context:\n${histText}\n\nUser: ${prompt}` }] }],
-          generationConfig: { responseMimeType: "application/json", temperature: 0.3 }
-        })
-      });
-      if (!res.ok) throw new Error("Gemini API error");
-      const data = await res.json();
-      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-      return JSON.parse(rawText);
-    }
-
-    if (cfg.provider === "openai") {
-      const model = cfg.model || "gpt-4o-mini";
-      const messages = [
-        { role: "system", content: systemPrompt },
-        ...(history || []).slice(-4).map((m) => ({ role: m.role === "ai" ? "assistant" : "user", content: m.text })),
-        { role: "user", content: prompt }
-      ];
-      const res = await fetch("https://api.openai.com/v1/chat/completions", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${cfg.apiKey}`
-        },
-        body: JSON.stringify({
-          model,
-          messages,
-          temperature: 0.3,
-          response_format: { type: "json_object" }
-        })
-      });
-      if (!res.ok) throw new Error("OpenAI API error");
-      const data = await res.json();
-      const rawText = data?.choices?.[0]?.message?.content || "";
-      return JSON.parse(rawText);
-    }
-
-    return null;
+    const model = cfg.model || "gemini-2.5-flash";
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(cfg.apiKey)}`;
+    const histText = (history || []).slice(-4).map((m) => `${m.role}: ${m.text}`).join("\n");
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: `${systemPrompt}\n\nRecent context:\n${histText}\n\nUser: ${prompt}` }] }],
+        generationConfig: { responseMimeType: "application/json", temperature: 0.3 }
+      })
+    });
+    if (!res.ok) throw new Error("Google Gemini API error");
+    const data = await res.json();
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    return JSON.parse(rawText);
   }
 
   async function analyzeQuery(raw, lang, history) {
     const n = norm(raw);
 
-    // Check explicit language switch words first
     for (const code of Object.keys(LANG_WORDS)) {
       if (LANG_WORDS[code].some((w) => n === norm(w) || n.includes(`switch to ${w}`))) {
         return { switchLanguage: code };
       }
     }
 
-    // Immediate emergency/navigation rules always run deterministically
     const fast = buildFallbackResponse(raw, lang, history);
     if (fast.urgency === "emergency" || fast.navigateTo) {
       return fast;
     }
 
-    const cfg = getAiConfig();
-    if (cfg && cfg.provider !== "builtin" && cfg.apiKey) {
+    const cfg = getGoogleConfig();
+    if (cfg && cfg.mode === "gemini" && cfg.apiKey) {
       try {
-        const llm = await queryExternalLLM(raw, lang, history, cfg);
+        const llm = await queryGoogleGemini(raw, lang, history, cfg);
         if (llm && llm.title && llm.body) {
           return {
             urgency: ["self-care", "consult", "urgent", "emergency"].includes(llm.urgency) ? llm.urgency : "consult",
-            badge: llm.badge || "MEDORA Live AI",
+            badge: llm.badge || "Google Assistant",
             title: llm.title,
             body: llm.body,
             steps: Array.isArray(llm.steps) ? llm.steps : [],
             warning: llm.warning || "",
-            actions: [{ label: I18N[lang].navPatient, href: "Patient.html" }]
+            actions: [
+              { label: "Search on Google", href: buildGoogleSearchUrl(raw), external: true },
+              { label: I18N[lang].navPatient, href: "patient.html" }
+            ]
           };
         }
       } catch (err) {
-        // Gracefully fall back to built-in clinical engine
+        // Fall back to built-in Google Assistant response
       }
     }
 
@@ -890,20 +991,44 @@
       if (callbacks.onEnd) callbacks.onEnd();
       return;
     }
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = I18N[langCode].voiceLang;
-    const v = pickVoice(langCode);
-    if (v) u.voice = v;
-    else if (langCode !== "en" && callbacks.onNoVoice) callbacks.onNoVoice();
-    u.rate = 0.99;
-    u.pitch = 1.02;
-    u.onstart = () => callbacks.onStart && callbacks.onStart();
-    u.onend = u.onerror = () => callbacks.onEnd && callbacks.onEnd();
-    speechSynthesis.speak(u);
+
+    const runSpeak = () => {
+      try {
+        const u = new SpeechSynthesisUtterance(text);
+        global._medoraActiveUtterance = u;
+        u.lang = (I18N[langCode] || I18N.en).voiceLang;
+        const v = pickVoice(langCode);
+        if (v) u.voice = v;
+        else if (langCode !== "en" && callbacks.onNoVoice) callbacks.onNoVoice();
+        u.rate = 0.99;
+        u.pitch = 1.02;
+        u.onstart = () => callbacks.onStart && callbacks.onStart();
+        u.onend = () => {
+          if (global._medoraActiveUtterance === u) global._medoraActiveUtterance = null;
+          if (callbacks.onEnd) callbacks.onEnd();
+        };
+        u.onerror = (err) => {
+          if (global._medoraActiveUtterance === u) global._medoraActiveUtterance = null;
+          if (callbacks.onError) callbacks.onError(err);
+          if (callbacks.onEnd) callbacks.onEnd();
+        };
+        if (speechSynthesis.paused) speechSynthesis.resume();
+        speechSynthesis.speak(u);
+      } catch (err) {
+        if (callbacks.onError) callbacks.onError(err);
+        if (callbacks.onEnd) callbacks.onEnd();
+      }
+    };
+
+    if (speechSynthesis.speaking || speechSynthesis.pending) {
+      speechSynthesis.cancel();
+      setTimeout(runSpeak, 50);
+    } else {
+      runSpeak();
+    }
   }
 
-  /* ===== Reusable AI Console Controller ===== */
+  /* ===== Google Assistant Console Controller ===== */
   function createAssistantController(opts) {
     const {
       rootEl,
@@ -926,7 +1051,7 @@
     let autoVoice = true;
     let isListening = false;
     let recognition = null;
-    let lastAiSpeech = "";
+    let lastSpeech = "";
     const history = [];
 
     const T = () => I18N[currentLang];
@@ -965,13 +1090,13 @@
     function appendThinkingBubble() {
       const row = document.createElement("div");
       row.className = "msg-row ai";
-      row.innerHTML = `<div class="msg-bubble"><div class="typing-dots"><span></span><span></span><span></span></div></div>`;
+      row.innerHTML = `<div class="msg-bubble"><div class="typing-dots ga-typing"><span></span><span></span><span></span><span></span></div></div>`;
       feedEl.appendChild(row);
       feedEl.scrollTop = feedEl.scrollHeight;
       return row;
     }
 
-    function appendAiCard(res) {
+    function appendAssistantCard(res) {
       const row = document.createElement("div");
       row.className = "msg-row ai";
 
@@ -1023,6 +1148,10 @@
           const link = document.createElement("a");
           link.className = `msg-action-btn${a.danger ? " danger" : ""}`;
           link.href = a.href || "#";
+          if (a.external) {
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          }
           link.textContent = a.label;
           actWrap.appendChild(link);
         });
@@ -1033,7 +1162,7 @@
       feedEl.appendChild(row);
       feedEl.scrollTop = feedEl.scrollHeight;
 
-      lastAiSpeech = [res.title, res.body].filter(Boolean).join(". ");
+      lastSpeech = [res.title, res.body].filter(Boolean).join(". ");
     }
 
     function renderChips() {
@@ -1052,11 +1181,11 @@
     function resetChat(speakGreeting = false) {
       history.length = 0;
       feedEl.innerHTML = "";
-      appendAiCard(T().welcome);
+      appendAssistantCard(T().welcome);
       setVisualState("ready");
       setStatus(T().orbIdle);
       if (speakGreeting && autoVoice) {
-        speakText(lastAiSpeech, currentLang, {
+        speakText(lastSpeech, currentLang, {
           onStart: () => setVisualState("talking"),
           onEnd: () => setVisualState(isListening ? "listening" : "ready"),
           onNoVoice: () => setStatus(T().noVoice)
@@ -1083,7 +1212,7 @@
         return;
       }
 
-      appendAiCard(result);
+      appendAssistantCard(result);
       history.push({ role: "ai", text: `${result.title}. ${result.body}` });
 
       const finishNav = () => {
@@ -1095,7 +1224,7 @@
       };
 
       if (shouldSpeak && autoVoice) {
-        speakText(lastAiSpeech, currentLang, {
+        speakText(lastSpeech, currentLang, {
           onStart: () => setVisualState("talking"),
           onEnd: () => {
             setVisualState(isListening ? "listening" : "ready");
@@ -1119,11 +1248,14 @@
         try { recognition.stop(); } catch (e) {}
         return;
       }
-      if ("speechSynthesis" in window) speechSynthesis.cancel();
+      if ("speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending)) {
+        speechSynthesis.cancel();
+      }
 
       recognition = new SR();
       recognition.lang = T().voiceLang;
-      recognition.interimResults = false;
+      recognition.continuous = false;
+      recognition.interimResults = true;
       recognition.onstart = () => {
         isListening = true;
         if (micBtn) micBtn.classList.add("listening");
@@ -1142,14 +1274,37 @@
       recognition.onerror = (e) => {
         isListening = false;
         if (micBtn) micBtn.classList.remove("listening");
+        const lbl = micBtn?.querySelector("span");
+        if (lbl) lbl.textContent = T().speakBtn;
         setVisualState("ready");
-        setStatus(e.error === "not-allowed" ? T().micDenied : T().orbIdle);
+        if (e.error === "not-allowed" || e.error === "service-not-allowed") {
+          setStatus(T().micDenied);
+        } else if (e.error === "audio-capture") {
+          setStatus("No microphone detected. Check your mic or type your question below.");
+        } else if (e.error === "network") {
+          setStatus("Speech recognition network error. Try Chrome/Edge on localhost or type below.");
+        } else if (e.error === "no-speech") {
+          setStatus("No speech detected. Tap Speak again and speak clearly.");
+        } else {
+          setStatus(T().orbIdle);
+        }
       };
       recognition.onresult = (e) => {
-        const transcript = e.results[0][0].transcript;
-        handlePrompt(transcript, true);
+        const res = e.results[e.results.length - 1];
+        const transcript = res[0].transcript;
+        if (res.isFinal) {
+          handlePrompt(transcript, true);
+        } else {
+          setStatus(`${T().heard} "${transcript}"...`);
+        }
       };
-      recognition.start();
+      try {
+        recognition.start();
+      } catch (err) {
+        isListening = false;
+        setVisualState("ready");
+        setStatus(T().noMic);
+      }
     }
 
     function setLanguage(lang, talk = false) {
@@ -1192,7 +1347,7 @@
     }
     if (speakBtn) {
       speakBtn.addEventListener("click", () => {
-        const text = lastAiSpeech || T().welcome.body;
+        const text = lastSpeech || T().welcome.body;
         speakText(text, currentLang, {
           onStart: () => setVisualState("talking"),
           onEnd: () => setVisualState("ready"),
@@ -1212,7 +1367,7 @@
       clearBtn.addEventListener("click", () => resetChat(false));
     }
     if (settingsBtn) {
-      settingsBtn.addEventListener("click", openAiSettingsModal);
+      settingsBtn.addEventListener("click", openSettingsModal);
     }
 
     setLanguage(currentLang, false);
@@ -1223,72 +1378,72 @@
     };
   }
 
-  /* ===== Shared AI Model Settings Modal ===== */
-  function ensureAiSettingsModal() {
-    if (document.getElementById("medoraAiModal")) return;
+  /* ===== Google Assistant Settings Modal ===== */
+  function ensureSettingsModal() {
+    if (document.getElementById("medoraGaModal")) return;
     const modal = document.createElement("div");
-    modal.id = "medoraAiModal";
+    modal.id = "medoraGaModal";
     modal.className = "modal-backdrop";
     modal.innerHTML = `
-      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="aiModalTitle">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="gaModalTitle">
         <div class="modal-head">
-          <h3 id="aiModalTitle">MEDORA AI Engine Settings</h3>
-          <button type="button" class="icon-btn" id="closeAiModal" aria-label="Close">✕</button>
+          <h3 id="gaModalTitle">Google Assistant Settings</h3>
+          <button type="button" class="icon-btn" id="closeGaModal" aria-label="Close">✕</button>
         </div>
         <p class="modal-note">
-          MEDORA works offline out of the box with its built-in clinical triage engine. Optionally connect your own Gemini or OpenAI API key (stored only in your browser's localStorage) for live generative responses.
+          Google Assistant works out of the box with voice commands, clinical triage guidance, Google Search, and Google Maps. Optionally connect a Google Gemini API key (stored only in your browser's localStorage) for live generative answers.
         </p>
         <div class="field">
-          <label for="aiProviderSelect">AI Provider</label>
-          <select id="aiProviderSelect">
-            <option value="builtin">Built-in Clinical Triage Engine (Default · Offline Ready)</option>
-            <option value="gemini">Google Gemini API (BYOK)</option>
-            <option value="openai">OpenAI API (BYOK)</option>
+          <label for="gaModeSelect">Assistant Mode</label>
+          <select id="gaModeSelect">
+            <option value="builtin">Google Assistant Built-in Voice &amp; Search (Default)</option>
+            <option value="gemini">Google Assistant + Gemini API Key (Optional)</option>
           </select>
         </div>
         <div class="field">
-          <label for="aiApiKeyInput">API Key (Optional)</label>
-          <input type="password" id="aiApiKeyInput" placeholder="Paste API key (kept locally in browser)">
+          <label for="gaApiKeyInput">Google API Key (Optional)</label>
+          <input type="password" id="gaApiKeyInput" placeholder="Paste Google Gemini API key (kept locally in browser)">
         </div>
         <div class="field">
-          <label for="aiModelInput">Model Name (Optional)</label>
-          <input type="text" id="aiModelInput" placeholder="e.g., gemini-2.5-flash or gpt-4o-mini">
+          <label for="gaModelInput">Google Model Name (Optional)</label>
+          <input type="text" id="gaModelInput" placeholder="e.g., gemini-2.5-flash">
         </div>
         <div class="modal-actions">
-          <button type="button" class="pill" id="cancelAiModal">Cancel</button>
-          <button type="button" class="pill primary-pill" id="saveAiModal">Save Settings</button>
+          <a class="pill" href="https://assistant.google.com/" target="_blank" rel="noopener noreferrer">Open Google Assistant</a>
+          <button type="button" class="pill" id="cancelGaModal">Cancel</button>
+          <button type="button" class="pill primary-pill" id="saveGaModal">Save Settings</button>
         </div>
       </div>
     `;
     document.body.appendChild(modal);
 
     const close = () => modal.classList.remove("open");
-    modal.querySelector("#closeAiModal").addEventListener("click", close);
-    modal.querySelector("#cancelAiModal").addEventListener("click", close);
+    modal.querySelector("#closeGaModal").addEventListener("click", close);
+    modal.querySelector("#cancelGaModal").addEventListener("click", close);
     modal.addEventListener("click", (e) => {
       if (e.target === modal) close();
     });
-    modal.querySelector("#saveAiModal").addEventListener("click", () => {
-      saveAiConfig({
-        provider: modal.querySelector("#aiProviderSelect").value,
-        apiKey: modal.querySelector("#aiApiKeyInput").value.trim(),
-        model: modal.querySelector("#aiModelInput").value.trim()
+    modal.querySelector("#saveGaModal").addEventListener("click", () => {
+      saveGoogleConfig({
+        mode: modal.querySelector("#gaModeSelect").value,
+        apiKey: modal.querySelector("#gaApiKeyInput").value.trim(),
+        model: modal.querySelector("#gaModelInput").value.trim()
       });
       close();
     });
   }
 
-  function openAiSettingsModal() {
-    ensureAiSettingsModal();
-    const cfg = getAiConfig();
-    const modal = document.getElementById("medoraAiModal");
-    modal.querySelector("#aiProviderSelect").value = cfg.provider || "builtin";
-    modal.querySelector("#aiApiKeyInput").value = cfg.apiKey || "";
-    modal.querySelector("#aiModelInput").value = cfg.model || "";
+  function openSettingsModal() {
+    ensureSettingsModal();
+    const cfg = getGoogleConfig();
+    const modal = document.getElementById("medoraGaModal");
+    modal.querySelector("#gaModeSelect").value = cfg.mode || "builtin";
+    modal.querySelector("#gaApiKeyInput").value = cfg.apiKey || "";
+    modal.querySelector("#gaModelInput").value = cfg.model || "";
     modal.classList.add("open");
   }
 
-  /* ===== Floating AI Drawer for Sub-pages ===== */
+  /* ===== Floating Google Assistant Drawer for Sub-pages ===== */
   function mountFloatingAssistant(onLangChange) {
     if (document.getElementById("medoraFab")) return null;
     const lang = getLang();
@@ -1297,41 +1452,37 @@
     const fab = document.createElement("button");
     fab.id = "medoraFab";
     fab.type = "button";
-    fab.className = "ai-fab";
-    fab.innerHTML = `
-      <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 3a9 9 0 0 0-9 9c0 1.9.6 3.7 1.6 5.1L3 21l4.1-1.5A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-      </svg>
-      <span id="fabLabel">${t.fabLabel}</span>
-    `;
+    fab.className = "ai-fab ga-fab";
+    fab.innerHTML = `${GA_FAB_SVG}<span id="fabLabel">${t.fabLabel}</span>`;
 
     const drawer = document.createElement("div");
     drawer.id = "medoraDrawer";
     drawer.className = "ai-drawer";
     drawer.innerHTML = `
-      <div class="assistant-card" id="drawerCard">
+      <div class="assistant-card ga-card" id="drawerCard">
         <div class="assistant-head">
           <div class="assistant-id">
-            <svg class="mini-logo" viewBox="0 0 32 32" aria-hidden="true">
-              <circle cx="16" cy="16" r="15" fill="#e0f2fe"/>
-              <path d="M6 16h5l2.5-6 3.5 12 3-8 2 2h4" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+            ${GA_LOGO_SVG}
             <div>
-              <strong id="drawerAiName">${t.assistantName}</strong>
-              <span id="drawerAiSub">${t.assistantSub}</span>
+              <strong id="drawerGaName">${t.assistantName}</strong>
+              <span id="drawerGaSub">${t.assistantSub}</span>
             </div>
           </div>
           <div class="assistant-head-actions">
             <span class="state-pill" id="drawerStatePill">${t.ready}</span>
-            <button type="button" class="icon-btn" id="drawerSettingsBtn" title="AI Model Settings" aria-label="AI Model Settings">⚙</button>
+            <button type="button" class="icon-btn" id="drawerSettingsBtn" title="Google Assistant Settings" aria-label="Google Assistant Settings">⚙</button>
             <button type="button" class="icon-btn" id="drawerCloseBtn" title="Close" aria-label="Close">✕</button>
           </div>
         </div>
         <div class="orb-bar">
-          <div class="ai-orb" id="drawerOrb" role="button" tabindex="0" aria-label="Speak to AI Assistant">
+          <div class="ai-orb ga-orb" id="drawerOrb" role="button" tabindex="0" aria-label="Speak to Google Assistant">
             <span class="orb-ring r1"></span>
             <span class="orb-ring r2"></span>
-            <div class="orb-core"><div class="eq-bars"><span></span><span></span><span></span><span></span><span></span></div></div>
+            <div class="orb-core ga-orb-core">
+              <div class="ga-dots" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
           </div>
           <div class="orb-meta">
             <div class="orb-meta-title" id="drawerOrbTitle">${t.orbTitle}</div>
@@ -1378,8 +1529,8 @@
       setLanguage: (code, talk = false) => {
         const lt = I18N[code] || I18N.en;
         fab.querySelector("#fabLabel").textContent = lt.fabLabel;
-        drawer.querySelector("#drawerAiName").textContent = lt.assistantName;
-        drawer.querySelector("#drawerAiSub").textContent = lt.assistantSub;
+        drawer.querySelector("#drawerGaName").textContent = lt.assistantName;
+        drawer.querySelector("#drawerGaSub").textContent = lt.assistantSub;
         drawer.querySelector("#drawerOrbTitle").textContent = lt.orbTitle;
         controller.setLanguage(code, talk);
       }
@@ -1405,18 +1556,29 @@
     );
   }
 
+  /* ===== Local Helper Stub (No Python Backend Required) ===== */
+  async function resolveBackendBase() {
+    return null;
+  }
+
+  async function apiFetch() {
+    return null;
+  }
+
   if ("speechSynthesis" in window) {
     speechSynthesis.onvoiceschanged = () => {};
   }
 
-  global.MEDORA_AI = {
+  global.MEDORA_GA = {
     I18N,
     getLang,
     saveLang,
     applySharedHeader,
     createAssistantController,
     mountFloatingAssistant,
-    openAiSettingsModal,
-    speakText
+    openSettingsModal,
+    speakText,
+    apiFetch,
+    resolveBackendBase
   };
 })(window);

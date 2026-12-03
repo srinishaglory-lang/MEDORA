@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — medora AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<header class="topbar-wrap">
+  <div class="topbar">
+    <a class="brand-logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3b82f6"/>
+            <stop offset="100%" stop-color="#38bdf8"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#brandGrad)"/>
+        <path d="M8 25h8l4-9 5.5 16 4.5-11 3.5 4H40" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">medora <span>AI</span></span>
+        <span class="brand-sub">Authenticated Dashboard</span>
+      </div>
+    </a>
+    <a class="pill" href="index.html">Assistant Home</a>
+  </div>
+</header>
+
+<main class="auth-shell">
+  <section class="auth-card" id="dashboardCard" aria-labelledby="welcomeHeading">
+    <span class="auth-badge">Authenticated via /api/me</span>
+    <h1 id="welcomeHeading">Loading profile...</h1>
+    <p class="auth-subtitle">Your session is verified with a signed JWT token.</p>
+
+    <div class="auth-alert" id="authAlert" role="alert"></div>
+
+    <div class="profile-grid">
+      <div class="profile-row"><span>User ID</span><strong id="userIdVal">—</strong></div>
+      <div class="profile-row"><span>Name</span><strong id="userNameVal">—</strong></div>
+      <div class="profile-row"><span>Email</span><strong id="userEmailVal">—</strong></div>
+      <div class="profile-row"><span>Joined</span><strong id="userCreatedVal">—</strong></div>
+    </div>
+
+    <button class="auth-btn secondary" id="logoutBtn" type="button">Sign Out</button>
+  </section>
+</main>
+
+<script src="auth.js"></script>
+</body>
+</html>

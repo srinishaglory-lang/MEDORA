@@ -1,0 +1,1201 @@
+id,patient_id,age,condition,medications,message,label
+MSG-0372,PT-2372,60,hypertension,Amlodipine 5mg,Feeling lightheaded and nauseous since yesterday; BP is 162/102.,urgent
+MSG-0578,PT-2578,36,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0760,PT-2760,18,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0561,PT-2561,65,none,None,Deep earache and muffled hearing with fever of 102.6°F for 3 days.,urgent
+MSG-0237,PT-2237,69,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Blood glucose is over 438 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0056,PT-2056,52,hypertension,Amlodipine 5mg,Sudden numbness on the right side of my face and slurred speech started 20 minutes ago.,emergency
+MSG-1193,PT-3193,50,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0800,PT-2800,67,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Requesting a routine refill for Losartan 50mg; home BP has been steady around 124/78.,routine
+MSG-0849,PT-2849,66,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0855,PT-2855,50,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0117,PT-2117,65,asthma,"Montelukast 10mg, Salbutamol inhaler",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-1135,PT-3135,79,diabetes,Metformin 500mg,Need a prescription refill for Metformin 500mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0911,PT-2911,74,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-1052,PT-3052,10,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0853,PT-2853,83,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0239,PT-2239,84,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0023,PT-2023,67,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0922,PT-2922,74,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0600,PT-2600,43,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-0565,PT-2565,51,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0812,PT-2812,79,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0610,PT-2610,55,none,Multivitamin daily,Deep earache and muffled hearing with fever of 101.9°F for 5 days.,urgent
+MSG-0050,PT-2050,31,diabetes,"Metformin 1000mg, Glimepiride 2mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 44 mg/dL.,emergency
+MSG-0939,PT-2939,50,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0307,PT-2307,69,hypertension,Amlodipine 5mg,Feeling lightheaded and nauseous since yesterday; BP is 172/95.,urgent
+MSG-0872,PT-2872,36,hypertension,Telmisartan 40mg,Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0718,PT-2718,27,diabetes,Metformin 500mg,"I noticed a red, warm, swollen sore on my foot that has been draining slightly for 4 days.",urgent
+MSG-0830,PT-2830,69,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0382,PT-2382,64,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My heart has been fluttering intermittently for 4 days, no chest pain or fainting.",urgent
+MSG-1076,PT-3076,78,diabetes,"Metformin 1000mg, Glimepiride 2mg",Need a prescription refill for Metformin 1000mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0462,PT-2462,82,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0522,PT-2522,34,none,None,"High fever of 101.2°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-1198,PT-3198,23,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-1004,PT-3004,60,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0009,PT-2009,67,hypertension,Telmisartan 40mg,My blood pressure is 215/117 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0487,PT-2487,69,heart disease,"Aspirin 75mg, Atorvastatin 20mg",I have had mild chest discomfort when climbing stairs over the last 2 days and feel more fatigued than usual.,urgent
+MSG-0223,PT-2223,39,diabetes,"Insulin Glargine 14 units, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 48 mg/dL.,emergency
+MSG-0564,PT-2564,49,none,Multivitamin daily,Deep earache and muffled hearing with fever of 101.0°F for 5 days.,urgent
+MSG-0002,PT-2002,19,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0265,PT-2265,42,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 125 bpm, and I feel like I might pass out.",emergency
+MSG-1164,PT-3164,47,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0046,PT-2046,45,asthma,Fluticasone inhaler 110mcg,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0464,PT-2464,63,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0901,PT-2901,63,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-1005,PT-3005,26,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0883,PT-2883,80,diabetes,"Metformin 1000mg, Glimepiride 2mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0345,PT-2345,27,none,None,Deep earache and muffled hearing with fever of 100.7°F for 2 days.,urgent
+MSG-0789,PT-2789,65,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0162,PT-2162,45,hypertension,"Amlodipine 10mg, Atenolol 50mg",Sudden numbness on the right side of my face and slurred speech started 15 minutes ago.,emergency
+MSG-0294,PT-2294,60,none,Vitamin D3 1000 IU,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0215,PT-2215,52,asthma,Albuterol inhaler PRN,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0951,PT-2951,44,diabetes,"Sitagliptin 100mg, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0161,PT-2161,77,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0159,PT-2159,57,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","I am having crushing chest pain radiating to my left arm and jaw for the past 10 minutes, feeling sweaty and dizzy.",emergency
+MSG-0708,PT-2708,25,diabetes,"Metformin 1000mg, Glimepiride 2mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0455,PT-2455,62,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 2 days and feel more fatigued than usual.,urgent
+MSG-0423,PT-2423,59,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 3 days.",urgent
+MSG-0138,PT-2138,50,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0371,PT-2371,56,asthma,Fluticasone inhaler 110mcg,Waking up at night coughing and tight-chested for 4 nights; inhaler helps temporarily.,urgent
+MSG-0323,PT-2323,50,hypertension,Telmisartan 40mg,Swelling in both lower legs and mild shortness of breath on exertion for 5 days.,urgent
+MSG-0786,PT-2786,63,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0385,PT-2385,26,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0977,PT-2977,69,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0289,PT-2289,36,none,Vitamin D3 1000 IU,Sudden severe chest pain and trouble catching my breath for the last 45 minutes.,emergency
+MSG-0877,PT-2877,56,hypertension,Telmisartan 40mg,Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0899,PT-2899,28,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0647,PT-2647,48,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 4 days and feel more fatigued than usual.,urgent
+MSG-1155,PT-3155,25,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0739,PT-2739,25,none,Multivitamin daily,Deep earache and muffled hearing with fever of 100.9°F for 4 days.,urgent
+MSG-0058,PT-2058,50,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0160,PT-2160,50,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0434,PT-2434,58,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 101.9°F for 5 days.,urgent
+MSG-1101,PT-3101,35,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0990,PT-2990,76,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Need a 90-day refill for my Aspirin 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0300,PT-2300,76,heart disease,"Aspirin 75mg, Atorvastatin 20mg","I am having crushing chest pain radiating to my left arm and jaw for the past 45 minutes, feeling sweaty and dizzy.",emergency
+MSG-0451,PT-2451,80,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0232,PT-2232,9,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0597,PT-2597,73,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Feeling lightheaded and nauseous since yesterday; BP is 163/94.,urgent
+MSG-1026,PT-3026,61,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0999,PT-2999,38,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-1039,PT-3039,47,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0602,PT-2602,56,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 5 days ago.,urgent
+MSG-0811,PT-2811,52,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-1056,PT-3056,78,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0806,PT-2806,42,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-1145,PT-3145,54,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0658,PT-2658,48,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0250,PT-2250,33,diabetes,Metformin 500mg,"My blood sugar just read 47 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0059,PT-2059,67,diabetes,Metformin 500mg,I feel very disoriented and sweaty after my insulin dose and my glucometer says 43 mg/dL.,emergency
+MSG-1125,PT-3125,81,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0829,PT-2829,81,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0492,PT-2492,64,none,None,"High fever of 101.2°F with body aches, chills, and severe sore throat for 5 days.",urgent
+MSG-1131,PT-3131,56,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1080,PT-3080,66,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0904,PT-2904,44,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0595,PT-2595,53,none,None,Deep earache and muffled hearing with fever of 102.3°F for 5 days.,urgent
+MSG-1033,PT-3033,44,diabetes,"Metformin 1000mg, Glimepiride 2mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0941,PT-2941,37,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0539,PT-2539,24,none,Multivitamin daily,Deep earache and muffled hearing with fever of 100.9°F for 2 days.,urgent
+MSG-0918,PT-2918,33,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0019,PT-2019,80,heart disease,"Aspirin 75mg, Atorvastatin 20mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-1094,PT-3094,72,hypertension,"Amlodipine 10mg, Atenolol 50mg",Requesting a routine refill for Amlodipine 10mg; home BP has been steady around 124/78.,routine
+MSG-0454,PT-2454,34,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 4 days.,urgent
+MSG-0281,PT-2281,81,hypertension,Amlodipine 5mg,My blood pressure is 188/114 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0614,PT-2614,29,none,None,Deep earache and muffled hearing with fever of 101.9°F for 2 days.,urgent
+MSG-0076,PT-2076,64,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0598,PT-2598,25,none,None,Painful burning urination with lower back ache and fever of 103.1°F for 3 days.,urgent
+MSG-0580,PT-2580,38,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 100.6°F for 4 days.,urgent
+MSG-1179,PT-3179,38,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0193,PT-2193,43,diabetes,Metformin 500mg,"Blood glucose is over 459 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0309,PT-2309,81,diabetes,"Insulin Glargine 14 units, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-0261,PT-2261,30,none,Vitamin D3 1000 IU,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0209,PT-2209,57,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","I am having crushing chest pain radiating to my left arm and jaw for the past 20 minutes, feeling sweaty and dizzy.",emergency
+MSG-0513,PT-2513,51,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 100.9°F for 3 days.,urgent
+MSG-1018,PT-3018,30,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0312,PT-2312,12,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 3 days ago.,urgent
+MSG-0313,PT-2313,58,asthma,"Montelukast 10mg, Salbutamol inhaler",Fever of 101.2°F with yellow sputum and increased asthma wheezing over 4 days.,urgent
+MSG-0025,PT-2025,61,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","I am having crushing chest pain radiating to my left arm and jaw for the past 20 minutes, feeling sweaty and dizzy.",emergency
+MSG-0436,PT-2436,20,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0874,PT-2874,64,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0277,PT-2277,45,hypertension,"Amlodipine 10mg, Atenolol 50mg","Severe pounding headache, chest pressure, and BP reading 195/125 on two separate checks.",emergency
+MSG-0460,PT-2460,64,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 156/99 over the past 4 days.,urgent
+MSG-0732,PT-2732,49,none,None,Deep earache and muffled hearing with fever of 101.5°F for 3 days.,urgent
+MSG-0738,PT-2738,50,diabetes,"Metformin 1000mg, Glimepiride 2mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 4 days.,urgent
+MSG-0638,PT-2638,56,none,Vitamin D3 1000 IU,"High fever of 102.0°F with body aches, chills, and severe sore throat for 4 days.",urgent
+MSG-0131,PT-2131,47,hypertension,Telmisartan 40mg,Sudden numbness on the right side of my face and slurred speech started 20 minutes ago.,emergency
+MSG-0703,PT-2703,70,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-1118,PT-3118,45,diabetes,"Metformin 1000mg, Glimepiride 2mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0420,PT-2420,52,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0432,PT-2432,9,asthma,"Montelukast 10mg, Salbutamol inhaler",My wheezing and dry cough have worsened over the past 5 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-1081,PT-3081,65,asthma,"Montelukast 10mg, Salbutamol inhaler",Would like to update my asthma action plan before travel next month.,routine
+MSG-0592,PT-2592,43,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",My wheezing and dry cough have worsened over the past 4 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-1143,PT-3143,32,asthma,Albuterol inhaler PRN,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0395,PT-2395,68,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My heart has been fluttering intermittently for 4 days, no chest pain or fainting.",urgent
+MSG-1192,PT-3192,43,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0869,PT-2869,72,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0822,PT-2822,12,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0417,PT-2417,47,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 102.8°F for 5 days.,urgent
+MSG-0871,PT-2871,63,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0083,PT-2083,61,diabetes,"Insulin Glargine 14 units, Metformin 500mg","My blood sugar just read 39 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0424,PT-2424,76,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 157/101.,urgent
+MSG-0530,PT-2530,61,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 155/105 over the past 3 days.,urgent
+MSG-0152,PT-2152,29,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0078,PT-2078,38,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0072,PT-2072,71,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0540,PT-2540,45,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Occasional nosebleeds and elevated BP of 166/103 over the past 4 days.,urgent
+MSG-1102,PT-3102,49,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0959,PT-2959,33,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0803,PT-2803,65,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0711,PT-2711,42,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",My ankles have swollen noticeably over 4 days and I feel short of breath lying flat at night.,urgent
+MSG-0727,PT-2727,42,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 239 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0498,PT-2498,40,asthma,"Montelukast 10mg, Salbutamol inhaler",My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0221,PT-2221,84,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 128 bpm, and I feel like I might pass out.",emergency
+MSG-0438,PT-2438,55,asthma,Fluticasone inhaler 110mcg,Persistent chest tightness and shortness of breath during light walking since 4 days ago.,urgent
+MSG-0132,PT-2132,59,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0483,PT-2483,72,diabetes,Metformin 500mg,"I noticed a red, warm, swollen sore on my foot that has been draining slightly for 4 days.",urgent
+MSG-0653,PT-2653,52,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0902,PT-2902,48,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0205,PT-2205,52,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0470,PT-2470,35,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Waking up at night coughing and tight-chested for 4 nights; inhaler helps temporarily.,urgent
+MSG-0745,PT-2745,45,none,None,Deep earache and muffled hearing with fever of 102.0°F for 3 days.,urgent
+MSG-1067,PT-3067,61,diabetes,Metformin 500mg,My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0549,PT-2549,63,diabetes,"Metformin 1000mg, Glimepiride 2mg","Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-0383,PT-2383,63,asthma,Fluticasone inhaler 110mcg,Waking up at night coughing and tight-chested for 3 nights; inhaler helps temporarily.,urgent
+MSG-0263,PT-2263,41,hypertension,"Amlodipine 10mg, Atenolol 50mg",My blood pressure is 195/133 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0190,PT-2190,35,diabetes,"Sitagliptin 100mg, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0142,PT-2142,45,asthma,Fluticasone inhaler 110mcg,"My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0421,PT-2421,11,asthma,Albuterol inhaler PRN,Fever of 100.9°F with yellow sputum and increased asthma wheezing over 4 days.,urgent
+MSG-0012,PT-2012,40,diabetes,"Sitagliptin 100mg, Metformin 500mg","Blood glucose is over 462 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0010,PT-2010,56,diabetes,Metformin 500mg,I feel very disoriented and sweaty after my insulin dose and my glucometer says 42 mg/dL.,emergency
+MSG-0491,PT-2491,61,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Feeling lightheaded and nauseous since yesterday; BP is 156/101.,urgent
+MSG-0839,PT-2839,69,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-1017,PT-3017,58,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0427,PT-2427,75,heart disease,"Aspirin 75mg, Atorvastatin 20mg",My ankles have swollen noticeably over 5 days and I feel short of breath lying flat at night.,urgent
+MSG-1171,PT-3171,63,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0974,PT-2974,30,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0742,PT-2742,69,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 174/106 for 5 days with a mild morning headache.,urgent
+MSG-0026,PT-2026,79,diabetes,"Metformin 1000mg, Glimepiride 2mg","Blood glucose is over 445 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-1147,PT-3147,53,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0722,PT-2722,57,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",I have had mild chest discomfort when climbing stairs over the last 4 days and feel more fatigued than usual.,urgent
+MSG-0361,PT-2361,81,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 4 days and I feel short of breath lying flat at night.,urgent
+MSG-0034,PT-2034,30,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0813,PT-2813,26,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0670,PT-2670,57,heart disease,"Aspirin 75mg, Atorvastatin 20mg",My ankles have swollen noticeably over 4 days and I feel short of breath lying flat at night.,urgent
+MSG-0305,PT-2305,22,none,None,Painful burning urination with lower back ache and fever of 103.3°F for 4 days.,urgent
+MSG-0149,PT-2149,63,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0716,PT-2716,84,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0756,PT-2756,44,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-1087,PT-3087,59,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-1008,PT-3008,27,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0636,PT-2636,41,diabetes,"Sitagliptin 100mg, Metformin 500mg",My fasting blood sugar has been running 290 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0029,PT-2029,52,asthma,"Montelukast 10mg, Salbutamol inhaler",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0501,PT-2501,26,asthma,Albuterol inhaler PRN,My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0489,PT-2489,66,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-1011,PT-3011,34,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0303,PT-2303,19,asthma,Fluticasone inhaler 110mcg,Waking up at night coughing and tight-chested for 2 nights; inhaler helps temporarily.,urgent
+MSG-1027,PT-3027,26,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0542,PT-2542,63,hypertension,"Amlodipine 10mg, Atenolol 50mg",Occasional nosebleeds and elevated BP of 152/97 over the past 2 days.,urgent
+MSG-0683,PT-2683,49,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My fasting blood sugar has been running 240 mg/dL for 2 days despite taking my regular meds.,urgent
+MSG-1108,PT-3108,35,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0341,PT-2341,30,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-1129,PT-3129,35,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0570,PT-2570,52,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 3 days, no chest pain or fainting.",urgent
+MSG-0649,PT-2649,25,diabetes,Metformin 500mg,"Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-0897,PT-2897,67,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0317,PT-2317,29,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 100.9°F for 3 days.,urgent
+MSG-0453,PT-2453,45,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My heart has been fluttering intermittently for 2 days, no chest pain or fainting.",urgent
+MSG-0338,PT-2338,57,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Fever of 103.4°F with yellow sputum and increased asthma wheezing over 3 days.,urgent
+MSG-0719,PT-2719,44,hypertension,Telmisartan 40mg,My home BP readings have stayed around 164/96 for 2 days with a mild morning headache.,urgent
+MSG-1122,PT-3122,24,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0368,PT-2368,65,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 103.4°F for 3 days.,urgent
+MSG-0155,PT-2155,77,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 140 bpm, and I feel like I might pass out.",emergency
+MSG-1071,PT-3071,35,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0297,PT-2297,41,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0478,PT-2478,39,none,None,Deep earache and muffled hearing with fever of 101.2°F for 3 days.,urgent
+MSG-0866,PT-2866,45,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0705,PT-2705,40,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 172/94 for 3 days with a mild morning headache.,urgent
+MSG-0646,PT-2646,59,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 2 days, no chest pain or fainting.",urgent
+MSG-0656,PT-2656,54,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 162/96.,urgent
+MSG-0566,PT-2566,36,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0538,PT-2538,39,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-0254,PT-2254,43,none,None,Sudden severe chest pain and trouble catching my breath for the last 15 minutes.,emergency
+MSG-1100,PT-3100,19,none,Multivitamin daily,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0771,PT-2771,67,hypertension,"Amlodipine 10mg, Atenolol 50mg",Requesting a routine refill for Amlodipine 10mg; home BP has been steady around 124/78.,routine
+MSG-1180,PT-3180,68,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0259,PT-2259,41,asthma,"Montelukast 10mg, Salbutamol inhaler","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0147,PT-2147,82,diabetes,Metformin 500mg,"Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0006,PT-2006,32,none,Multivitamin daily,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0064,PT-2064,38,asthma,"Montelukast 10mg, Salbutamol inhaler",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0768,PT-2768,28,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0101,PT-2101,65,none,None,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0319,PT-2319,81,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0042,PT-2042,21,none,Vitamin D3 1000 IU,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0057,PT-2057,32,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0127,PT-2127,40,none,None,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-1022,PT-3022,69,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-1045,PT-3045,37,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-1151,PT-3151,42,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0594,PT-2594,27,none,None,Deep earache and muffled hearing with fever of 100.8°F for 3 days.,urgent
+MSG-0630,PT-2630,80,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0308,PT-2308,58,none,None,Deep earache and muffled hearing with fever of 101.6°F for 3 days.,urgent
+MSG-0450,PT-2450,29,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 3 days.,urgent
+MSG-0714,PT-2714,47,diabetes,Metformin 500mg,"I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-0405,PT-2405,39,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 102.8°F for 4 days.,urgent
+MSG-0648,PT-2648,26,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 5 days ago.,urgent
+MSG-0079,PT-2079,80,diabetes,"Metformin 1000mg, Glimepiride 2mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0381,PT-2381,23,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0766,PT-2766,73,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0418,PT-2418,70,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 169/95.,urgent
+MSG-0712,PT-2712,14,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Fever of 102.8°F with yellow sputum and increased asthma wheezing over 3 days.,urgent
+MSG-0139,PT-2139,80,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 129 bpm, and I feel like I might pass out.",emergency
+MSG-0612,PT-2612,82,hypertension,Telmisartan 40mg,Swelling in both lower legs and mild shortness of breath on exertion for 5 days.,urgent
+MSG-0429,PT-2429,21,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 101.3°F for 4 days.,urgent
+MSG-0792,PT-2792,30,none,Vitamin D3 1000 IU,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0203,PT-2203,60,diabetes,"Sitagliptin 100mg, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 41 mg/dL.,emergency
+MSG-0891,PT-2891,34,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0674,PT-2674,48,diabetes,Metformin 500mg,My fasting blood sugar has been running 292 mg/dL for 4 days despite taking my regular meds.,urgent
+MSG-0274,PT-2274,22,asthma,Fluticasone inhaler 110mcg,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0360,PT-2360,53,none,None,"High fever of 102.7°F with body aches, chills, and severe sore throat for 5 days.",urgent
+MSG-0702,PT-2702,76,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1023,PT-3023,54,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0499,PT-2499,60,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0685,PT-2685,76,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 158/98.,urgent
+MSG-0551,PT-2551,33,asthma,Albuterol inhaler PRN,Waking up at night coughing and tight-chested for 3 nights; inhaler helps temporarily.,urgent
+MSG-0949,PT-2949,41,none,Multivitamin daily,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0219,PT-2219,52,hypertension,Telmisartan 40mg,"Severe pounding headache, chest pressure, and BP reading 206/130 on two separate checks.",emergency
+MSG-1089,PT-3089,75,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0088,PT-2088,69,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My chest feels like a heavy weight is on it, heart is racing at 118 bpm, and I feel like I might pass out.",emergency
+MSG-1183,PT-3183,61,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0693,PT-2693,66,asthma,Fluticasone inhaler 110mcg,Persistent chest tightness and shortness of breath during light walking since 4 days ago.,urgent
+MSG-1134,PT-3134,16,asthma,"Montelukast 10mg, Salbutamol inhaler",Would like to update my asthma action plan before travel next month.,routine
+MSG-1016,PT-3016,76,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0785,PT-2785,61,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0474,PT-2474,52,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My fasting blood sugar has been running 297 mg/dL for 2 days despite taking my regular meds.,urgent
+MSG-0878,PT-2878,75,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0096,PT-2096,52,hypertension,Amlodipine 5mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0534,PT-2534,26,asthma,Albuterol inhaler PRN,My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0467,PT-2467,86,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0102,PT-2102,68,asthma,Albuterol inhaler PRN,"My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0541,PT-2541,37,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 298 mg/dL for 2 days despite taking my regular meds.,urgent
+MSG-0833,PT-2833,56,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0348,PT-2348,26,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 102.8°F for 3 days.,urgent
+MSG-0519,PT-2519,24,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-0778,PT-2778,46,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-1111,PT-3111,61,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0650,PT-2650,7,asthma,"Montelukast 10mg, Salbutamol inhaler",My wheezing and dry cough have worsened over the past 5 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0392,PT-2392,53,diabetes,"Sitagliptin 100mg, Metformin 500mg",My fasting blood sugar has been running 299 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0790,PT-2790,51,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Need a 90-day refill for my Aspirin 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0028,PT-2028,59,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0682,PT-2682,65,asthma,Albuterol inhaler PRN,Fever of 100.6°F with yellow sputum and increased asthma wheezing over 2 days.,urgent
+MSG-1057,PT-3057,52,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0124,PT-2124,70,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0661,PT-2661,78,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0196,PT-2196,56,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","I am having crushing chest pain radiating to my left arm and jaw for the past 20 minutes, feeling sweaty and dizzy.",emergency
+MSG-0233,PT-2233,60,diabetes,"Sitagliptin 100mg, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 45 mg/dL.,emergency
+MSG-0458,PT-2458,28,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0544,PT-2544,35,hypertension,Amlodipine 5mg,Feeling lightheaded and nauseous since yesterday; BP is 159/97.,urgent
+MSG-0073,PT-2073,64,hypertension,Amlodipine 5mg,Sudden numbness on the right side of my face and slurred speech started 30 minutes ago.,emergency
+MSG-0446,PT-2446,28,diabetes,Metformin 500mg,"I noticed a red, warm, swollen sore on my foot that has been draining slightly for 2 days.",urgent
+MSG-0524,PT-2524,25,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 3 days.",urgent
+MSG-0293,PT-2293,41,asthma,"Montelukast 10mg, Salbutamol inhaler","My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-1021,PT-3021,53,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Need a 90-day refill for my Aspirin 75mg before it runs out next week; feeling completely fine.,routine
+MSG-1046,PT-3046,79,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0426,PT-2426,41,none,None,"High fever of 101.9°F with body aches, chills, and severe sore throat for 4 days.",urgent
+MSG-0248,PT-2248,45,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Sudden numbness on the right side of my face and slurred speech started 15 minutes ago.,emergency
+MSG-1124,PT-3124,42,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Requesting a routine refill for Losartan 50mg; home BP has been steady around 124/78.,routine
+MSG-0511,PT-2511,54,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","My heart has been fluttering intermittently for 5 days, no chest pain or fainting.",urgent
+MSG-0186,PT-2186,67,asthma,Fluticasone inhaler 110mcg,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0728,PT-2728,75,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 171/104 for 3 days with a mild morning headache.,urgent
+MSG-1000,PT-3000,59,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Need a prescription refill for Insulin Glargine 14 units; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0887,PT-2887,55,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0246,PT-2246,20,asthma,"Montelukast 10mg, Salbutamol inhaler",I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0180,PT-2180,22,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0093,PT-2093,72,diabetes,Metformin 500mg,I feel very disoriented and sweaty after my insulin dose and my glucometer says 47 mg/dL.,emergency
+MSG-0662,PT-2662,77,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 172/99 for 5 days with a mild morning headache.,urgent
+MSG-0234,PT-2234,27,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-1169,PT-3169,77,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0266,PT-2266,58,hypertension,Amlodipine 5mg,My blood pressure is 221/118 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0207,PT-2207,48,diabetes,"Metformin 1000mg, Glimepiride 2mg","Blood glucose is over 516 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0697,PT-2697,50,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 5 days ago.,urgent
+MSG-0085,PT-2085,77,hypertension,Amlodipine 5mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-1031,PT-3031,39,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0013,PT-2013,7,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0177,PT-2177,34,asthma,"Montelukast 10mg, Salbutamol inhaler","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-1006,PT-3006,44,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-1121,PT-3121,40,hypertension,Telmisartan 40mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0481,PT-2481,45,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 101.5°F for 3 days.,urgent
+MSG-1165,PT-3165,19,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0251,PT-2251,36,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Severe pounding headache, chest pressure, and BP reading 209/134 on two separate checks.",emergency
+MSG-0135,PT-2135,53,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-1020,PT-3020,61,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0126,PT-2126,46,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-1029,PT-3029,64,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0563,PT-2563,69,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0005,PT-2005,16,asthma,"Montelukast 10mg, Salbutamol inhaler","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0194,PT-2194,62,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0672,PT-2672,82,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 3 days and I feel short of breath lying flat at night.,urgent
+MSG-1140,PT-3140,47,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0320,PT-2320,24,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0157,PT-2157,26,none,Multivitamin daily,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0321,PT-2321,78,heart disease,"Aspirin 75mg, Atorvastatin 20mg",I have had mild chest discomfort when climbing stairs over the last 4 days and feel more fatigued than usual.,urgent
+MSG-0364,PT-2364,65,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My heart has been fluttering intermittently for 2 days, no chest pain or fainting.",urgent
+MSG-1188,PT-3188,60,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0377,PT-2377,36,diabetes,"Insulin Glargine 14 units, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 2 days.",urgent
+MSG-0311,PT-2311,28,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-0103,PT-2103,60,hypertension,Telmisartan 40mg,My blood pressure is 212/121 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0065,PT-2065,55,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-1177,PT-3177,62,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1186,PT-3186,84,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0984,PT-2984,36,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0900,PT-2900,40,none,None,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0279,PT-2279,57,none,None,Sudden severe chest pain and trouble catching my breath for the last 15 minutes.,emergency
+MSG-0957,PT-2957,85,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0521,PT-2521,58,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 157/94 for 5 days with a mild morning headache.,urgent
+MSG-0713,PT-2713,48,diabetes,"Sitagliptin 100mg, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 3 days.,urgent
+MSG-0471,PT-2471,50,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 169/96.,urgent
+MSG-0779,PT-2779,46,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0494,PT-2494,49,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0189,PT-2189,47,asthma,Albuterol inhaler PRN,"My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0692,PT-2692,49,hypertension,Telmisartan 40mg,My home BP readings have stayed around 167/98 for 2 days with a mild morning headache.,urgent
+MSG-0497,PT-2497,72,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 161/104.,urgent
+MSG-0188,PT-2188,57,diabetes,"Sitagliptin 100mg, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 52 mg/dL.,emergency
+MSG-0915,PT-2915,61,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0425,PT-2425,58,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 168/98.,urgent
+MSG-0562,PT-2562,65,none,None,"High fever of 100.8°F with body aches, chills, and severe sore throat for 5 days.",urgent
+MSG-0212,PT-2212,44,none,Vitamin D3 1000 IU,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0410,PT-2410,85,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 3 days, no chest pain or fainting.",urgent
+MSG-1049,PT-3049,19,asthma,Albuterol inhaler PRN,Would like to update my asthma action plan before travel next month.,routine
+MSG-0369,PT-2369,6,asthma,"Montelukast 10mg, Salbutamol inhaler",Waking up at night coughing and tight-chested for 3 nights; inhaler helps temporarily.,urgent
+MSG-0226,PT-2226,85,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My chest feels like a heavy weight is on it, heart is racing at 116 bpm, and I feel like I might pass out.",emergency
+MSG-0837,PT-2837,26,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0568,PT-2568,37,none,Multivitamin daily,Deep earache and muffled hearing with fever of 102.5°F for 5 days.,urgent
+MSG-0448,PT-2448,55,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 4 days.,urgent
+MSG-0114,PT-2114,45,hypertension,Amlodipine 5mg,"Severe pounding headache, chest pressure, and BP reading 189/124 on two separate checks.",emergency
+MSG-0932,PT-2932,50,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0256,PT-2256,53,asthma,Albuterol inhaler PRN,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0074,PT-2074,52,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Severe pounding headache, chest pressure, and BP reading 194/132 on two separate checks.",emergency
+MSG-0252,PT-2252,7,asthma,"Montelukast 10mg, Salbutamol inhaler","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0973,PT-2973,39,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-1138,PT-3138,84,hypertension,"Amlodipine 10mg, Atenolol 50mg",Requesting a routine refill for Amlodipine 10mg; home BP has been steady around 124/78.,routine
+MSG-0857,PT-2857,44,hypertension,"Amlodipine 10mg, Atenolol 50mg",Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0198,PT-2198,70,heart disease,"Aspirin 75mg, Atorvastatin 20mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0197,PT-2197,55,asthma,"Montelukast 10mg, Salbutamol inhaler",I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0316,PT-2316,43,none,Multivitamin daily,"High fever of 102.3°F with body aches, chills, and severe sore throat for 5 days.",urgent
+MSG-0269,PT-2269,37,diabetes,Metformin 500mg,"Blood glucose is over 456 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0919,PT-2919,70,diabetes,Metformin 500mg,Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0947,PT-2947,36,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-1195,PT-3195,46,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0888,PT-2888,45,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0052,PT-2052,64,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 53 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0350,PT-2350,57,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-0707,PT-2707,43,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 161/95 for 5 days with a mild morning headache.,urgent
+MSG-0654,PT-2654,61,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",My wheezing and dry cough have worsened over the past 4 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0285,PT-2285,68,heart disease,"Aspirin 75mg, Atorvastatin 20mg","I am having crushing chest pain radiating to my left arm and jaw for the past 30 minutes, feeling sweaty and dizzy.",emergency
+MSG-0218,PT-2218,50,diabetes,"Insulin Glargine 14 units, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 41 mg/dL.,emergency
+MSG-0397,PT-2397,35,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0882,PT-2882,26,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0933,PT-2933,67,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-1014,PT-3014,31,diabetes,"Metformin 1000mg, Glimepiride 2mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0018,PT-2018,19,asthma,Albuterol inhaler PRN,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-1088,PT-3088,24,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-1144,PT-3144,55,asthma,"Montelukast 10mg, Salbutamol inhaler",Would like to update my asthma action plan before travel next month.,routine
+MSG-0876,PT-2876,43,asthma,"Montelukast 10mg, Salbutamol inhaler",Would like to update my asthma action plan before travel next month.,routine
+MSG-0802,PT-2802,38,hypertension,Amlodipine 5mg,Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0107,PT-2107,28,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-1120,PT-3120,44,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0445,PT-2445,44,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0477,PT-2477,62,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 158/98.,urgent
+MSG-0060,PT-2060,39,hypertension,"Amlodipine 10mg, Atenolol 50mg","Severe pounding headache, chest pressure, and BP reading 209/125 on two separate checks.",emergency
+MSG-0330,PT-2330,72,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 3 days.,urgent
+MSG-0665,PT-2665,54,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 100.8°F for 4 days.,urgent
+MSG-1084,PT-3084,57,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0038,PT-2038,55,hypertension,"Amlodipine 10mg, Atenolol 50mg","Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0119,PT-2119,69,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","My chest feels like a heavy weight is on it, heart is racing at 121 bpm, and I feel like I might pass out.",emergency
+MSG-0332,PT-2332,54,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 3 days.",urgent
+MSG-0596,PT-2596,60,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 3 days ago.,urgent
+MSG-0842,PT-2842,72,hypertension,Telmisartan 40mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0669,PT-2669,36,none,Multivitamin daily,Deep earache and muffled hearing with fever of 102.5°F for 2 days.,urgent
+MSG-0851,PT-2851,48,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0972,PT-2972,40,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0966,PT-2966,63,hypertension,Amlodipine 5mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0689,PT-2689,58,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0022,PT-2022,18,none,Multivitamin daily,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0021,PT-2021,56,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Blood glucose is over 454 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0503,PT-2503,76,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",I have had mild chest discomfort when climbing stairs over the last 2 days and feel more fatigued than usual.,urgent
+MSG-0070,PT-2070,63,asthma,Albuterol inhaler PRN,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-1072,PT-3072,36,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0171,PT-2171,56,asthma,Fluticasone inhaler 110mcg,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0480,PT-2480,41,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 154/103 over the past 4 days.,urgent
+MSG-0355,PT-2355,54,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 4 days.",urgent
+MSG-0416,PT-2416,44,hypertension,Telmisartan 40mg,Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-0043,PT-2043,78,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-1077,PT-3077,32,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0440,PT-2440,70,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",I have had mild chest discomfort when climbing stairs over the last 2 days and feel more fatigued than usual.,urgent
+MSG-0156,PT-2156,46,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","I am having crushing chest pain radiating to my left arm and jaw for the past 20 minutes, feeling sweaty and dizzy.",emergency
+MSG-0687,PT-2687,66,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 152/106.,urgent
+MSG-0633,PT-2633,27,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Waking up at night coughing and tight-chested for 5 nights; inhaler helps temporarily.,urgent
+MSG-0978,PT-2978,61,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0807,PT-2807,43,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0824,PT-2824,65,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0431,PT-2431,20,none,Vitamin D3 1000 IU,"High fever of 101.2°F with body aches, chills, and severe sore throat for 3 days.",urgent
+MSG-0365,PT-2365,58,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 2 days.",urgent
+MSG-0986,PT-2986,39,none,Vitamin D3 1000 IU,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0746,PT-2746,43,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 100.7°F for 3 days.,urgent
+MSG-0736,PT-2736,56,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 173/105 for 4 days with a mild morning headache.,urgent
+MSG-0763,PT-2763,54,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0632,PT-2632,46,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 101.2°F for 2 days.,urgent
+MSG-0217,PT-2217,18,none,None,Sudden severe chest pain and trouble catching my breath for the last 15 minutes.,emergency
+MSG-0623,PT-2623,76,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",My ankles have swollen noticeably over 2 days and I feel short of breath lying flat at night.,urgent
+MSG-1168,PT-3168,28,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0174,PT-2174,16,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0324,PT-2324,57,none,Multivitamin daily,"High fever of 101.3°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-0278,PT-2278,6,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0466,PT-2466,36,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 101.1°F for 2 days.,urgent
+MSG-0343,PT-2343,59,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 102.5°F for 3 days.,urgent
+MSG-0380,PT-2380,48,asthma,"Montelukast 10mg, Salbutamol inhaler",My wheezing and dry cough have worsened over the past 5 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0527,PT-2527,20,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0262,PT-2262,71,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Blood glucose is over 450 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0916,PT-2916,19,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0773,PT-2773,51,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0726,PT-2726,56,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0808,PT-2808,81,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0086,PT-2086,51,none,Vitamin D3 1000 IU,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-1063,PT-3063,46,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0153,PT-2153,72,diabetes,"Metformin 1000mg, Glimepiride 2mg","My blood sugar just read 54 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0724,PT-2724,64,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0914,PT-2914,55,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0552,PT-2552,56,none,Multivitamin daily,"High fever of 101.1°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-0231,PT-2231,36,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0387,PT-2387,32,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0909,PT-2909,68,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0213,PT-2213,71,hypertension,Amlodipine 5mg,"Severe pounding headache, chest pressure, and BP reading 215/115 on two separate checks.",emergency
+MSG-0260,PT-2260,33,none,None,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0730,PT-2730,18,none,None,"High fever of 101.6°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-0576,PT-2576,82,diabetes,Metformin 500mg,"Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-1130,PT-3130,7,asthma,Fluticasone inhaler 110mcg,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-1060,PT-3060,18,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-1116,PT-3116,25,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0214,PT-2214,31,diabetes,Metformin 500mg,"Blood glucose is over 448 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0533,PT-2533,79,hypertension,"Amlodipine 10mg, Atenolol 50mg",Occasional nosebleeds and elevated BP of 170/96 over the past 3 days.,urgent
+MSG-0398,PT-2398,45,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0484,PT-2484,50,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My heart has been fluttering intermittently for 3 days, no chest pain or fainting.",urgent
+MSG-0515,PT-2515,62,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 3 days ago.,urgent
+MSG-0761,PT-2761,80,hypertension,Telmisartan 40mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1050,PT-3050,82,diabetes,"Sitagliptin 100mg, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0170,PT-2170,40,asthma,"Montelukast 10mg, Salbutamol inhaler",I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0936,PT-2936,51,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0071,PT-2071,34,diabetes,"Metformin 1000mg, Glimepiride 2mg","My blood sugar just read 45 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0456,PT-2456,37,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-1078,PT-3078,54,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0206,PT-2206,58,asthma,Albuterol inhaler PRN,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0831,PT-2831,63,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0514,PT-2514,41,diabetes,"Sitagliptin 100mg, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0820,PT-2820,45,hypertension,Telmisartan 40mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0286,PT-2286,66,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Sudden numbness on the right side of my face and slurred speech started 15 minutes ago.,emergency
+MSG-1030,PT-3030,64,none,Vitamin D3 1000 IU,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0264,PT-2264,32,diabetes,"Metformin 1000mg, Glimepiride 2mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 42 mg/dL.,emergency
+MSG-0943,PT-2943,60,hypertension,"Amlodipine 10mg, Atenolol 50mg",Requesting a routine refill for Amlodipine 10mg; home BP has been steady around 124/78.,routine
+MSG-0121,PT-2121,78,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 45 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0067,PT-2067,58,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0795,PT-2795,42,none,Multivitamin daily,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0140,PT-2140,26,diabetes,Metformin 500mg,"Blood glucose is over 467 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0004,PT-2004,39,hypertension,Telmisartan 40mg,"Severe pounding headache, chest pressure, and BP reading 206/114 on two separate checks.",emergency
+MSG-0245,PT-2245,65,hypertension,Telmisartan 40mg,My blood pressure is 211/117 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0388,PT-2388,65,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 165/97.,urgent
+MSG-0825,PT-2825,48,diabetes,Metformin 500mg,Need a prescription refill for Metformin 500mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0428,PT-2428,70,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 160/94 over the past 5 days.,urgent
+MSG-0376,PT-2376,18,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0310,PT-2310,61,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0651,PT-2651,76,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 156/101 over the past 2 days.,urgent
+MSG-0288,PT-2288,63,none,Vitamin D3 1000 IU,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0485,PT-2485,57,none,Multivitamin daily,"High fever of 101.0°F with body aches, chills, and severe sore throat for 4 days.",urgent
+MSG-0997,PT-2997,45,hypertension,Amlodipine 5mg,Requesting a routine refill for Amlodipine 5mg; home BP has been steady around 124/78.,routine
+MSG-0393,PT-2393,71,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Occasional nosebleeds and elevated BP of 174/101 over the past 4 days.,urgent
+MSG-0721,PT-2721,7,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 3 days ago.,urgent
+MSG-0840,PT-2840,45,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1044,PT-3044,54,diabetes,Metformin 500mg,Need a prescription refill for Metformin 500mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0710,PT-2710,44,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Fever of 102.9°F with yellow sputum and increased asthma wheezing over 4 days.,urgent
+MSG-0090,PT-2090,42,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0814,PT-2814,45,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0965,PT-2965,36,hypertension,Amlodipine 5mg,Requesting a routine refill for Amlodipine 5mg; home BP has been steady around 124/78.,routine
+MSG-1158,PT-3158,18,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0273,PT-2273,84,heart disease,"Aspirin 75mg, Atorvastatin 20mg","I am having crushing chest pain radiating to my left arm and jaw for the past 45 minutes, feeling sweaty and dizzy.",emergency
+MSG-0575,PT-2575,33,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 101.7°F for 2 days.,urgent
+MSG-0047,PT-2047,55,hypertension,Amlodipine 5mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0325,PT-2325,11,asthma,Albuterol inhaler PRN,Fever of 101.2°F with yellow sputum and increased asthma wheezing over 2 days.,urgent
+MSG-0701,PT-2701,34,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0847,PT-2847,40,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0875,PT-2875,60,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0100,PT-2100,38,asthma,Albuterol inhaler PRN,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0488,PT-2488,8,asthma,Albuterol inhaler PRN,Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-1172,PT-3172,23,none,Vitamin D3 1000 IU,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0220,PT-2220,49,none,None,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0581,PT-2581,65,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 2 days.,urgent
+MSG-0178,PT-2178,64,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My chest feels like a heavy weight is on it, heart is racing at 115 bpm, and I feel like I might pass out.",emergency
+MSG-1149,PT-3149,36,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-1191,PT-3191,50,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-1139,PT-3139,69,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0758,PT-2758,31,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0335,PT-2335,20,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 102.5°F for 2 days.,urgent
+MSG-0889,PT-2889,60,diabetes,"Sitagliptin 100mg, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-1137,PT-3137,23,none,None,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-1107,PT-3107,28,asthma,Fluticasone inhaler 110mcg,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0334,PT-2334,70,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 153/102 over the past 5 days.,urgent
+MSG-0091,PT-2091,60,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 40 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0956,PT-2956,70,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0627,PT-2627,61,hypertension,Amlodipine 5mg,Feeling lightheaded and nauseous since yesterday; BP is 172/99.,urgent
+MSG-0216,PT-2216,41,none,None,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-1178,PT-3178,56,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0994,PT-2994,76,diabetes,"Sitagliptin 100mg, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0917,PT-2917,48,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0996,PT-2996,67,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Need a 90-day refill for my Clopidogrel 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0910,PT-2910,58,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0342,PT-2342,79,diabetes,"Metformin 1000mg, Glimepiride 2mg","Frequent urination, extreme thirst, and blurry vision for the past 4 days.",urgent
+MSG-0535,PT-2535,48,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 4 days.",urgent
+MSG-0982,PT-2982,31,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0912,PT-2912,56,asthma,Fluticasone inhaler 110mcg,Would like to update my asthma action plan before travel next month.,routine
+MSG-0628,PT-2628,48,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-0496,PT-2496,49,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1082,PT-3082,39,asthma,Fluticasone inhaler 110mcg,Would like to update my asthma action plan before travel next month.,routine
+MSG-1002,PT-3002,43,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0879,PT-2879,61,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0723,PT-2723,66,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0123,PT-2123,55,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 52 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0314,PT-2314,34,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My fasting blood sugar has been running 291 mg/dL for 3 days despite taking my regular meds.,urgent
+MSG-0865,PT-2865,25,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0008,PT-2008,56,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 42 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0794,PT-2794,46,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0864,PT-2864,50,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1185,PT-3185,54,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-1123,PT-3123,60,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0329,PT-2329,22,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 102.2°F for 5 days.,urgent
+MSG-0747,PT-2747,23,none,Multivitamin daily,Deep earache and muffled hearing with fever of 102.1°F for 3 days.,urgent
+MSG-1028,PT-3028,50,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0573,PT-2573,28,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-1059,PT-3059,38,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0985,PT-2985,35,hypertension,Amlodipine 5mg,Requesting a routine refill for Amlodipine 5mg; home BP has been steady around 124/78.,routine
+MSG-0863,PT-2863,60,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0502,PT-2502,32,asthma,"Montelukast 10mg, Salbutamol inhaler",My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0694,PT-2694,51,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 100.7°F for 2 days.,urgent
+MSG-1103,PT-3103,44,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0993,PT-2993,63,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0616,PT-2616,32,diabetes,"Metformin 1000mg, Glimepiride 2mg","Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-1036,PT-3036,28,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0109,PT-2109,83,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 121 bpm, and I feel like I might pass out.",emergency
+MSG-0517,PT-2517,82,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-0229,PT-2229,77,hypertension,"Amlodipine 10mg, Atenolol 50mg",Sudden numbness on the right side of my face and slurred speech started 20 minutes ago.,emergency
+MSG-0867,PT-2867,71,diabetes,Metformin 500mg,Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-1148,PT-3148,33,none,Vitamin D3 1000 IU,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0543,PT-2543,78,diabetes,Metformin 500mg,"I noticed a red, warm, swollen sore on my foot that has been draining slightly for 5 days.",urgent
+MSG-0599,PT-2599,45,diabetes,"Metformin 1000mg, Glimepiride 2mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 2 days.",urgent
+MSG-0615,PT-2615,39,asthma,Albuterol inhaler PRN,Waking up at night coughing and tight-chested for 2 nights; inhaler helps temporarily.,urgent
+MSG-0227,PT-2227,31,diabetes,Metformin 500mg,"My blood sugar just read 44 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-1062,PT-3062,21,asthma,Fluticasone inhaler 110mcg,Would like to update my asthma action plan before travel next month.,routine
+MSG-0796,PT-2796,83,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0962,PT-2962,66,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0640,PT-2640,55,asthma,"Montelukast 10mg, Salbutamol inhaler",Fever of 102.6°F with yellow sputum and increased asthma wheezing over 2 days.,urgent
+MSG-1152,PT-3152,65,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0352,PT-2352,80,hypertension,Amlodipine 5mg,Feeling lightheaded and nauseous since yesterday; BP is 161/106.,urgent
+MSG-0183,PT-2183,19,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0495,PT-2495,80,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0725,PT-2725,56,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0619,PT-2619,68,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 3 days.,urgent
+MSG-0971,PT-2971,29,none,Vitamin D3 1000 IU,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0765,PT-2765,51,hypertension,Telmisartan 40mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0961,PT-2961,24,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0267,PT-2267,38,diabetes,"Insulin Glargine 14 units, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 50 mg/dL.,emergency
+MSG-0975,PT-2975,10,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0776,PT-2776,50,none,None,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0858,PT-2858,41,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0106,PT-2106,33,diabetes,Metformin 500mg,I feel very disoriented and sweaty after my insulin dose and my glucometer says 54 mg/dL.,emergency
+MSG-1109,PT-3109,24,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0748,PT-2748,70,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-0983,PT-2983,85,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0228,PT-2228,54,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0401,PT-2401,22,asthma,"Montelukast 10mg, Salbutamol inhaler",Waking up at night coughing and tight-chested for 4 nights; inhaler helps temporarily.,urgent
+MSG-0821,PT-2821,53,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0590,PT-2590,37,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 164/95 over the past 5 days.,urgent
+MSG-0546,PT-2546,64,none,Multivitamin daily,Deep earache and muffled hearing with fever of 103.1°F for 4 days.,urgent
+MSG-0137,PT-2137,57,asthma,Fluticasone inhaler 110mcg,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0253,PT-2253,72,hypertension,Amlodipine 5mg,Sudden numbness on the right side of my face and slurred speech started 30 minutes ago.,emergency
+MSG-0657,PT-2657,77,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 168/105.,urgent
+MSG-1042,PT-3042,11,asthma,Fluticasone inhaler 110mcg,Would like to update my asthma action plan before travel next month.,routine
+MSG-0362,PT-2362,13,asthma,Albuterol inhaler PRN,My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0144,PT-2144,75,hypertension,Telmisartan 40mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0666,PT-2666,29,none,Vitamin D3 1000 IU,"High fever of 103.3°F with body aches, chills, and severe sore throat for 3 days.",urgent
+MSG-0404,PT-2404,57,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-1170,PT-3170,30,asthma,Fluticasone inhaler 110mcg,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0472,PT-2472,67,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",My ankles have swollen noticeably over 4 days and I feel short of breath lying flat at night.,urgent
+MSG-1161,PT-3161,68,hypertension,Amlodipine 5mg,Requesting a routine refill for Amlodipine 5mg; home BP has been steady around 124/78.,routine
+MSG-0660,PT-2660,38,hypertension,Telmisartan 40mg,Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0868,PT-2868,80,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0258,PT-2258,33,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-1038,PT-3038,39,hypertension,Telmisartan 40mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0384,PT-2384,64,asthma,"Montelukast 10mg, Salbutamol inhaler",Fever of 102.5°F with yellow sputum and increased asthma wheezing over 4 days.,urgent
+MSG-0351,PT-2351,50,asthma,Fluticasone inhaler 110mcg,Waking up at night coughing and tight-chested for 4 nights; inhaler helps temporarily.,urgent
+MSG-0181,PT-2181,34,asthma,"Montelukast 10mg, Salbutamol inhaler",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0678,PT-2678,46,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-1154,PT-3154,36,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0172,PT-2172,58,hypertension,"Amlodipine 10mg, Atenolol 50mg",My blood pressure is 209/130 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0128,PT-2128,46,diabetes,"Insulin Glargine 14 units, Metformin 500mg","My blood sugar just read 46 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0032,PT-2032,61,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0729,PT-2729,57,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 102.6°F for 3 days.,urgent
+MSG-0583,PT-2583,59,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 3 days and I feel short of breath lying flat at night.,urgent
+MSG-0762,PT-2762,65,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1174,PT-3174,7,asthma,Albuterol inhaler PRN,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-1153,PT-3153,55,diabetes,"Sitagliptin 100mg, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0391,PT-2391,58,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-1112,PT-3112,52,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0370,PT-2370,56,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Feeling lightheaded and nauseous since yesterday; BP is 170/100.,urgent
+MSG-1163,PT-3163,65,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0276,PT-2276,59,asthma,Fluticasone inhaler 110mcg,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0054,PT-2054,32,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0378,PT-2378,35,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 167/103.,urgent
+MSG-0942,PT-2942,53,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-1007,PT-3007,45,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0191,PT-2191,78,heart disease,"Aspirin 75mg, Atorvastatin 20mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0409,PT-2409,37,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0948,PT-2948,49,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0988,PT-2988,42,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0967,PT-2967,71,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0681,PT-2681,63,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 5 days and feel more fatigued than usual.,urgent
+MSG-1048,PT-3048,44,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Need a 90-day refill for my Atorvastatin 40mg before it runs out next week; feeling completely fine.,routine
+MSG-0040,PT-2040,80,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0506,PT-2506,79,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 4 days, no chest pain or fainting.",urgent
+MSG-1013,PT-3013,54,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0591,PT-2591,60,none,Multivitamin daily,"High fever of 101.9°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-0529,PT-2529,44,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 5 days.",urgent
+MSG-0328,PT-2328,55,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 102.0°F for 5 days.,urgent
+MSG-1182,PT-3182,57,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0158,PT-2158,45,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0510,PT-2510,33,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0518,PT-2518,52,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",I have had mild chest discomfort when climbing stairs over the last 5 days and feel more fatigued than usual.,urgent
+MSG-0447,PT-2447,61,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0589,PT-2589,57,none,Vitamin D3 1000 IU,"High fever of 100.8°F with body aches, chills, and severe sore throat for 3 days.",urgent
+MSG-0752,PT-2752,62,diabetes,Metformin 500mg,Need a prescription refill for Metformin 500mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0774,PT-2774,35,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-1162,PT-3162,44,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-1003,PT-3003,53,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0827,PT-2827,57,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1105,PT-3105,31,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0626,PT-2626,84,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",My ankles have swollen noticeably over 3 days and I feel short of breath lying flat at night.,urgent
+MSG-0507,PT-2507,33,asthma,"Montelukast 10mg, Salbutamol inhaler",Waking up at night coughing and tight-chested for 2 nights; inhaler helps temporarily.,urgent
+MSG-0473,PT-2473,68,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Fever of 102.3°F with yellow sputum and increased asthma wheezing over 5 days.,urgent
+MSG-0680,PT-2680,67,diabetes,"Metformin 1000mg, Glimepiride 2mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-1090,PT-3090,39,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0066,PT-2066,52,none,Vitamin D3 1000 IU,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0629,PT-2629,28,none,Vitamin D3 1000 IU,"High fever of 100.8°F with body aches, chills, and severe sore throat for 5 days.",urgent
+MSG-0080,PT-2080,8,asthma,"Montelukast 10mg, Salbutamol inhaler","My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-1092,PT-3092,61,hypertension,Telmisartan 40mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0282,PT-2282,31,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0715,PT-2715,77,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 5 days.",urgent
+MSG-0631,PT-2631,82,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 164/97 for 2 days with a mild morning headache.,urgent
+MSG-0027,PT-2027,72,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0880,PT-2880,70,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0673,PT-2673,76,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0781,PT-2781,45,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0201,PT-2201,62,hypertension,Amlodipine 5mg,My blood pressure is 219/122 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0815,PT-2815,21,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0400,PT-2400,67,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Feeling lightheaded and nauseous since yesterday; BP is 167/105.,urgent
+MSG-0780,PT-2780,59,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0412,PT-2412,41,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 5 days ago.,urgent
+MSG-0823,PT-2823,52,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Requesting a routine refill for Losartan 50mg; home BP has been steady around 124/78.,routine
+MSG-0754,PT-2754,17,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-1167,PT-3167,52,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0366,PT-2366,40,none,Multivitamin daily,Deep earache and muffled hearing with fever of 102.1°F for 3 days.,urgent
+MSG-0094,PT-2094,21,none,None,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-1037,PT-3037,54,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0671,PT-2671,45,none,None,Painful burning urination with lower back ache and fever of 102.1°F for 3 days.,urgent
+MSG-1187,PT-3187,65,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0469,PT-2469,53,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 101.0°F for 2 days.,urgent
+MSG-0731,PT-2731,75,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 162/95 for 4 days with a mild morning headache.,urgent
+MSG-0923,PT-2923,37,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0642,PT-2642,75,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0898,PT-2898,25,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0356,PT-2356,84,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0291,PT-2291,42,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-1068,PT-3068,86,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0663,PT-2663,49,hypertension,Amlodipine 5mg,My home BP readings have stayed around 164/106 for 2 days with a mild morning headache.,urgent
+MSG-0068,PT-2068,50,diabetes,"Metformin 1000mg, Glimepiride 2mg","My blood sugar just read 48 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-1064,PT-3064,55,none,Vitamin D3 1000 IU,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0567,PT-2567,44,none,None,Painful burning urination with lower back ache and fever of 101.8°F for 2 days.,urgent
+MSG-0525,PT-2525,77,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Occasional nosebleeds and elevated BP of 162/97 over the past 5 days.,urgent
+MSG-0625,PT-2625,47,diabetes,"Metformin 1000mg, Glimepiride 2mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 2 days.",urgent
+MSG-0346,PT-2346,61,asthma,"Montelukast 10mg, Salbutamol inhaler",Fever of 102.1°F with yellow sputum and increased asthma wheezing over 5 days.,urgent
+MSG-0621,PT-2621,82,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1091,PT-3091,30,diabetes,Metformin 500mg,My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-1019,PT-3019,57,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0664,PT-2664,51,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-1093,PT-3093,62,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0520,PT-2520,84,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 158/95 over the past 5 days.,urgent
+MSG-0895,PT-2895,66,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0740,PT-2740,53,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-0734,PT-2734,29,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 287 mg/dL for 4 days despite taking my regular meds.,urgent
+MSG-0613,PT-2613,49,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 3 days.,urgent
+MSG-1098,PT-3098,81,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0556,PT-2556,75,heart disease,"Aspirin 75mg, Atorvastatin 20mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0679,PT-2679,61,none,Multivitamin daily,"High fever of 102.3°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-0236,PT-2236,41,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0709,PT-2709,56,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 3 days, no chest pain or fainting.",urgent
+MSG-0620,PT-2620,82,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-1034,PT-3034,33,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0339,PT-2339,52,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 100.8°F for 3 days.,urgent
+MSG-0039,PT-2039,54,asthma,Fluticasone inhaler 110mcg,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0130,PT-2130,73,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My chest feels like a heavy weight is on it, heart is racing at 130 bpm, and I feel like I might pass out.",emergency
+MSG-0163,PT-2163,19,asthma,"Montelukast 10mg, Salbutamol inhaler",I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0017,PT-2017,37,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0859,PT-2859,65,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0296,PT-2296,49,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0555,PT-2555,33,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 5 days.",urgent
+MSG-0624,PT-2624,31,none,Vitamin D3 1000 IU,"High fever of 102.7°F with body aches, chills, and severe sore throat for 5 days.",urgent
+MSG-0639,PT-2639,59,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 170/96 over the past 3 days.,urgent
+MSG-0441,PT-2441,51,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0241,PT-2241,44,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","I am having crushing chest pain radiating to my left arm and jaw for the past 20 minutes, feeling sweaty and dizzy.",emergency
+MSG-0275,PT-2275,66,diabetes,"Metformin 1000mg, Glimepiride 2mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 46 mg/dL.,emergency
+MSG-0896,PT-2896,34,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-1166,PT-3166,84,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0605,PT-2605,70,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-0571,PT-2571,19,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0041,PT-2041,27,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0609,PT-2609,24,asthma,"Montelukast 10mg, Salbutamol inhaler",Fever of 101.9°F with yellow sputum and increased asthma wheezing over 3 days.,urgent
+MSG-1128,PT-3128,82,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0892,PT-2892,22,asthma,Fluticasone inhaler 110mcg,Would like to update my asthma action plan before travel next month.,routine
+MSG-0582,PT-2582,77,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 5 days.,urgent
+MSG-0791,PT-2791,45,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0143,PT-2143,41,asthma,"Montelukast 10mg, Salbutamol inhaler","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0585,PT-2585,18,asthma,Albuterol inhaler PRN,Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0772,PT-2772,59,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0179,PT-2179,32,diabetes,"Insulin Glargine 14 units, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 42 mg/dL.,emergency
+MSG-0667,PT-2667,53,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0536,PT-2536,38,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Fever of 102.3°F with yellow sputum and increased asthma wheezing over 4 days.,urgent
+MSG-0075,PT-2075,79,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0751,PT-2751,58,none,Multivitamin daily,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-1061,PT-3061,53,asthma,Fluticasone inhaler 110mcg,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-1119,PT-3119,86,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Need a 90-day refill for my Clopidogrel 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0809,PT-2809,54,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0272,PT-2272,59,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-1010,PT-3010,37,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Need a prescription refill for Insulin Glargine 14 units; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0108,PT-2108,46,hypertension,Telmisartan 40mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0927,PT-2927,34,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0844,PT-2844,80,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0344,PT-2344,55,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1024,PT-3024,58,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0375,PT-2375,30,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0676,PT-2676,63,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0696,PT-2696,63,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0403,PT-2403,68,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 4 days.",urgent
+MSG-0089,PT-2089,37,none,Vitamin D3 1000 IU,Sudden severe chest pain and trouble catching my breath for the last 45 minutes.,emergency
+MSG-0164,PT-2164,75,diabetes,"Metformin 1000mg, Glimepiride 2mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-1096,PT-3096,59,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0336,PT-2336,71,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 4 days.,urgent
+MSG-0358,PT-2358,68,diabetes,Metformin 500mg,"I noticed a red, warm, swollen sore on my foot that has been draining slightly for 5 days.",urgent
+MSG-0645,PT-2645,35,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 286 mg/dL for 4 days despite taking my regular meds.,urgent
+MSG-0230,PT-2230,60,hypertension,"Amlodipine 10mg, Atenolol 50mg",My blood pressure is 200/132 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0185,PT-2185,50,asthma,Albuterol inhaler PRN,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0861,PT-2861,54,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0675,PT-2675,24,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0087,PT-2087,59,hypertension,"Amlodipine 10mg, Atenolol 50mg",My blood pressure is 197/133 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0148,PT-2148,51,none,Vitamin D3 1000 IU,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-1035,PT-3035,63,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0931,PT-2931,62,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-1073,PT-3073,41,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0783,PT-2783,15,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0374,PT-2374,65,none,None,Deep earache and muffled hearing with fever of 102.0°F for 3 days.,urgent
+MSG-0016,PT-2016,49,hypertension,Amlodipine 5mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0151,PT-2151,50,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0799,PT-2799,12,asthma,Fluticasone inhaler 110mcg,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0531,PT-2531,55,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 3 days and I feel short of breath lying flat at night.,urgent
+MSG-0415,PT-2415,33,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-1115,PT-3115,59,diabetes,"Metformin 1000mg, Glimepiride 2mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-1160,PT-3160,58,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0819,PT-2819,71,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-1133,PT-3133,48,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0998,PT-2998,8,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0490,PT-2490,42,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 276 mg/dL for 3 days despite taking my regular meds.,urgent
+MSG-1075,PT-3075,44,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0122,PT-2122,29,asthma,Fluticasone inhaler 110mcg,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0905,PT-2905,46,hypertension,Amlodipine 5mg,Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0413,PT-2413,72,heart disease,"Aspirin 75mg, Atorvastatin 20mg",I have had mild chest discomfort when climbing stairs over the last 5 days and feel more fatigued than usual.,urgent
+MSG-0439,PT-2439,17,asthma,Fluticasone inhaler 110mcg,My wheezing and dry cough have worsened over the past 5 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0652,PT-2652,47,none,None,Deep earache and muffled hearing with fever of 101.8°F for 2 days.,urgent
+MSG-0737,PT-2737,43,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-0963,PT-2963,78,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-1146,PT-3146,50,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Need a 90-day refill for my Aspirin 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0720,PT-2720,64,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 155/95 over the past 2 days.,urgent
+MSG-0805,PT-2805,64,none,Vitamin D3 1000 IU,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0505,PT-2505,29,asthma,Fluticasone inhaler 110mcg,Waking up at night coughing and tight-chested for 3 nights; inhaler helps temporarily.,urgent
+MSG-0991,PT-2991,55,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0757,PT-2757,15,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0461,PT-2461,43,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My heart has been fluttering intermittently for 4 days, no chest pain or fainting.",urgent
+MSG-0944,PT-2944,59,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0860,PT-2860,36,diabetes,Metformin 500mg,My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0235,PT-2235,34,hypertension,Telmisartan 40mg,Sudden numbness on the right side of my face and slurred speech started 15 minutes ago.,emergency
+MSG-0347,PT-2347,37,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 100.6°F for 4 days.,urgent
+MSG-0030,PT-2030,61,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0419,PT-2419,38,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 172/106 over the past 2 days.,urgent
+MSG-0327,PT-2327,29,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 2 days.,urgent
+MSG-0698,PT-2698,69,hypertension,"Amlodipine 10mg, Atenolol 50mg",Occasional nosebleeds and elevated BP of 158/103 over the past 2 days.,urgent
+MSG-1079,PT-3079,73,diabetes,Metformin 500mg,Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0182,PT-2182,53,asthma,Fluticasone inhaler 110mcg,"My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0528,PT-2528,62,heart disease,"Aspirin 75mg, Atorvastatin 20mg",My ankles have swollen noticeably over 4 days and I feel short of breath lying flat at night.,urgent
+MSG-0118,PT-2118,33,asthma,Fluticasone inhaler 110mcg,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0249,PT-2249,47,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0553,PT-2553,55,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 3 days and I feel short of breath lying flat at night.,urgent
+MSG-1041,PT-3041,50,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Need a 90-day refill for my Atorvastatin 40mg before it runs out next week; feeling completely fine.,routine
+MSG-0979,PT-2979,61,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0437,PT-2437,47,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0777,PT-2777,34,hypertension,Telmisartan 40mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1200,PT-3200,24,asthma,Albuterol inhaler PRN,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0449,PT-2449,44,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 152/101.,urgent
+MSG-0622,PT-2622,65,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 157/94 for 2 days with a mild morning headache.,urgent
+MSG-0704,PT-2704,65,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My fasting blood sugar has been running 307 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0749,PT-2749,25,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0804,PT-2804,76,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1095,PT-3095,80,hypertension,"Amlodipine 10mg, Atenolol 50mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0850,PT-2850,43,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0753,PT-2753,41,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0349,PT-2349,41,none,None,Deep earache and muffled hearing with fever of 101.8°F for 2 days.,urgent
+MSG-0934,PT-2934,74,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0587,PT-2587,19,none,Multivitamin daily,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0970,PT-2970,54,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0430,PT-2430,35,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 102.0°F for 3 days.,urgent
+MSG-0532,PT-2532,57,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0268,PT-2268,80,hypertension,Telmisartan 40mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0199,PT-2199,35,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0644,PT-2644,67,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-0893,PT-2893,80,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0187,PT-2187,63,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Severe pounding headache, chest pressure, and BP reading 193/115 on two separate checks.",emergency
+MSG-0848,PT-2848,43,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0550,PT-2550,53,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Feeling lightheaded and nauseous since yesterday; BP is 157/96.,urgent
+MSG-0604,PT-2604,64,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 164/97 over the past 4 days.,urgent
+MSG-0841,PT-2841,68,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1009,PT-3009,51,none,Multivitamin daily,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-1012,PT-3012,82,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0655,PT-2655,63,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0166,PT-2166,82,hypertension,Telmisartan 40mg,Sudden numbness on the right side of my face and slurred speech started 20 minutes ago.,emergency
+MSG-0854,PT-2854,48,none,Multivitamin daily,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0015,PT-2015,85,heart disease,"Aspirin 75mg, Atorvastatin 20mg","I am having crushing chest pain radiating to my left arm and jaw for the past 30 minutes, feeling sweaty and dizzy.",emergency
+MSG-0926,PT-2926,48,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-1104,PT-3104,29,asthma,Albuterol inhaler PRN,Would like to update my asthma action plan before travel next month.,routine
+MSG-0175,PT-2175,63,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 132 bpm, and I feel like I might pass out.",emergency
+MSG-0940,PT-2940,73,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Need a prescription refill for Insulin Glargine 14 units; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0924,PT-2924,77,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0512,PT-2512,47,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My heart has been fluttering intermittently for 2 days, no chest pain or fainting.",urgent
+MSG-0810,PT-2810,42,diabetes,"Metformin 1000mg, Glimepiride 2mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-1189,PT-3189,75,diabetes,"Metformin 1000mg, Glimepiride 2mg",Need a prescription refill for Metformin 1000mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0475,PT-2475,77,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 173/99 over the past 5 days.,urgent
+MSG-0146,PT-2146,64,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Severe pounding headache, chest pressure, and BP reading 202/129 on two separate checks.",emergency
+MSG-0111,PT-2111,65,asthma,Albuterol inhaler PRN,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0548,PT-2548,32,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 102.8°F for 4 days.,urgent
+MSG-0482,PT-2482,46,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 236 mg/dL for 2 days despite taking my regular meds.,urgent
+MSG-0408,PT-2408,56,asthma,Albuterol inhaler PRN,Waking up at night coughing and tight-chested for 5 nights; inhaler helps temporarily.,urgent
+MSG-0952,PT-2952,34,diabetes,"Sitagliptin 100mg, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0852,PT-2852,80,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0257,PT-2257,66,hypertension,Amlodipine 5mg,My blood pressure is 202/120 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0699,PT-2699,47,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 101.4°F for 3 days.,urgent
+MSG-0958,PT-2958,54,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0463,PT-2463,81,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",I have had mild chest discomfort when climbing stairs over the last 4 days and feel more fatigued than usual.,urgent
+MSG-0243,PT-2243,34,none,Multivitamin daily,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0055,PT-2055,64,diabetes,"Metformin 1000mg, Glimepiride 2mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 45 mg/dL.,emergency
+MSG-1114,PT-3114,69,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0283,PT-2283,51,asthma,Fluticasone inhaler 110mcg,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0442,PT-2442,41,hypertension,Telmisartan 40mg,Swelling in both lower legs and mild shortness of breath on exertion for 4 days.,urgent
+MSG-0097,PT-2097,67,hypertension,Amlodipine 5mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0838,PT-2838,56,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0045,PT-2045,74,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","I am having crushing chest pain radiating to my left arm and jaw for the past 30 minutes, feeling sweaty and dizzy.",emergency
+MSG-1175,PT-3175,40,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1110,PT-3110,76,diabetes,"Sitagliptin 100mg, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0406,PT-2406,10,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 3 days ago.,urgent
+MSG-0885,PT-2885,54,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0145,PT-2145,32,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-1001,PT-3001,81,diabetes,Metformin 500mg,Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0331,PT-2331,75,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 4 days.,urgent
+MSG-1181,PT-3181,49,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0886,PT-2886,29,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0173,PT-2173,48,none,Vitamin D3 1000 IU,Sudden severe chest pain and trouble catching my breath for the last 10 minutes.,emergency
+MSG-0744,PT-2744,59,asthma,"Montelukast 10mg, Salbutamol inhaler",Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0051,PT-2051,42,diabetes,"Metformin 1000mg, Glimepiride 2mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 38 mg/dL.,emergency
+MSG-0607,PT-2607,47,asthma,Albuterol inhaler PRN,Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0271,PT-2271,84,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0315,PT-2315,35,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My home BP readings have stayed around 153/96 for 4 days with a mild morning headache.,urgent
+MSG-0304,PT-2304,47,none,Multivitamin daily,"High fever of 100.9°F with body aches, chills, and severe sore throat for 3 days.",urgent
+MSG-0559,PT-2559,36,none,None,"High fever of 101.3°F with body aches, chills, and severe sore throat for 4 days.",urgent
+MSG-0684,PT-2684,51,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 4 days and I feel short of breath lying flat at night.,urgent
+MSG-0913,PT-2913,25,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0077,PT-2077,34,hypertension,Telmisartan 40mg,My blood pressure is 211/115 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-1074,PT-3074,71,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-0224,PT-2224,24,none,None,Sudden severe chest pain and trouble catching my breath for the last 15 minutes.,emergency
+MSG-0195,PT-2195,73,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0125,PT-2125,32,none,None,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0386,PT-2386,62,asthma,Fluticasone inhaler 110mcg,Fever of 102.3°F with yellow sputum and increased asthma wheezing over 4 days.,urgent
+MSG-0968,PT-2968,37,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0588,PT-2588,35,hypertension,Telmisartan 40mg,Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0560,PT-2560,52,asthma,Fluticasone inhaler 110mcg,My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0508,PT-2508,29,none,Multivitamin daily,Deep earache and muffled hearing with fever of 101.6°F for 3 days.,urgent
+MSG-0964,PT-2964,42,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0976,PT-2976,32,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0326,PT-2326,36,none,None,"High fever of 102.4°F with body aches, chills, and severe sore throat for 3 days.",urgent
+MSG-1058,PT-3058,77,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0526,PT-2526,60,none,Multivitamin daily,"High fever of 103.3°F with body aches, chills, and severe sore throat for 3 days.",urgent
+MSG-0845,PT-2845,37,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0244,PT-2244,39,hypertension,Telmisartan 40mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0433,PT-2433,64,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 162/102.,urgent
+MSG-1054,PT-3054,37,diabetes,Metformin 500mg,My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0225,PT-2225,50,hypertension,Amlodipine 5mg,My blood pressure is 197/114 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0116,PT-2116,77,diabetes,"Sitagliptin 100mg, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0389,PT-2389,53,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0001,PT-2001,43,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0168,PT-2168,16,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0618,PT-2618,47,asthma,Fluticasone inhaler 110mcg,Persistent chest tightness and shortness of breath during light walking since 5 days ago.,urgent
+MSG-0081,PT-2081,31,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 39 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0105,PT-2105,23,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0695,PT-2695,36,diabetes,"Sitagliptin 100mg, Metformin 500mg",My fasting blood sugar has been running 255 mg/dL for 3 days despite taking my regular meds.,urgent
+MSG-0169,PT-2169,24,diabetes,"Metformin 1000mg, Glimepiride 2mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0930,PT-2930,49,hypertension,Telmisartan 40mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0921,PT-2921,42,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0870,PT-2870,29,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-1190,PT-3190,82,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0011,PT-2011,65,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0476,PT-2476,57,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 5 days.,urgent
+MSG-0082,PT-2082,45,diabetes,"Metformin 1000mg, Glimepiride 2mg","My blood sugar just read 42 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0950,PT-2950,52,hypertension,Amlodipine 5mg,Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0558,PT-2558,80,diabetes,"Sitagliptin 100mg, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 3 days.",urgent
+MSG-1194,PT-3194,75,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-1047,PT-3047,72,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0411,PT-2411,42,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-0938,PT-2938,40,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0354,PT-2354,58,asthma,Fluticasone inhaler 110mcg,My wheezing and dry cough have worsened over the past 2 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0981,PT-2981,78,hypertension,"Amlodipine 10mg, Atenolol 50mg",Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0176,PT-2176,39,hypertension,Telmisartan 40mg,Sudden numbness on the right side of my face and slurred speech started 10 minutes ago.,emergency
+MSG-0953,PT-2953,46,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0733,PT-2733,80,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",I have had mild chest discomfort when climbing stairs over the last 4 days and feel more fatigued than usual.,urgent
+MSG-0367,PT-2367,46,none,Vitamin D3 1000 IU,Painful burning urination with lower back ache and fever of 101.7°F for 3 days.,urgent
+MSG-0322,PT-2322,45,none,Multivitamin daily,Painful burning urination with lower back ache and fever of 102.2°F for 4 days.,urgent
+MSG-0954,PT-2954,54,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-1055,PT-3055,51,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0989,PT-2989,62,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0092,PT-2092,55,asthma,Albuterol inhaler PRN,I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0238,PT-2238,20,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0465,PT-2465,38,asthma,Fluticasone inhaler 110mcg,Persistent chest tightness and shortness of breath during light walking since 5 days ago.,urgent
+MSG-0208,PT-2208,61,none,Vitamin D3 1000 IU,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0204,PT-2204,46,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Severe pounding headache, chest pressure, and BP reading 193/123 on two separate checks.",emergency
+MSG-0200,PT-2200,61,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0995,PT-2995,52,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Need a 90-day refill for my Atorvastatin 40mg before it runs out next week; feeling completely fine.,routine
+MSG-0992,PT-2992,47,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1085,PT-3085,69,hypertension,"Amlodipine 10mg, Atenolol 50mg",Requesting a routine refill for Amlodipine 10mg; home BP has been steady around 124/78.,routine
+MSG-0691,PT-2691,38,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 4 days.,urgent
+MSG-0537,PT-2537,74,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 168/104 for 2 days with a mild morning headache.,urgent
+MSG-0960,PT-2960,14,asthma,Fluticasone inhaler 110mcg,"My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0407,PT-2407,51,asthma,"Montelukast 10mg, Salbutamol inhaler",My wheezing and dry cough have worsened over the past 4 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0024,PT-2024,16,asthma,Fluticasone inhaler 110mcg,Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0270,PT-2270,45,heart disease,"Aspirin 75mg, Atorvastatin 20mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-0797,PT-2797,38,hypertension,Amlodipine 5mg,Requesting a routine refill for Amlodipine 5mg; home BP has been steady around 124/78.,routine
+MSG-0788,PT-2788,63,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0069,PT-2069,68,hypertension,Amlodipine 5mg,My blood pressure is 194/132 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0617,PT-2617,51,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",I have had mild chest discomfort when climbing stairs over the last 2 days and feel more fatigued than usual.,urgent
+MSG-0955,PT-2955,14,asthma,"Montelukast 10mg, Salbutamol inhaler",Would like to update my asthma action plan before travel next month.,routine
+MSG-0717,PT-2717,43,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Occasional nosebleeds and elevated BP of 172/105 over the past 2 days.,urgent
+MSG-0579,PT-2579,36,none,None,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-1051,PT-3051,65,asthma,Albuterol inhaler PRN,Would like to update my asthma action plan before travel next month.,routine
+MSG-0049,PT-2049,43,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0946,PT-2946,52,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1086,PT-3086,69,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Need a 90-day refill for my Atorvastatin 40mg before it runs out next week; feeling completely fine.,routine
+MSG-0945,PT-2945,80,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0486,PT-2486,72,hypertension,Telmisartan 40mg,Feeling lightheaded and nauseous since yesterday; BP is 159/98.,urgent
+MSG-0846,PT-2846,57,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0641,PT-2641,40,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 5 days.",urgent
+MSG-0743,PT-2743,56,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Persistent chest tightness and shortness of breath during light walking since 2 days ago.,urgent
+MSG-0504,PT-2504,70,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 4 days.,urgent
+MSG-0894,PT-2894,51,hypertension,Telmisartan 40mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0764,PT-2764,32,diabetes,"Sitagliptin 100mg, Metformin 500mg",Need a prescription refill for Sitagliptin 100mg; my morning sugars have been steady around 110 mg/dL.,routine
+MSG-1196,PT-3196,65,asthma,Albuterol inhaler PRN,Would like to update my asthma action plan before travel next month.,routine
+MSG-0818,PT-2818,29,asthma,"Montelukast 10mg, Salbutamol inhaler",Would like to update my asthma action plan before travel next month.,routine
+MSG-0569,PT-2569,79,diabetes,"Insulin Glargine 14 units, Metformin 500mg",My fasting blood sugar has been running 280 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0020,PT-2020,66,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Blood glucose is over 436 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-0353,PT-2353,78,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 3 days.,urgent
+MSG-0141,PT-2141,50,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","My chest feels like a heavy weight is on it, heart is racing at 148 bpm, and I feel like I might pass out.",emergency
+MSG-0611,PT-2611,19,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0134,PT-2134,37,asthma,Fluticasone inhaler 110mcg,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0688,PT-2688,33,asthma,Albuterol inhaler PRN,Fever of 101.3°F with yellow sputum and increased asthma wheezing over 3 days.,urgent
+MSG-0422,PT-2422,61,asthma,Albuterol inhaler PRN,Waking up at night coughing and tight-chested for 3 nights; inhaler helps temporarily.,urgent
+MSG-0884,PT-2884,46,diabetes,Metformin 500mg,My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0782,PT-2782,6,asthma,Fluticasone inhaler 110mcg,Would like to update my asthma action plan before travel next month.,routine
+MSG-1173,PT-3173,68,diabetes,Metformin 500mg,Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0287,PT-2287,68,asthma,"Montelukast 10mg, Salbutamol inhaler",Woke up gasping for air with loud wheezing and rapid breathing; albuterol gave zero relief.,emergency
+MSG-0920,PT-2920,62,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Looking to schedule my routine 6-month cardiology follow-up and lipid panel review.,routine
+MSG-0120,PT-2120,56,hypertension,"Amlodipine 10mg, Atenolol 50mg",My blood pressure is 213/123 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0333,PT-2333,77,diabetes,"Insulin Glargine 14 units, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 4 days.",urgent
+MSG-1069,PT-3069,54,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0577,PT-2577,31,none,None,Painful burning urination with lower back ache and fever of 103.3°F for 5 days.,urgent
+MSG-0907,PT-2907,44,diabetes,"Metformin 1000mg, Glimepiride 2mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0903,PT-2903,35,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-1015,PT-3015,18,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0035,PT-2035,82,diabetes,Metformin 500mg,"Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0554,PT-2554,52,diabetes,"Sitagliptin 100mg, Metformin 500mg",My fasting blood sugar has been running 294 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0574,PT-2574,61,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-1126,PT-3126,63,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-1184,PT-3184,45,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0104,PT-2104,60,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0295,PT-2295,43,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0843,PT-2843,54,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0908,PT-2908,53,diabetes,Metformin 500mg,Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0402,PT-2402,49,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0363,PT-2363,76,hypertension,"Amlodipine 10mg, Atenolol 50mg",Swelling in both lower legs and mild shortness of breath on exertion for 2 days.,urgent
+MSG-1141,PT-3141,65,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0929,PT-2929,50,none,Vitamin D3 1000 IU,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0112,PT-2112,58,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Sudden severe tightness in the center of my chest while resting, short of breath even after taking nitroglycerin.",emergency
+MSG-0659,PT-2659,53,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1099,PT-3099,59,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Need a 90-day refill for my Clopidogrel 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0601,PT-2601,74,diabetes,"Metformin 1000mg, Glimepiride 2mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 3 days.",urgent
+MSG-0165,PT-2165,59,diabetes,"Insulin Glargine 14 units, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 49 mg/dL.,emergency
+MSG-0572,PT-2572,73,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 2 days, no chest pain or fainting.",urgent
+MSG-0115,PT-2115,53,asthma,Albuterol inhaler PRN,"Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0769,PT-2769,72,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0136,PT-2136,67,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My chest feels like a heavy weight is on it, heart is racing at 138 bpm, and I feel like I might pass out.",emergency
+MSG-0099,PT-2099,55,none,Vitamin D3 1000 IU,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0053,PT-2053,67,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","I am having crushing chest pain radiating to my left arm and jaw for the past 45 minutes, feeling sweaty and dizzy.",emergency
+MSG-0686,PT-2686,81,hypertension,Telmisartan 40mg,My home BP readings have stayed around 169/101 for 3 days with a mild morning headache.,urgent
+MSG-0396,PT-2396,65,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 171/103 over the past 2 days.,urgent
+MSG-0167,PT-2167,45,diabetes,"Metformin 1000mg, Glimepiride 2mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0154,PT-2154,34,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0414,PT-2414,27,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",My wheezing and dry cough have worsened over the past 5 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-1032,PT-3032,26,none,Multivitamin daily,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0793,PT-2793,71,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0240,PT-2240,80,hypertension,"Amlodipine 10mg, Atenolol 50mg",Sudden numbness on the right side of my face and slurred speech started 30 minutes ago.,emergency
+MSG-1142,PT-3142,48,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN",Would like to update my asthma action plan before travel next month.,routine
+MSG-0129,PT-2129,27,none,None,Uncontrolled heavy bleeding from a deep cut that won't stop after 15 minutes of firm pressure.,emergency
+MSG-0798,PT-2798,70,diabetes,"Sitagliptin 100mg, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0801,PT-2801,63,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-1106,PT-3106,42,hypertension,"Amlodipine 10mg, Atenolol 50mg",Requesting a routine refill for Amlodipine 10mg; home BP has been steady around 124/78.,routine
+MSG-1053,PT-3053,72,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Need a 90-day refill for my Clopidogrel 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0014,PT-2014,47,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0003,PT-2003,37,diabetes,"Insulin Glargine 14 units, Metformin 500mg","My blood sugar just read 41 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0459,PT-2459,39,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Repeated mild low sugars around 65 mg/dL before lunch over the last 2 days.,urgent
+MSG-0980,PT-2980,39,diabetes,"Metformin 1000mg, Glimepiride 2mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0337,PT-2337,61,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Occasional nosebleeds and elevated BP of 156/103 over the past 3 days.,urgent
+MSG-0061,PT-2061,82,hypertension,Amlodipine 5mg,"Sudden weakness in my left arm, trouble speaking clearly, and dizziness.",emergency
+MSG-0084,PT-2084,55,none,None,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0557,PT-2557,82,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1043,PT-3043,23,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0637,PT-2637,35,hypertension,"Amlodipine 10mg, Atenolol 50mg",Occasional nosebleeds and elevated BP of 166/98 over the past 5 days.,urgent
+MSG-0493,PT-2493,52,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 155/100.,urgent
+MSG-0306,PT-2306,24,diabetes,"Insulin Glargine 14 units, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 4 days.",urgent
+MSG-0817,PT-2817,63,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0547,PT-2547,64,hypertension,Amlodipine 5mg,Occasional nosebleeds and elevated BP of 158/101 over the past 4 days.,urgent
+MSG-0394,PT-2394,80,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Occasional nosebleeds and elevated BP of 156/96 over the past 3 days.,urgent
+MSG-0516,PT-2516,53,hypertension,Telmisartan 40mg,My home BP readings have stayed around 161/95 for 3 days with a mild morning headache.,urgent
+MSG-0247,PT-2247,44,none,Multivitamin daily,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0690,PT-2690,49,diabetes,Metformin 500mg,"Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-0643,PT-2643,48,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 2 days and I feel short of breath lying flat at night.,urgent
+MSG-1199,PT-3199,66,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-1150,PT-3150,67,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0299,PT-2299,53,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","I am having crushing chest pain radiating to my left arm and jaw for the past 45 minutes, feeling sweaty and dizzy.",emergency
+MSG-0202,PT-2202,74,hypertension,Telmisartan 40mg,My blood pressure is 219/120 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0873,PT-2873,78,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Need a 90-day refill for my Atorvastatin 40mg before it runs out next week; feeling completely fine.,routine
+MSG-0987,PT-2987,64,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0031,PT-2031,54,hypertension,"Amlodipine 10mg, Atenolol 50mg","Severe pounding headache, chest pressure, and BP reading 199/131 on two separate checks.",emergency
+MSG-0444,PT-2444,26,diabetes,"Metformin 1000mg, Glimepiride 2mg",My fasting blood sugar has been running 238 mg/dL for 5 days despite taking my regular meds.,urgent
+MSG-0150,PT-2150,54,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg",My blood pressure is 209/121 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0834,PT-2834,33,diabetes,Metformin 500mg,Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-1117,PT-3117,63,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Need a 90-day refill for my Aspirin 81mg before it runs out next week; feeling completely fine.,routine
+MSG-0775,PT-2775,80,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0784,PT-2784,58,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0192,PT-2192,43,none,Multivitamin daily,Sudden severe chest pain and trouble catching my breath for the last 20 minutes.,emergency
+MSG-0545,PT-2545,37,hypertension,Telmisartan 40mg,My home BP readings have stayed around 153/101 for 5 days with a mild morning headache.,urgent
+MSG-1113,PT-3113,45,asthma,"Montelukast 10mg, Salbutamol inhaler",Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-1159,PT-3159,50,hypertension,Telmisartan 40mg,Want to book a routine annual checkup and kidney function lab test.,routine
+MSG-0735,PT-2735,47,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My heart has been fluttering intermittently for 3 days, no chest pain or fainting.",urgent
+MSG-0832,PT-2832,70,diabetes,Metformin 500mg,Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0302,PT-2302,67,asthma,Albuterol inhaler PRN,Waking up at night coughing and tight-chested for 4 nights; inhaler helps temporarily.,urgent
+MSG-0062,PT-2062,57,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0700,PT-2700,80,diabetes,"Insulin Glargine 14 units, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 4 days.",urgent
+MSG-0890,PT-2890,66,hypertension,Telmisartan 40mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0292,PT-2292,48,hypertension,Telmisartan 40mg,Sudden numbness on the right side of my face and slurred speech started 15 minutes ago.,emergency
+MSG-1136,PT-3136,76,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-1197,PT-3197,75,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Need a 90-day refill for my Aspirin 75mg before it runs out next week; feeling completely fine.,routine
+MSG-0706,PT-2706,59,heart disease,"Clopidogrel 75mg, Metoprolol 25mg",I have had mild chest discomfort when climbing stairs over the last 3 days and feel more fatigued than usual.,urgent
+MSG-0007,PT-2007,59,hypertension,"Amlodipine 10mg, Atenolol 50mg",Sudden numbness on the right side of my face and slurred speech started 20 minutes ago.,emergency
+MSG-0584,PT-2584,41,hypertension,Telmisartan 40mg,Occasional nosebleeds and elevated BP of 156/98 over the past 3 days.,urgent
+MSG-0036,PT-2036,46,none,None,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0284,PT-2284,55,diabetes,"Metformin 1000mg, Glimepiride 2mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-1066,PT-3066,71,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0500,PT-2500,54,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 102.7°F for 4 days.,urgent
+MSG-0741,PT-2741,47,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-0668,PT-2668,60,asthma,Albuterol inhaler PRN,My wheezing and dry cough have worsened over the past 3 days and I am using my rescue inhaler 3 times a day.,urgent
+MSG-0452,PT-2452,81,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",My ankles have swollen noticeably over 5 days and I feel short of breath lying flat at night.,urgent
+MSG-1065,PT-3065,69,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0468,PT-2468,62,hypertension,Amlodipine 5mg,Swelling in both lower legs and mild shortness of breath on exertion for 4 days.,urgent
+MSG-0634,PT-2634,73,heart disease,"Aspirin 75mg, Atorvastatin 20mg",My ankles have swollen noticeably over 3 days and I feel short of breath lying flat at night.,urgent
+MSG-0443,PT-2443,59,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0357,PT-2357,79,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",My ankles have swollen noticeably over 2 days and I feel short of breath lying flat at night.,urgent
+MSG-0906,PT-2906,77,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0063,PT-2063,33,none,Multivitamin daily,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0856,PT-2856,78,hypertension,Amlodipine 5mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0937,PT-2937,70,hypertension,Telmisartan 40mg,Requesting a routine refill for Telmisartan 40mg; home BP has been steady around 124/78.,routine
+MSG-0242,PT-2242,63,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","I am having crushing chest pain radiating to my left arm and jaw for the past 30 minutes, feeling sweaty and dizzy.",emergency
+MSG-0816,PT-2816,45,none,Vitamin D3 1000 IU,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0318,PT-2318,57,diabetes,"Sitagliptin 100mg, Metformin 500mg","I noticed a red, warm, swollen sore on my foot that has been draining slightly for 2 days.",urgent
+MSG-0969,PT-2969,12,asthma,Albuterol inhaler PRN,Checking if I should get my annual flu shot this week while on my daily inhaler.,routine
+MSG-0048,PT-2048,30,none,None,"My friend/family member collapsed briefly, is now very confused, and has slurred speech.",emergency
+MSG-0836,PT-2836,28,none,None,"Mild runny nose and scratchy throat since yesterday, no fever, just wondering about home remedies.",routine
+MSG-0113,PT-2113,47,none,None,Sudden severe chest pain and trouble catching my breath for the last 30 minutes.,emergency
+MSG-0828,PT-2828,73,diabetes,"Sitagliptin 100mg, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0881,PT-2881,72,diabetes,Metformin 500mg,My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0290,PT-2290,42,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Blood glucose is over 498 mg/dL, I have been vomiting all morning, breathing fast, and feel extremely drowsy.",emergency
+MSG-1156,PT-3156,65,diabetes,"Sitagliptin 100mg, Metformin 500mg",My glucometer test strips are running low; please send a refill to my pharmacy.,routine
+MSG-0457,PT-2457,21,none,Vitamin D3 1000 IU,"Persistent vomiting and watery diarrhea since yesterday, struggling to keep fluids down.",urgent
+MSG-0379,PT-2379,66,heart disease,"Aspirin 75mg, Atorvastatin 20mg","My heart has been fluttering intermittently for 2 days, no chest pain or fainting.",urgent
+MSG-0222,PT-2222,81,diabetes,"Sitagliptin 100mg, Metformin 500mg",I feel very disoriented and sweaty after my insulin dose and my glucometer says 41 mg/dL.,emergency
+MSG-0390,PT-2390,56,none,Multivitamin daily,"High fever of 102.2°F with body aches, chills, and severe sore throat for 2 days.",urgent
+MSG-0359,PT-2359,40,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 5 days.,urgent
+MSG-0399,PT-2399,61,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg","My heart has been fluttering intermittently for 4 days, no chest pain or fainting.",urgent
+MSG-0635,PT-2635,69,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My heart has been fluttering intermittently for 5 days, no chest pain or fainting.",urgent
+MSG-1025,PT-3025,45,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Requesting a copy of my last ECG and lab results for my annual health records.,routine
+MSG-0044,PT-2044,61,none,Vitamin D3 1000 IU,"Sudden throat swelling and difficulty breathing after eating, hives spreading fast.",emergency
+MSG-0603,PT-2603,22,none,None,Deep earache and muffled hearing with fever of 102.6°F for 5 days.,urgent
+MSG-0211,PT-2211,72,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 38 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0677,PT-2677,57,asthma,Fluticasone inhaler 110mcg,Persistent chest tightness and shortness of breath during light walking since 4 days ago.,urgent
+MSG-0301,PT-2301,58,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 172/96 for 4 days with a mild morning headache.,urgent
+MSG-0509,PT-2509,39,diabetes,"Metformin 1000mg, Glimepiride 2mg","Frequent urination, extreme thirst, and blurry vision for the past 3 days.",urgent
+MSG-0787,PT-2787,14,asthma,"Montelukast 10mg, Salbutamol inhaler","My maintenance inhaler is almost empty, can I get a routine prescription renewal?",routine
+MSG-0750,PT-2750,68,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Dizziness when standing up since yesterday after my blood pressure medication was adjusted.,urgent
+MSG-1097,PT-3097,34,none,Vitamin D3 1000 IU,Looking to schedule an annual physical exam and routine blood work next week.,routine
+MSG-0298,PT-2298,66,diabetes,"Metformin 1000mg, Glimepiride 2mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0606,PT-2606,39,none,Vitamin D3 1000 IU,Deep earache and muffled hearing with fever of 101.8°F for 3 days.,urgent
+MSG-1070,PT-3070,49,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0184,PT-2184,69,diabetes,"Sitagliptin 100mg, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-0935,PT-2935,78,heart disease,"Aspirin 75mg, Atorvastatin 20mg",Need a 90-day refill for my Aspirin 75mg before it runs out next week; feeling completely fine.,routine
+MSG-1132,PT-3132,59,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN",Need a 90-day refill for my Atorvastatin 40mg before it runs out next week; feeling completely fine.,routine
+MSG-0608,PT-2608,76,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","My heart has been fluttering intermittently for 4 days, no chest pain or fainting.",urgent
+MSG-0770,PT-2770,70,heart disease,"Aspirin 81mg, Carvedilol 12.5mg, Lisinopril 10mg",Can I take an over-the-counter vitamin D supplement alongside my cholesterol medication?,routine
+MSG-0862,PT-2862,30,diabetes,"Metformin 1000mg, Glimepiride 2mg",Asking for dietitian guidance on low-glycemic breakfast options.,routine
+MSG-0826,PT-2826,77,diabetes,"Insulin Glargine 14 units, Metformin 500mg",Time to book my quarterly HbA1c blood test and routine foot check.,routine
+MSG-0340,PT-2340,36,asthma,Albuterol inhaler PRN,Fever of 100.9°F with yellow sputum and increased asthma wheezing over 5 days.,urgent
+MSG-0523,PT-2523,36,diabetes,"Insulin Glargine 14 units, Metformin 500mg","Frequent urination, extreme thirst, and blurry vision for the past 5 days.",urgent
+MSG-0928,PT-2928,7,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0033,PT-2033,38,asthma,"Montelukast 10mg, Salbutamol inhaler",I can barely speak a full sentence because of severe shortness of breath and my rescue inhaler is not helping.,emergency
+MSG-0373,PT-2373,33,diabetes,Metformin 500mg,Repeated mild low sugars around 65 mg/dL before lunch over the last 4 days.,urgent
+MSG-1176,PT-3176,16,asthma,Albuterol inhaler PRN,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0586,PT-2586,65,hypertension,Telmisartan 40mg,My home BP readings have stayed around 152/100 for 3 days with a mild morning headache.,urgent
+MSG-0593,PT-2593,80,hypertension,"Amlodipine 10mg, Atenolol 50mg",Feeling lightheaded and nauseous since yesterday; BP is 165/102.,urgent
+MSG-0133,PT-2133,55,diabetes,"Sitagliptin 100mg, Metformin 500mg","Severe abdominal pain, fruity breath, constant vomiting, and sugar reading HI on my meter.",emergency
+MSG-1157,PT-3157,37,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-0755,PT-2755,24,none,Multivitamin daily,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-1040,PT-3040,69,hypertension,Amlodipine 5mg,Need a fitness clearance letter for a community 5K walk next month.,routine
+MSG-0098,PT-2098,28,asthma,"Budesonide-Formoterol inhaler, Albuterol PRN","My lips feel slightly bluish, breathing is very fast and wheezy, and I used my inhaler 4 times in the last hour.",emergency
+MSG-0037,PT-2037,21,asthma,"Montelukast 10mg, Salbutamol inhaler","Severe asthma attack right now — chest is super tight, struggling to pull air in, peak flow dropped way down.",emergency
+MSG-0925,PT-2925,48,none,None,Mild lower back stiffness after sitting at my desk all week; no numbness or leg pain.,routine
+MSG-0759,PT-2759,65,hypertension,Amlodipine 5mg,"Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
+MSG-0210,PT-2210,55,diabetes,"Sitagliptin 100mg, Metformin 500mg","My blood sugar just read 40 mg/dL, I am shaking badly, confused, and almost fainted.",emergency
+MSG-0110,PT-2110,56,heart disease,"Atorvastatin 40mg, Nitroglycerin PRN","My chest feels like a heavy weight is on it, heart is racing at 141 bpm, and I feel like I might pass out.",emergency
+MSG-0255,PT-2255,66,hypertension,"Amlodipine 10mg, Atenolol 50mg",My blood pressure is 216/117 and I suddenly have the worst headache of my life with blurred vision.,emergency
+MSG-0767,PT-2767,51,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0479,PT-2479,52,hypertension,"Amlodipine 10mg, Atenolol 50mg",My home BP readings have stayed around 152/96 for 4 days with a mild morning headache.,urgent
+MSG-0435,PT-2435,70,diabetes,"Metformin 1000mg, Glimepiride 2mg","Frequent urination, extreme thirst, and blurry vision for the past 2 days.",urgent
+MSG-0095,PT-2095,68,hypertension,"Losartan 50mg, Hydrochlorothiazide 12.5mg","Severe pounding headache, chest pressure, and BP reading 217/114 on two separate checks.",emergency
+MSG-0835,PT-2835,37,asthma,Fluticasone inhaler 110mcg,"Mild seasonal sneezing and itchy eyes for 2 days, no wheezing or breathing trouble.",routine
+MSG-0280,PT-2280,74,heart disease,"Clopidogrel 75mg, Metoprolol 25mg","Woke up with sharp chest pressure, cold sweats, and nausea that isn't going away.",emergency
+MSG-1083,PT-3083,38,none,None,Need a routine prescription renewal for my allergy tablets and vitamin D.,routine
+MSG-1127,PT-3127,39,hypertension,"Amlodipine 10mg, Atenolol 50mg","Mild dry cough since starting my new pill — not urgent, just wanted to ask at my next visit.",routine
