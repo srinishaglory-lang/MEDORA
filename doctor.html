@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doctor Portal | MEDORA Clinical AI</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ea5e9'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<div class="topbar-wrap">
+  <header class="topbar">
+    <a class="brand-logo" href="index.html" aria-label="MEDORA Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="55%" stop-color="#0ea5e9"/>
+            <stop offset="100%" stop-color="#0d9488"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#brandGrad)"/>
+        <path d="M20 11h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#ffffff" opacity="0.2"/>
+        <path d="M8 25h8l4-9 5.5 16 4.5-11 3.5 4H40" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">MED<span>ORA</span></span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html" id="navHome">Home</a>
+      <a class="nav-link" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link active" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button class="lang active" data-lang="en" type="button">English</button>
+        <button class="lang" data-lang="ta" type="button">தமிழ்</button>
+        <button class="lang" data-lang="hi" type="button">हिन्दी</button>
+      </div>
+      <a class="pill sos" href="emergency.html">
+        <span id="emergencyLabel">EMERGENCY</span>
+      </a>
+    </div>
+  </header>
+</div>
+
+<main class="dash-container">
+  <div class="dash-hero">
+    <div>
+      <h1 id="dTitle">Clinician Triage &amp; AI Copilot</h1>
+      <p id="dSub">Prioritized patient queue, vitals alerts, AI-assisted SOAP documentation, and clinic schedule.</p>
+    </div>
+    <button type="button" class="pill primary-pill" id="openDrawerBtn">Open AI Clinical Copilot</button>
+  </div>
+
+  <!-- Clinical KPIs -->
+  <section class="stats-row" aria-label="Clinic metrics">
+    <div class="stat-card">
+      <div class="stat-label">Waiting Triage</div>
+      <div class="stat-val" id="queueWaitingCount">4</div>
+      <div class="stat-sub">1 High Priority</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Consults Completed</div>
+      <div class="stat-val" id="queueDoneCount">12</div>
+      <div class="stat-sub">Avg 11 min / visit</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">AI SOAP Drafts</div>
+      <div class="stat-val">100%</div>
+      <div class="stat-sub">Auto-structured notes</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">On-Call Status</div>
+      <div class="stat-val" style="color: var(--teal); font-size: 1.25rem;">Active Shift</div>
+      <div class="stat-sub">General Medicine &amp; Triage</div>
+    </div>
+  </section>
+
+  <div class="dash-grid">
+    <!-- Left: Patient Triage Queue -->
+    <div class="panel-card">
+      <div class="panel-head">
+        <h2>Live Patient Triage Queue</h2>
+        <div class="lang-switch" role="group" aria-label="Priority filter">
+          <button type="button" class="lang active" data-filter="all">All</button>
+          <button type="button" class="lang" data-filter="high">Urgent</button>
+          <button type="button" class="lang" data-filter="medium">Moderate</button>
+        </div>
+      </div>
+      <div class="item-list" id="triageQueueList"></div>
+    </div>
+
+    <!-- Right: Selected Patient Brief + AI SOAP Note Generator -->
+    <div class="panel-card">
+      <div class="panel-head">
+        <h2>AI Clinical Scribe &amp; SOAP Note</h2>
+        <span class="badge info" id="selectedPriorityBadge">Select Patient</span>
+      </div>
+
+      <div id="patientChartMeta" style="margin-bottom: 14px; font-size: 0.88rem; color: var(--muted);">
+        Click any patient in the queue to load their vitals, AI triage summary, and generate a SOAP note.
+      </div>
+
+      <form id="soapForm">
+        <div class="field">
+          <label for="soapFindings">Clinician Exam / Additional Observations</label>
+          <textarea id="soapFindings" placeholder="e.g., Clear lungs bilaterally, pharynx mildly erythematous, no lymphadenopathy..."></textarea>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px;">
+          <button type="submit" class="pill primary-pill">Generate AI SOAP Note</button>
+          <button type="button" class="pill" id="markReviewedBtn">Mark Consult Complete</button>
+        </div>
+      </form>
+
+      <div class="soap-box" id="soapOutput">SOAP note draft will appear here.</div>
+      <div class="msg-actions" style="margin-top:12px;">
+        <button type="button" class="pill" id="copySoapBtn">Copy SOAP Note</button>
+        <span id="copyConfirm" style="font-size:0.8rem;color:var(--teal);font-weight:700;align-self:center;"></span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<svg class="heartbeat" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+  <polyline class="hb-base" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+  <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+</svg>
+
+<script src="ai-core.js"></script>
+<script src="doctor.js"></script>
+</body>
+</html>

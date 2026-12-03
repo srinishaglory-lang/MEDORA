@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patient Portal | MEDORA Clinical AI</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ea5e9'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<div class="topbar-wrap">
+  <header class="topbar">
+    <a class="brand-logo" href="index.html" aria-label="MEDORA Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="55%" stop-color="#0ea5e9"/>
+            <stop offset="100%" stop-color="#0d9488"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#brandGrad)"/>
+        <path d="M20 11h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#ffffff" opacity="0.2"/>
+        <path d="M8 25h8l4-9 5.5 16 4.5-11 3.5 4H40" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">MED<span>ORA</span></span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html" id="navHome">Home</a>
+      <a class="nav-link active" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button class="lang active" data-lang="en" type="button">English</button>
+        <button class="lang" data-lang="ta" type="button">தமிழ்</button>
+        <button class="lang" data-lang="hi" type="button">हिन्दी</button>
+      </div>
+      <a class="pill sos" href="emergency.html">
+        <span id="emergencyLabel">EMERGENCY</span>
+      </a>
+    </div>
+  </header>
+</div>
+
+<main class="dash-container">
+  <div class="dash-hero">
+    <div>
+      <h1 id="pTitle">Patient Care Portal</h1>
+      <p id="pSub">AI symptom triage, appointment booking, medical records, and daily medication tracking.</p>
+    </div>
+    <button type="button" class="pill primary-pill" id="openDrawerBtn">Ask MEDORA AI</button>
+  </div>
+
+  <!-- Summary KPIs -->
+  <section class="stats-row" aria-label="Patient health overview">
+    <div class="stat-card">
+      <div class="stat-label" id="st1Lbl">Upcoming Visits</div>
+      <div class="stat-val" id="apptCount">1</div>
+      <div class="stat-sub" id="st1Sub">Confirmed bookings</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label" id="st2Lbl">Active Medications</div>
+      <div class="stat-val" id="medCount">3</div>
+      <div class="stat-sub" id="medDoneSub">1 taken today</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label" id="st3Lbl">Medical Records</div>
+      <div class="stat-val">4</div>
+      <div class="stat-sub" id="st3Sub">Labs &amp; prescriptions</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label" id="st4Lbl">AI Triage Status</div>
+      <div class="stat-val" style="color: var(--teal); font-size: 1.25rem;" id="st4Val">24/7 Ready</div>
+      <div class="stat-sub" id="st4Sub">EN · தமிழ் · हिन्दी</div>
+    </div>
+  </section>
+
+  <!-- Interactive Tabs -->
+  <div class="dash-tabs" role="tablist">
+    <button type="button" class="tab-btn active" data-tab="triage" id="tabTriage">AI Symptom Checker</button>
+    <button type="button" class="tab-btn" data-tab="appointments" id="tabAppts">Book Appointment</button>
+    <button type="button" class="tab-btn" data-tab="records" id="tabRecords">Medical Records</button>
+    <button type="button" class="tab-btn" data-tab="reminders" id="tabReminders">Medicine Reminders</button>
+  </div>
+
+  <!-- Tab 1: AI Symptom Checker -->
+  <section class="tab-panel active" id="panel-triage">
+    <div class="dash-grid">
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2 id="scFormTitle">Structured AI Symptom Check</h2>
+          <span class="badge info" id="scBadge">Instant Triage</span>
+        </div>
+        <form id="symptomCheckForm">
+          <div class="field-grid">
+            <div class="field">
+              <label for="scPrimary">Primary Symptom</label>
+              <select id="scPrimary">
+                <option value="fever">Fever / Chills</option>
+                <option value="headache">Headache / Dizziness</option>
+                <option value="cough">Cough / Sore Throat</option>
+                <option value="stomach">Stomach Pain / Nausea</option>
+                <option value="chest pain">Chest Pain / Breathing Trouble</option>
+                <option value="back pain">Back / Joint Pain or Rash</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="scDuration">Duration</label>
+              <select id="scDuration">
+                <option value="today">Started Today (&lt;24 hrs)</option>
+                <option value="2 days">1–2 Days</option>
+                <option value="4 days">3–5 Days</option>
+                <option value="1 week">More than 1 Week</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="scSeverity">Severity</label>
+              <select id="scSeverity">
+                <option value="mild">Mild (Manageable)</option>
+                <option value="moderate">Moderate (Uncomfortable)</option>
+                <option value="severe">Severe (High fever / intense pain)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="scAgeGroup">Age Group</label>
+              <select id="scAgeGroup">
+                <option value="adult">Adult (18–60)</option>
+                <option value="child">Child (&lt;12)</option>
+                <option value="elderly">Senior (60+)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="scNotes">Additional Details (Optional)</label>
+            <textarea id="scNotes" placeholder="e.g., Temp 101°F, mild body ache, no allergies..."></textarea>
+          </div>
+          <button type="submit" class="pill primary-pill">Run AI Triage Assessment</button>
+        </form>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>AI Assessment Output</h2>
+          <span class="badge low" id="scResultBadge">Ready</span>
+        </div>
+        <div id="scOutput" class="soap-box">Select your symptoms on the left and click "Run AI Triage Assessment" to receive personalized urgency guidance, self-care steps, and red-flag checks.</div>
+        <div class="msg-actions" style="margin-top: 14px;">
+          <button type="button" class="pill" id="scVoiceBtn">Read Result Aloud</button>
+          <button type="button" class="pill" id="scSendToChatBtn">Continue in AI Chat</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab 2: Appointments -->
+  <section class="tab-panel" id="panel-appointments">
+    <div class="dash-grid">
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Book a Doctor Consultation</h2>
+        </div>
+        <form id="apptForm">
+          <div class="field-grid">
+            <div class="field">
+              <label for="apptSpec">Specialty</label>
+              <select id="apptSpec">
+                <option value="General Medicine — Dr. A. Kavitha">General Medicine — Dr. A. Kavitha</option>
+                <option value="Cardiology — Dr. R. Menon">Cardiology — Dr. R. Menon</option>
+                <option value="Pediatrics — Dr. S. Priya">Pediatrics — Dr. S. Priya</option>
+                <option value="ENT — Dr. V. Natarajan">ENT — Dr. V. Natarajan</option>
+                <option value="Dermatology — Dr. N. Kapoor">Dermatology — Dr. N. Kapoor</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="apptMode">Consultation Mode</label>
+              <select id="apptMode">
+                <option value="Video Tele-Consult">Video Tele-Consult</option>
+                <option value="In-Clinic Visit">In-Clinic Visit</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="apptDate">Preferred Date</label>
+              <input type="date" id="apptDate" required>
+            </div>
+            <div class="field">
+              <label for="apptTime">Time Slot</label>
+              <select id="apptTime">
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:30 AM">11:30 AM</option>
+                <option value="03:00 PM">03:00 PM</option>
+                <option value="05:30 PM">05:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="apptReason">Reason / Chief Complaint</label>
+            <input type="text" id="apptReason" placeholder="e.g., Persistent cough for 4 days" required>
+          </div>
+          <button type="submit" class="pill primary-pill">Confirm Appointment</button>
+        </form>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Your Scheduled Visits</h2>
+        </div>
+        <div class="item-list" id="apptList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab 3: Medical Records -->
+  <section class="tab-panel" id="panel-records">
+    <div class="panel-card">
+      <div class="panel-head">
+        <h2>Recent Medical Records &amp; Lab Reports</h2>
+        <span class="badge info">Verified Summary</span>
+      </div>
+      <div class="item-list">
+        <div class="item-row">
+          <div class="item-main">
+            <strong>Complete Blood Count (CBC) &amp; CRP Panel</strong>
+            <span>Ordered by Dr. A. Kavitha · 18 Nov 2026 · Hemoglobin 13.8 g/dL, WBC Normal</span>
+          </div>
+          <span class="badge low">Normal</span>
+        </div>
+        <div class="item-row">
+          <div class="item-main">
+            <strong>Lipid &amp; HbA1c Metabolic Check</strong>
+            <span>Ordered by Dr. R. Menon · 02 Nov 2026 · HbA1c 5.6%, LDL 98 mg/dL</span>
+          </div>
+          <span class="badge low">Optimal</span>
+        </div>
+        <div class="item-row">
+          <div class="item-main">
+            <strong>Active Prescription: Seasonal Allergic Rhinitis</strong>
+            <span>Cetirizine 10mg (Bedtime) · Montelukast 10mg · Saline Nasal Spray</span>
+          </div>
+          <span class="badge info">Active Rx</span>
+        </div>
+        <div class="item-row">
+          <div class="item-main">
+            <strong>Chest X-Ray (PA View)</strong>
+            <span>Radiology Dept · 14 Sep 2026 · Clear lung fields, normal cardiac silhouette</span>
+          </div>
+          <span class="badge low">Cleared</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab 4: Medicine Reminders -->
+  <section class="tab-panel" id="panel-reminders">
+    <div class="dash-grid">
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Daily Medication Schedule</h2>
+        </div>
+        <div class="item-list" id="medList"></div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Add Medicine Reminder</h2>
+        </div>
+        <form id="medForm">
+          <div class="field">
+            <label for="medName">Medicine &amp; Dosage</label>
+            <input type="text" id="medName" placeholder="e.g., Vitamin D3 1000 IU" required>
+          </div>
+          <div class="field">
+            <label for="medTime">Schedule / Timing</label>
+            <input type="text" id="medTime" placeholder="e.g., 08:30 AM · After breakfast" required>
+          </div>
+          <button type="submit" class="pill primary-pill">Add Reminder</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<svg class="heartbeat" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+  <polyline class="hb-base" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+  <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+</svg>
+
+<script src="ai-core.js"></script>
+<script src="patient.js"></script>
+</body>
+</html>

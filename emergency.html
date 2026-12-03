@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency SOS | MEDORA Clinical AI</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ef4444'/%3E%3Cstop offset='1' stop-color='%23e11d48'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<div class="topbar-wrap">
+  <header class="topbar">
+    <a class="brand-logo" href="index.html" aria-label="MEDORA Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="55%" stop-color="#0ea5e9"/>
+            <stop offset="100%" stop-color="#0d9488"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#brandGrad)"/>
+        <path d="M20 11h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#ffffff" opacity="0.2"/>
+        <path d="M8 25h8l4-9 5.5 16 4.5-11 3.5 4H40" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">MED<span>ORA</span></span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html" id="navHome">Home</a>
+      <a class="nav-link" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link active" href="emergency.html" id="navEmergency">Emergency</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button class="lang active" data-lang="en" type="button">English</button>
+        <button class="lang" data-lang="ta" type="button">தமிழ்</button>
+        <button class="lang" data-lang="hi" type="button">हिन्दी</button>
+      </div>
+      <a class="pill sos" href="tel:108">
+        <span id="emergencyLabel">CALL 108</span>
+      </a>
+    </div>
+  </header>
+</div>
+
+<main class="dash-container">
+  <!-- Emergency SOS Banner -->
+  <section class="emg-banner">
+    <div>
+      <h1 id="emgTitle">Emergency Rapid Response</h1>
+      <p id="emgSub">Stay calm. If someone's life is in danger, call 108 or 112 immediately before anything else.</p>
+    </div>
+    <div class="emg-calls">
+      <a class="call-card primary" href="tel:108">
+        <div>
+          <strong>108</strong>
+          <small id="lbl108">Ambulance (24/7 Free)</small>
+        </div>
+      </a>
+      <a class="call-card secondary" href="tel:112">
+        <div>
+          <strong>112</strong>
+          <small id="lbl112">National Emergency</small>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Location & Nearest Hospitals -->
+  <div class="panel-card" style="margin-bottom: 22px;">
+    <div class="panel-head">
+      <h2 id="locTitle">Location &amp; Nearest Hospitals</h2>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="button" class="pill primary-pill" id="shareLoc">Share My GPS Location</button>
+        <a class="pill" href="https://www.google.com/maps/search/hospitals+near+me" target="_blank" rel="noopener" id="nearHosp">Find Nearest Hospitals</a>
+      </div>
+    </div>
+    <p id="locOut" style="font-size:0.9rem; font-weight:600; color:var(--blue-d);" aria-live="polite">Tap "Share My GPS Location" to generate a Google Maps link you can copy or send to responders.</p>
+  </div>
+
+  <div class="dash-grid">
+    <!-- Voice-Guided First Aid Protocols -->
+    <div class="panel-card">
+      <div class="panel-head">
+        <h2 id="aidTitle">Voice-Guided First Aid Protocols</h2>
+        <span class="badge high">Tap "Speak" for Audio</span>
+      </div>
+      <div class="firstaid-grid" id="aidGrid">
+        <article class="aid-card">
+          <h3><span>Chest Pain / Suspected Heart Attack</span><button type="button" class="pill speak-aid" data-aid="Call 108 immediately. Have the person sit down calmly, loosen tight clothing around the neck and chest, and stay with them until paramedics arrive.">Speak</button></h3>
+          <p>Call 108. Sit the person down, keep them calm, and loosen tight clothes. Do not let them walk or drive.</p>
+        </article>
+        <article class="aid-card">
+          <h3><span>Heavy Bleeding</span><button type="button" class="pill speak-aid" data-aid="Press firmly and continuously on the wound using a clean cloth or sterile dressing. Do not lift the cloth to check; add more layers if blood soaks through.">Speak</button></h3>
+          <p>Apply firm, continuous direct pressure with a clean cloth. Keep pressing without lifting; elevate if safe.</p>
+        </article>
+        <article class="aid-card">
+          <h3><span>Burns</span><button type="button" class="pill speak-aid" data-aid="Cool the burn under cool running water for 20 minutes. Remove tight rings or watches gently. Never apply ice, butter, oil, or toothpaste.">Speak</button></h3>
+          <p>Cool with clean running water for 20 minutes. Never apply ice, butter, oil, or toothpaste.</p>
+        </article>
+        <article class="aid-card">
+          <h3><span>Choking (Conscious Adult)</span><button type="button" class="pill speak-aid" data-aid="If the person cannot cough or speak, give 5 firm back blows between the shoulder blades, followed by 5 abdominal thrusts. Call 108 if obstruction persists.">Speak</button></h3>
+          <p>If unable to cough or speak: 5 firm back blows between shoulder blades, then 5 abdominal thrusts. Call 108.</p>
+        </article>
+        <article class="aid-card">
+          <h3><span>Stroke Signs (F.A.S.T.)</span><button type="button" class="pill speak-aid" data-aid="Check Face drooping, Arm weakness, and Speech slurring. Note the exact time symptoms started and call 108 immediately.">Speak</button></h3>
+          <p>Face drooping, Arm weakness, Speech slurred — Time to call 108 at once. Note symptom onset time.</p>
+        </article>
+        <article class="aid-card">
+          <h3><span>Unresponsive / Not Breathing</span><button type="button" class="pill speak-aid" data-aid="Call 108 on speakerphone immediately. Push hard and fast in the center of the chest at 100 to 120 compressions per minute until help arrives.">Speak</button></h3>
+          <p>Call 108 on speakerphone. Push hard and fast in the center of the chest (100–120/min) until help arrives.</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- Helplines Directory -->
+    <div class="panel-card">
+      <div class="panel-head">
+        <h2 id="dirTitle">Emergency Helpline Directory</h2>
+      </div>
+      <div class="item-list">
+        <div class="item-row">
+          <div class="item-main"><strong>Ambulance (EMRI)</strong><span>Free, 24/7 medical dispatch</span></div>
+          <a class="pill sos" href="tel:108">108</a>
+        </div>
+        <div class="item-row">
+          <div class="item-main"><strong>National Emergency</strong><span>Police, Fire &amp; Ambulance</span></div>
+          <a class="pill" href="tel:112">112</a>
+        </div>
+        <div class="item-row">
+          <div class="item-main"><strong>Police Control Room</strong><span>Immediate law enforcement</span></div>
+          <a class="pill" href="tel:100">100</a>
+        </div>
+        <div class="item-row">
+          <div class="item-main"><strong>Fire &amp; Rescue</strong><span>Fire &amp; hazard response</span></div>
+          <a class="pill" href="tel:101">101</a>
+        </div>
+        <div class="item-row">
+          <div class="item-main"><strong>Women Helpline</strong><span>24/7 safety &amp; crisis support</span></div>
+          <a class="pill" href="tel:1091">1091</a>
+        </div>
+        <div class="item-row">
+          <div class="item-main"><strong>Childline</strong><span>Emergency care for children</span></div>
+          <a class="pill" href="tel:1098">1098</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<svg class="heartbeat" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+  <polyline class="hb-base" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+  <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+</svg>
+
+<script src="ai-core.js"></script>
+<script src="emergency.js"></script>
+</body>
+</html>

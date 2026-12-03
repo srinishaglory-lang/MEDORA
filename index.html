@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEDORA — Clinical AI &amp; Multilingual Healthcare Platform</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ea5e9'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M27 14h10v13h13v10H37v13H27V37H14V27h13z' fill='%23fff' opacity='.22'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- Top Navigation Header -->
+<div class="topbar-wrap">
+  <header class="topbar">
+    <a class="brand-logo" href="index.html" aria-label="MEDORA Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="55%" stop-color="#0ea5e9"/>
+            <stop offset="100%" stop-color="#0d9488"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#brandGrad)"/>
+        <path d="M20 11h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#ffffff" opacity="0.2"/>
+        <path d="M8 25h8l4-9 5.5 16 4.5-11 3.5 4H40" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">MED<span>ORA</span></span>
+        <span class="brand-sub" id="brandSub">Clinical Voice &amp; AI Triage</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link active" href="index.html" id="navHome">Home</a>
+      <a class="nav-link" href="Patient.html" id="navPatient">Patient Portal</a>
+      <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" id="langRow" role="group" aria-label="Language selector">
+        <button class="lang active" data-lang="en" type="button">English</button>
+        <button class="lang" data-lang="ta" type="button">தமிழ்</button>
+        <button class="lang" data-lang="hi" type="button">हिन्दी</button>
+      </div>
+
+      <a class="pill sos" id="emergencyBtn" href="emergency.html">
+        <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8M7 14a5 5 0 0 1 10 0v4H7v-4zm-2 4h14v2H5v-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span id="emergencyLabel">EMERGENCY</span>
+      </a>
+    </div>
+  </header>
+</div>
+
+<!-- Hero Split Layout: Introduction + Live AI Assistant Console -->
+<main class="landing">
+  <section class="intro-col">
+    <div class="eyebrow">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="heroBadge">24/7 Multilingual Clinical AI Platform</span>
+    </div>
+
+    <h1 class="hero-title" id="heroTitle">Intelligent Care, Guided by Clinical AI</h1>
+    <p class="hero-copy" id="heroCopy">
+      Describe your symptoms by voice or text in English, Tamil, or Hindi. MEDORA delivers structured urgency triage, self-care guidance, appointment routing, and rapid emergency support.
+    </p>
+
+    <div class="hero-cta-row">
+      <button type="button" class="pill primary-pill" id="focusAiBtn">
+        <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a9 9 0 0 0-9 9c0 1.9.6 3.7 1.6 5.1L3 21l4.1-1.5A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span id="startTriageBtnLabel">Start AI Symptom Check</span>
+      </button>
+      <a class="pill" href="Patient.html#appointments" id="bookCtaBtn">Book Appointment</a>
+    </div>
+
+    <div class="portal-section">
+      <div class="section-head">
+        <h2 id="roleTitle">Choose Your Healthcare Portal</h2>
+        <span class="lang-hint" id="langTitle">Select Language Above</span>
+      </div>
+
+      <div class="roles">
+        <a class="role-card" id="patientBtn" href="Patient.html">
+          <div class="role-icon patient-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40">
+              <circle cx="20" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/>
+              <path d="M9 33c0-6.1 4.9-10 11-10s11 3.9 11 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M28 9v6M25 12h6" stroke="#0d9488" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="role-info">
+            <span class="role-name" id="patientLabel">PATIENT PORTAL</span>
+            <small id="patientDesc">Symptom checker, appointments, records &amp; reminders</small>
+          </div>
+          <span class="role-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="role-card" id="doctorBtn" href="doctor.html">
+          <div class="role-icon doctor-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40">
+              <path d="M12 8v8a8 8 0 0 0 16 0V8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M20 24v4a5 5 0 0 0 10 0v-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="30" cy="22" r="3" fill="none" stroke="#0284c7" stroke-width="2.4"/>
+              <path d="M10 8h4M26 8h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="role-info">
+            <span class="role-name" id="doctorLabel">DOCTOR PORTAL</span>
+            <small id="doctorDesc">Triage queue, AI SOAP notes &amp; clinic schedule</small>
+          </div>
+          <span class="role-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="trust-bar" id="trustBar">
+      <div class="trust-item"><strong id="trust1Val">3 Languages</strong><span id="trust1Lbl">EN · தமிழ் · हिन्दी</span></div>
+      <div class="trust-item"><strong id="trust2Val">AI Triage</strong><span id="trust2Lbl">Structured urgency levels</span></div>
+      <div class="trust-item"><strong id="trust3Val">Instant SOS</strong><span id="trust3Lbl">108 / 112 rapid access</span></div>
+    </div>
+  </section>
+
+  <!-- Right Column: Multi-Turn AI Voice & Chat Console -->
+  <section class="assistant-col" aria-label="MEDORA Clinical AI Assistant">
+    <div class="assistant-card" id="assistantCard">
+      <div class="assistant-head">
+        <div class="assistant-id">
+          <svg class="mini-logo" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#e0f2fe"/>
+            <path d="M6 16h5l2.5-6 3.5 12 3-8 2 2h4" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <strong id="assistantName">MEDORA Clinical AI</strong>
+            <span id="assistantSub">Multilingual Triage Assistant</span>
+          </div>
+        </div>
+        <div class="assistant-head-actions">
+          <span class="state-pill" id="statePill">Ready</span>
+          <button type="button" class="icon-btn" id="muteBtn" title="Toggle Auto-Voice" aria-label="Toggle Auto-Voice">
+            <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5L6 9H3v6h3l5 4V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="clearBtn" title="Reset conversation" aria-label="Reset conversation">↺</button>
+          <button type="button" class="icon-btn" id="settingsBtn" title="AI Model Settings (Optional Gemini / OpenAI)" aria-label="AI Model Settings">⚙</button>
+        </div>
+      </div>
+
+      <!-- Compact Voice Orb & Live Status -->
+      <div class="orb-bar">
+        <div class="ai-orb" id="aiOrb" role="button" tabindex="0" aria-label="Activate AI Voice Assistant">
+          <span class="orb-ring r1"></span>
+          <span class="orb-ring r2"></span>
+          <div class="orb-core">
+            <div class="eq-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+        <div class="orb-meta">
+          <div class="orb-meta-title" id="orbTitle">Voice &amp; Text Triage</div>
+          <p class="vstatus" id="voiceStatus" aria-live="polite">Tap mic or orb to speak, or type a symptom below.</p>
+        </div>
+      </div>
+
+      <!-- Multi-Turn Conversation Feed -->
+      <div class="chat-feed" id="chatFeed" aria-live="polite"></div>
+
+      <!-- Voice Controls -->
+      <div class="voice-controls">
+        <button class="vbtn primary" id="micBtn" type="button">
+          <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span id="micLabel">Speak</span>
+        </button>
+
+        <button class="vbtn secondary" id="speakBtn" type="button">
+          <svg class="btn-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5L6 9H3v6h3l5 4V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span id="speakLabel">Read Aloud</span>
+        </button>
+      </div>
+
+      <!-- Text Input -->
+      <form class="cmd-form" id="cmdForm">
+        <input type="text" id="cmdInput" autocomplete="off" placeholder="Describe symptoms, ask a health question, or say a command..." aria-label="Ask MEDORA AI Assistant">
+        <button type="submit" id="cmdSubmit">Ask AI</button>
+      </form>
+
+      <!-- Quick Symptom & Portal Suggestions -->
+      <div class="quick-chips" id="quickChips" aria-label="Quick prompts"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Clinical Capabilities Section -->
+<section class="page-section" aria-labelledby="capTitle">
+  <div class="section-header">
+    <span class="section-kicker" id="capKicker">Clinical Capabilities</span>
+    <h2 id="capTitle">Built for Patients, Clinicians, and Rapid Response</h2>
+    <p id="capSub">A unified care experience combining voice-first multilingual AI triage with dedicated portals and emergency workflows.</p>
+  </div>
+
+  <div class="features-grid">
+    <article class="feature-card">
+      <div class="feature-ico">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3zM19 11a7 7 0 0 1-14 0M12 18v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h3 id="f1Title">Multilingual Voice &amp; Chat Triage</h3>
+      <p id="f1Body">Speak or type naturally in English, Tamil, or Hindi. Receive structured urgency ratings, practical next steps, and red-flag safety alerts.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-ico teal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3 id="f2Title">Patient Care &amp; Appointments</h3>
+      <p id="f2Body">Schedule consultations by specialty, view lab reports and prescriptions, and track daily medication reminders in one portal.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-ico">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v0a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2zM9 12h6M9 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h3 id="f3Title">Clinician AI Copilot</h3>
+      <p id="f3Body">Doctors get a prioritized triage queue, vital-sign summaries, and an instant AI SOAP note generator to streamline clinical documentation.</p>
+    </article>
+  </div>
+</section>
+
+<!-- How MEDORA Works -->
+<section class="page-section" aria-labelledby="howTitle">
+  <div class="section-header">
+    <span class="section-kicker" id="howKicker">How It Works</span>
+    <h2 id="howTitle">From First Symptom to Coordinated Care in Seconds</h2>
+  </div>
+
+  <div class="steps-grid">
+    <div class="step-card">
+      <span class="step-num">1</span>
+      <h3 id="s1Title">Speak or Type Symptoms</h3>
+      <p id="s1Body">Share how you feel using voice or text in your preferred language, or connect your own Gemini/OpenAI key in AI Settings.</p>
+    </div>
+    <div class="step-card">
+      <span class="step-num">2</span>
+      <h3 id="s2Title">Instant Risk &amp; Red-Flag Check</h3>
+      <p id="s2Body">MEDORA classifies urgency from self-care to emergency SOS and surfaces clear, actionable guidance.</p>
+    </div>
+    <div class="step-card">
+      <span class="step-num">3</span>
+      <h3 id="s3Title">Connect to Care</h3>
+      <p id="s3Body">Jump straight into booking a specialist in the Patient Portal, clinician triage review, or 108/112 emergency dispatch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Clinical Disclaimer Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-note" id="footerNote">
+      <strong>Medical Disclaimer:</strong> MEDORA AI provides educational triage guidance and workflow support—it does not replace a licensed physician's diagnosis. In a life-threatening emergency, call 108 or 112 immediately.
+    </p>
+    <div class="footer-links">
+      <a href="Patient.html">Patient Portal</a>
+      <a href="doctor.html">Doctor Portal</a>
+      <a href="emergency.html">Emergency SOS</a>
+    </div>
+  </div>
+</footer>
+
+<svg class="heartbeat" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+  <polyline class="hb-base" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+  <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
+</svg>
+
+<script src="ai-core.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
