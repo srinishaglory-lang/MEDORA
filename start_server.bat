@@ -1,6 +1,7 @@
 @echo off
 setlocal
-set "PY_EXE=%LOCALAPPDATA%\Python\bin\python.exe"
-if not exist "%PY_EXE%" set "PY_EXE=python"
-echo Starting MEDORA AI Python Backend on http://127.0.0.1:8000 ...
-"%PY_EXE%" "%~dp0app.py"
+set "NODE_EXE=C:\Program Files\nodejs\node.exe"
+if not exist "%NODE_EXE%" set "NODE_EXE=node"
+echo Starting MEDORA Smart Appointment System on http://127.0.0.1:3000 ...
+start "" "http://127.0.0.1:3000/index.html"
+"%NODE_EXE%" "%~dp0server.js"

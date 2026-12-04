@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Portal | MEDORA</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ea5e9'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 33h10l5-11 7 20 6-14 4 5h8' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<div class="topbar-wrap">
+  <header class="topbar">
+    <a class="brand-logo" href="index.html" aria-label="MEDORA Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="55%" stop-color="#0ea5e9"/>
+            <stop offset="100%" stop-color="#0d9488"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#brandGrad)"/>
+        <path d="M8 25h8l4-9 5.5 16 4.5-11 3.5 4H40" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">MED<span>ORA</span></span>
+        <span class="brand-sub">Clinic Administration</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="patient.html">Patient Portal</a>
+      <a class="nav-link" href="doctor.html">Doctor Portal</a>
+      <a class="nav-link active" href="admin.html">Admin</a>
+      <a class="nav-link" href="emergency.html">Emergency</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button class="lang active" data-lang="en" type="button">English</button>
+        <button class="lang" data-lang="ta" type="button">தமிழ்</button>
+        <button class="lang" data-lang="hi" type="button">हिन्दी</button>
+      </div>
+      <a class="pill sos" href="emergency.html">EMERGENCY</a>
+    </div>
+  </header>
+</div>
+
+<main class="dash-container">
+  <section class="doc-login-wrap" id="adminLoginSection" aria-label="Admin Login">
+    <div class="doc-login-card">
+      <div class="doc-login-head">
+        <span class="badge info">Admin Access</span>
+        <h1>Admin Portal Sign In</h1>
+        <p>Sign in to manage doctors, view all patients, and monitor daily appointment counts.</p>
+      </div>
+
+      <form id="adminLoginForm">
+        <div class="field">
+          <label for="adminLoginId">Admin Email or ID</label>
+          <input type="text" id="adminLoginId" placeholder="ADM-01 or admin@medora.ai" required>
+        </div>
+        <div class="field">
+          <label for="adminPassword">Password</label>
+          <input type="password" id="adminPassword" placeholder="Enter admin password" required>
+        </div>
+        <p class="doc-login-error" id="adminLoginError" role="alert"></p>
+        <div class="doc-login-actions">
+          <button type="submit" class="pill primary-pill" id="adminLoginBtn">Sign In to Admin</button>
+          <button type="button" class="pill" id="fillDemoAdminBtn">Use Demo Admin (ADM-01)</button>
+        </div>
+      </form>
+
+      <div class="doc-demo-box">
+        <strong>Demo Admin Account:</strong>
+        <span><code>ADM-01</code> / <code>admin@medora.ai</code> · Password: <code>admin123</code></span>
+      </div>
+    </div>
+  </section>
+
+  <div id="adminDashboardSection" hidden>
+    <div class="dash-hero">
+      <div>
+        <div class="doc-session-bar">
+          <span class="badge low" id="loggedAdminBadge">Admin Signed In</span>
+        </div>
+        <h1>Clinic Admin Dashboard</h1>
+        <p>Manage doctors, inspect all patient registrations, and monitor total &amp; daily appointments.</p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+        <button type="button" class="pill" id="adminRefreshBtn">↻ Refresh</button>
+        <button type="button" class="pill" id="adminLogoutBtn">Sign Out</button>
+      </div>
+    </div>
+
+    <section class="stats-row" aria-label="Admin metrics">
+      <div class="stat-card">
+        <div class="stat-label">Total Appointments</div>
+        <div class="stat-val" id="admTotalAppts">0</div>
+        <div class="stat-sub">All-time bookings</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Today's Appointments</div>
+        <div class="stat-val" id="admTodayAppts">0</div>
+        <div class="stat-sub">Daily count</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Registered Patients</div>
+        <div class="stat-val" id="admTotalPatients">0</div>
+        <div class="stat-sub">SQLite users</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active Doctors</div>
+        <div class="stat-val" id="admTotalDoctors">0</div>
+        <div class="stat-sub">Available clinicians</div>
+      </div>
+    </section>
+
+    <div class="dash-grid">
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2 id="docFormTitle">Add / Edit Doctor</h2>
+        </div>
+        <form id="adminDoctorForm">
+          <input type="hidden" id="editDoctorId" value="">
+          <div class="field">
+            <label for="admDocName">Doctor Name</label>
+            <input type="text" id="admDocName" placeholder="e.g., Dr. V. Natarajan" required>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="admDocEmail">Email</label>
+              <input type="email" id="admDocEmail" placeholder="natarajan@medora.ai" required>
+            </div>
+            <div class="field">
+              <label for="admDocSpec">Specialization</label>
+              <input type="text" id="admDocSpec" placeholder="ENT" required>
+            </div>
+          </div>
+          <div class="field" id="admDocPassWrap">
+            <label for="admDocPass">Initial Password (min 6 chars)</label>
+            <input type="password" id="admDocPass" value="doctor123" minlength="6">
+          </div>
+          <p class="doc-login-error" id="admDocError" role="alert"></p>
+          <p class="doc-login-error" id="admDocSuccess" style="color:var(--teal);" role="status"></p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="submit" class="pill primary-pill" id="admDocSubmit">Save Doctor</button>
+            <button type="button" class="pill" id="admDocCancelEdit" hidden>Cancel Edit</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>Doctors Directory</h2>
+        </div>
+        <div class="item-list" id="admDoctorsList"></div>
+      </div>
+    </div>
+
+    <div class="dash-grid" style="margin-top: 22px;">
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>All Appointments</h2>
+        </div>
+        <div class="item-list" id="admApptsList"></div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <h2>All Patients</h2>
+        </div>
+        <div class="item-list" id="admPatientsList"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="i18n.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

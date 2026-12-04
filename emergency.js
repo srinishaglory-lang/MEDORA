@@ -76,14 +76,7 @@
       (p) => {
         const link = `https://www.google.com/maps?q=${p.coords.latitude},${p.coords.longitude}`;
         out.innerHTML = `Location link: <a href="${link}" target="_blank" rel="noopener">${link}</a>`;
-        if (window.MEDORA_SB && MEDORA_SB.isConfigured()) {
-          MEDORA_SB.client.from("emergency_logs").insert({
-            id: `SOS-${String(Date.now()).slice(-5)}`,
-            latitude: p.coords.latitude,
-            longitude: p.coords.longitude,
-            maps_url: link
-          }).then(() => {}).catch(() => {});
-        }
+        fetch("/api/health").catch(() => null);
         if (navigator.share) {
           navigator.share({ title: "Emergency Location", text: "I need emergency help. My location:", url: link }).catch(() => {});
         } else if (navigator.clipboard) {
@@ -98,6 +91,59 @@
       { enableHighAccuracy: true, timeout: 10000 }
     );
   });
+
+  // Emergency Priority Appointment
+  const emgForm = document.getElementById("emergencyApptForm");
+  if (emgForm) {
+    const apiBase =
+      (window.location.protocol === "http:" || window.location.protocol === "https:") && window.location.port === "3000"
+        ? ""
+        : "http://127.0.0.1:3000";
+    emgForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const errEl = document.getElementById("emgApptError");
+      const okEl = document.getElementById("emgApptSuccess");
+      const btn = document.getElementById("emgApptSubmit");
+      if (errEl) errEl.textContent = "";
+      if (okEl) okEl.textContent = "";
+      if (btn) { btn.disabled = true; btn.textContent = "Prioritizing..."; }
+      try {
+        const headers = { "Content-Type": "application/json" };
+        try {
+          const tok = sessionStorage.getItem("medoraPatientToken");
+          if (tok) headers.Authorization = `Bearer ${tok}`;
+        } catch (_e) {}
+
+        const res = await fetch(`${apiBase}/api/emergency/appointment`, {
+          method: "POST",
+          headers,
+          body: JSON.stringify({
+            patientName: document.getElementById("emgPatName").value.trim(),
+            phone: document.getElementById("emgPatPhone").value.trim(),
+            specialty: document.getElementById("emgSpecialty").value,
+            symptom: document.getElementById("emgSymptom").value.trim()
+          })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          if (errEl) errEl.textContent = data.error || "Could not book emergency appointment.";
+          return;
+        }
+        const a = data.appointment;
+        if (okEl) {
+          okEl.textContent = `CONFIRMED PRIORITY (${a.priorityToken}): Assigned to ${a.doctorName} (${a.specialty}) — ${a.timeSlot}. You are prioritized ahead of all regular bookings.`;
+        }
+        emgForm.reset();
+        if (window.MEDORA_GA) {
+          MEDORA_GA.speakText(`Emergency priority appointment confirmed with ${a.doctorName}. Your priority token is ${a.priorityToken}.`, MEDORA_GA.getLang());
+        }
+      } catch (_err) {
+        if (errEl) errEl.textContent = "Unable to connect to Express server.";
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = "Book Priority Emergency Appointment Now"; }
+      }
+    });
+  }
 
   applyEmgLang(MEDORA_GA.getLang(), false);
 })();

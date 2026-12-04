@@ -1,66 +1,17 @@
-/* ===== MEDORA Patient Portal Logic (Supabase Auth + PostgreSQL) ===== */
+﻿/* ===== MEDORA Patient Portal Logic (Node.js + Express + SQLite) ===== */
 (function () {
   "use strict";
 
-  const PORTAL_TEXT = {
-    en: {
-      patAuthBadge: "Patient Access",
-      patAuthTitle: "Patient Sign In & Registration",
-      patAuthSub: "Sign in with your Email / Patient ID or register a new patient account to manage symptoms, appointments, and records.",
-      showPatientLoginBtn: "Patient Login",
-      showPatientRegBtn: "New Registration",
-      patLoginSubmit: "Sign In to Patient Portal",
-      fillDemoPatientBtn: "Use Demo Patient (PT-1001)",
-      patRegSubmit: "Register & Open Portal",
-      pTitle: "Patient Care Portal",
-      pSub: "Symptom triage, Google Assistant voice help, appointment booking, medical records, and medication tracking.",
-      openDrawerBtn: "Ask Google Assistant",
-      patientLogoutBtn: "Sign Out",
-      tabTriage: "Symptom Checker",
-      tabAppts: "Book Appointment",
-      tabRecords: "Medical Records",
-      tabReminders: "Medicine Reminders"
-    },
-    ta: {
-      patAuthBadge: "நோயாளி அணுகல்",
-      patAuthTitle: "நோயாளி உள்நுழைவு & பதிவு",
-      patAuthSub: "உங்கள் Patient ID / மின்னஞ்சல் மூலம் உள்நுழையவும் அல்லது புதிய நோயாளி கணக்கை உருவாக்கவும்.",
-      showPatientLoginBtn: "நோயாளி உள்நுழைவு",
-      showPatientRegBtn: "புதிய பதிவு",
-      patLoginSubmit: "உள்நுழைக",
-      fillDemoPatientBtn: "Demo (PT-1001)",
-      patRegSubmit: "பதிவு செய்து திறக்கவும்",
-      pTitle: "நோயாளி பராமரிப்புப் பகுதி",
-      pSub: "அறிகுறி பரிசோதனை, Google Assistant குரல் உதவி, மருத்துவர் முன்பதிவு, மருத்துவ ஆவணங்கள் மற்றும் மருந்து நினைவூட்டல்.",
-      openDrawerBtn: "Google Assistant கேளுங்கள்",
-      patientLogoutBtn: "வெளியேறு",
-      tabTriage: "அறிகுறி பரிசோதனை",
-      tabAppts: "நேரம் முன்பதிவு",
-      tabRecords: "மருத்துவ ஆவணங்கள்",
-      tabReminders: "மருந்து நினைவூட்டல்"
-    },
-    hi: {
-      patAuthBadge: "मरीज़ प्रवेश",
-      patAuthTitle: "मरीज़ साइन इन और पंजीकरण",
-      patAuthSub: "अपनी Patient ID / ईमेल से साइन इन करें या नया मरीज़ खाता पंजीकृत करें।",
-      showPatientLoginBtn: "मरीज़ लॉगिन",
-      showPatientRegBtn: "नया पंजीकरण",
-      patLoginSubmit: "मरीज़ पोर्टल में साइन इन करें",
-      fillDemoPatientBtn: "डेमो मरीज़ (PT-1001)",
-      patRegSubmit: "पंजीकरण करें और पोर्टल खोलें",
-      pTitle: "मरीज़ देखभाल पोर्टल",
-      pSub: "लक्षण जांच, Google Assistant वॉइस मदद, डॉक्टर अपॉइंटमेंट, मेडिकल रिकॉर्ड और दैनिक दवा रिमाइंडर।",
-      openDrawerBtn: "Google Assistant से पूछें",
-      patientLogoutBtn: "साइन आउट",
-      tabTriage: "लक्षण जांच",
-      tabAppts: "अपॉइंटमेंट बुक करें",
-      tabRecords: "मेडिकल रिकॉर्ड",
-      tabReminders: "दवा रिमाइंडर"
-    }
-  };
-
+  const API_BASE =
+    (window.location.protocol === "http:" || window.location.protocol === "https:") && window.location.port === "3000"
+      ? ""
+      : "http://127.0.0.1:3000";
+  const api = (path) => `${API_BASE}${path}`;
+  const TOKEN_KEY = "medoraPatientToken";
   let drawerHandle;
   let currentPatient = null;
+  let allDoctors = [];
+  let suggestedNextSlot = null;
 
   const authSection = document.getElementById("patientAuthSection");
   const dashSection = document.getElementById("patientDashboardSection");
@@ -75,10 +26,18 @@
   const loginSubmitBtn = document.getElementById("patLoginSubmit");
   const regSubmitBtn = document.getElementById("patRegSubmit");
 
-  function setLoading(btn, isLoading, loadingText, defaultText) {
-    if (!btn) return;
-    btn.disabled = isLoading;
-    btn.textContent = isLoading ? loadingText : defaultText;
+  function getToken() {
+    try { return sessionStorage.getItem(TOKEN_KEY) || ""; } catch (_e) { return ""; }
+  }
+  function saveToken(tok) {
+    try { sessionStorage.setItem(TOKEN_KEY, tok); } catch (_e) {}
+  }
+  function clearToken() {
+    try { sessionStorage.removeItem(TOKEN_KEY); } catch (_e) {}
+  }
+  function authHeaders(extra = {}) {
+    const tok = getToken();
+    return tok ? { ...extra, Authorization: `Bearer ${tok}` } : extra;
   }
 
   function clearMessages() {
@@ -94,8 +53,6 @@
     regForm.hidden = isLogin;
     showLoginBtn.classList.toggle("active", isLogin);
     showRegBtn.classList.toggle("active", !isLogin);
-    showLoginBtn.setAttribute("aria-selected", String(isLogin));
-    showRegBtn.setAttribute("aria-selected", String(!isLogin));
     clearMessages();
   }
 
@@ -106,45 +63,38 @@
     if (loginErrorEl && msg) loginErrorEl.textContent = msg;
   }
 
-  async function unlockDashboard(patient, speakWelcome = false) {
-    currentPatient = patient;
+  async function unlockDashboard(user, speakWelcome = false) {
+    currentPatient = user;
     if (authSection) authSection.hidden = true;
     if (dashSection) dashSection.hidden = false;
     clearMessages();
 
     const badge = document.getElementById("loggedPatientBadge");
     if (badge) {
-      const parts = [patient.fullName, patient.patientId];
-      if (patient.age) parts.push(`Age ${patient.age}`);
-      if (patient.bloodGroup && patient.bloodGroup !== "Unknown") parts.push(patient.bloodGroup);
-      badge.textContent = parts.join(" · ");
+      const parts = [user.name, user.code];
+      if (user.age) parts.push(`Age ${user.age}`);
+      if (user.bloodGroup && user.bloodGroup !== "Unknown") parts.push(user.bloodGroup);
+      badge.textContent = parts.join(" Â· ");
     }
 
-    await Promise.all([renderAppts(), renderMeds(), renderRecords()]);
+    await loadDoctors();
+    await renderAppts();
 
     if (speakWelcome && window.MEDORA_GA) {
-      MEDORA_GA.speakText(
-        `Welcome ${patient.fullName}. Your Patient Dashboard is ready. You can check symptoms, book appointments, or track medications.`,
-        MEDORA_GA.getLang()
-      );
+      MEDORA_GA.speakText(`Welcome ${user.name}. Your Patient Dashboard is ready.`, MEDORA_GA.getLang());
     }
   }
 
-  function applyPortalLang(code, talk = false) {
-    const lang = PORTAL_TEXT[code] ? code : "en";
+  drawerHandle = MEDORA_GA.mountFloatingAssistant((lang, talk) => {
     MEDORA_GA.applySharedHeader(lang);
-    const t = PORTAL_TEXT[lang];
-    Object.keys(t).forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) el.textContent = t[id];
-    });
     if (drawerHandle) drawerHandle.setLanguage(lang, talk);
-  }
-
-  drawerHandle = MEDORA_GA.mountFloatingAssistant((lang, talk) => applyPortalLang(lang, talk));
+  });
 
   document.querySelectorAll(".lang").forEach((btn) => {
-    btn.addEventListener("click", () => applyPortalLang(btn.dataset.lang, true));
+    btn.addEventListener("click", () => {
+      MEDORA_GA.applySharedHeader(btn.dataset.lang);
+      if (drawerHandle) drawerHandle.setLanguage(btn.dataset.lang, true);
+    });
   });
 
   document.getElementById("openDrawerBtn").addEventListener("click", () => {
@@ -160,85 +110,93 @@
     clearMessages();
   });
 
-  /* ===== Patient Login & Registration (Supabase Auth) ===== */
+  /* ===== Login & Registration (Node.js + Express + SQLite) ===== */
   loginForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     clearMessages();
     const identifier = document.getElementById("patLoginIdentifier").value.trim();
     const password = document.getElementById("patLoginPassword").value;
-    const defaultLabel = loginSubmitBtn ? loginSubmitBtn.textContent : "Sign In to Patient Portal";
-
     if (!identifier || !password) {
-      loginErrorEl.textContent = "Please enter your Email / Patient ID and password.";
-      return;
-    }
-    if (password.length < 6) {
-      loginErrorEl.textContent = "Password must be at least 6 characters.";
+      loginErrorEl.textContent = "Please enter Email / Patient ID and password.";
       return;
     }
 
-    setLoading(loginSubmitBtn, true, "Signing in...", defaultLabel);
+    loginSubmitBtn.disabled = true;
+    loginSubmitBtn.textContent = "Signing in...";
     try {
-      const result = await window.MEDORA_SB.loginPatient(identifier, password);
-      if (loginSuccessEl) loginSuccessEl.textContent = "Sign in successful! Opening Patient Dashboard...";
+      const res = await fetch(api("/api/auth/login"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ identifier, password, role: "patient" }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        loginErrorEl.textContent = data.error || "Invalid credentials.";
+        return;
+      }
+      saveToken(data.token);
+      if (loginSuccessEl) loginSuccessEl.textContent = "Login successful!";
       document.getElementById("patLoginPassword").value = "";
-      await unlockDashboard(result.patient, true);
-    } catch (err) {
-      loginErrorEl.textContent = err?.message || "Invalid Email/Patient ID or password.";
+      await unlockDashboard(data.user, true);
+    } catch (_err) {
+      loginErrorEl.textContent = "Unable to connect to Express server.";
     } finally {
-      setLoading(loginSubmitBtn, false, "Signing in...", defaultLabel);
+      loginSubmitBtn.disabled = false;
+      loginSubmitBtn.textContent = "Sign In to Patient Portal";
     }
   });
 
   regForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     clearMessages();
-    const defaultLabel = regSubmitBtn ? regSubmitBtn.textContent : "Register & Open Portal";
     const payload = {
-      fullName: document.getElementById("regFullName").value.trim(),
+      name: document.getElementById("regFullName").value.trim(),
       email: document.getElementById("regEmail").value.trim(),
       phone: document.getElementById("regPhone").value.trim(),
       age: document.getElementById("regAge").value.trim(),
       gender: document.getElementById("regGender").value,
       bloodGroup: document.getElementById("regBloodGroup").value,
-      password: document.getElementById("regPassword").value
+      password: document.getElementById("regPassword").value,
     };
 
-    if (!window.MEDORA_SB.isValidEmail(payload.email)) {
-      regErrorEl.textContent = "Please enter a valid email address.";
-      return;
-    }
-    if (!payload.password || payload.password.length < 6) {
-      regErrorEl.textContent = "Password must be at least 6 characters.";
-      return;
-    }
-
-    setLoading(regSubmitBtn, true, "Creating account...", defaultLabel);
+    regSubmitBtn.disabled = true;
+    regSubmitBtn.textContent = "Creating account...";
     try {
-      const result = await window.MEDORA_SB.registerPatient(payload);
-      if (result.needsEmailConfirmation) {
-        if (regSuccessEl) regSuccessEl.textContent = result.message;
-        regForm.reset();
+      const res = await fetch(api("/api/auth/register"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        regErrorEl.textContent = data.error || "Registration failed.";
         return;
       }
-      if (regSuccessEl) regSuccessEl.textContent = `Registered as ${result.patient.patientId}! Opening dashboard...`;
+      saveToken(data.token);
+      if (regSuccessEl) regSuccessEl.textContent = `Registered as ${data.user.code}!`;
       regForm.reset();
-      await unlockDashboard(result.patient, true);
-    } catch (err) {
-      regErrorEl.textContent = err?.message || "Registration failed. Please check your details.";
+      await unlockDashboard(data.user, true);
+    } catch (_err) {
+      regErrorEl.textContent = "Unable to connect to Express server.";
     } finally {
-      setLoading(regSubmitBtn, false, "Creating account...", defaultLabel);
+      regSubmitBtn.disabled = false;
+      regSubmitBtn.textContent = "Register & Open Portal";
     }
   });
 
   document.getElementById("patientLogoutBtn").addEventListener("click", async () => {
-    await window.MEDORA_SB.logout();
+    if (getToken()) {
+      try {
+        await fetch(api("/api/auth/logout"), { method: "POST", headers: authHeaders() });
+      } catch (_e) {}
+    }
+    clearToken();
     currentPatient = null;
     switchAuthMode("login");
     showAuthGate("");
   });
 
-  /* ===== Tab Navigation + Hash Support ===== */
+  /* ===== Tab Navigation ===== */
   function activateTab(tabName) {
     document.querySelectorAll(".tab-btn[data-tab]").forEach((b) =>
       b.classList.toggle("active", b.dataset.tab === tabName)
@@ -247,24 +205,229 @@
       p.classList.toggle("active", p.id === `panel-${tabName}`)
     );
   }
-
   document.querySelectorAll(".tab-btn[data-tab]").forEach((btn) => {
     btn.addEventListener("click", () => activateTab(btn.dataset.tab));
   });
 
-  if (window.location.hash) {
-    const target = window.location.hash.replace("#", "");
-    if (document.getElementById(`panel-${target}`)) {
-      activateTab(target);
+  /* ===== Smart Doctors & Slot Loading ===== */
+  const specFilterEl = document.getElementById("apptSpecFilter");
+  const docSelectEl = document.getElementById("apptDoctorSelect");
+  const dateInputEl = document.getElementById("apptDate");
+  const timeSelectEl = document.getElementById("apptTime");
+  const nextSlotBanner = document.getElementById("nextSlotBanner");
+  const nextSlotText = document.getElementById("nextSlotText");
+  const useNextSlotBtn = document.getElementById("useNextSlotBtn");
+  const apptErrEl = document.getElementById("apptError");
+  const apptOkEl = document.getElementById("apptSuccess");
+
+  const todayStr = new Date().toISOString().slice(0, 10);
+  if (dateInputEl) {
+    dateInputEl.min = todayStr;
+    dateInputEl.value = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  }
+
+  async function loadDoctors() {
+    const spec = specFilterEl ? specFilterEl.value : "all";
+    const res = await fetch(api(`/api/doctors?specialty=${encodeURIComponent(spec)}`));
+    if (!res.ok) return;
+    const data = await res.json();
+    allDoctors = data.doctors || [];
+
+    // Populate unique specializations in filter if on "all"
+    if (spec === "all" && specFilterEl) {
+      const specs = Array.from(new Set(allDoctors.map((d) => d.specialty))).sort();
+      specFilterEl.innerHTML = `<option value="all">All Specializations</option>`;
+      specs.forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = s;
+        specFilterEl.appendChild(opt);
+      });
+    }
+
+    if (docSelectEl) {
+      docSelectEl.innerHTML = "";
+      allDoctors.forEach((d) => {
+        const opt = document.createElement("option");
+        opt.value = String(d.id);
+        opt.textContent = `${d.name} â€” ${d.specialty}`;
+        docSelectEl.appendChild(opt);
+      });
+    }
+    await loadAvailableSlots();
+  }
+
+  async function loadAvailableSlots() {
+    if (!docSelectEl || !docSelectEl.value || !dateInputEl || !timeSelectEl) return;
+    const docId = docSelectEl.value;
+    const dateVal = dateInputEl.value;
+    const res = await fetch(api(`/api/doctors/${encodeURIComponent(docId)}/slots?date=${encodeURIComponent(dateVal)}`));
+    if (!res.ok) return;
+    const data = await res.json();
+    const slots = data.availableSlots || [];
+
+    timeSelectEl.innerHTML = "";
+    if (slots.length === 0) {
+      const opt = document.createElement("option");
+      opt.value = "";
+      opt.textContent = data.reason || "No free slots on this date";
+      timeSelectEl.appendChild(opt);
+    } else {
+      slots.forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = s;
+        timeSelectEl.appendChild(opt);
+      });
+    }
+
+    suggestedNextSlot = data.nextAvailable || null;
+    if (nextSlotBanner && nextSlotText) {
+      if (suggestedNextSlot) {
+        nextSlotBanner.hidden = false;
+        nextSlotText.textContent = `Next available slot: ${suggestedNextSlot.date} at ${suggestedNextSlot.timeSlot}`;
+      } else {
+        nextSlotBanner.hidden = true;
+      }
     }
   }
 
-  /* ===== Structured AI Symptom Checker (Supabase PostgreSQL) ===== */
-  let lastTriageSummary = "";
-  let lastPromptText = "";
+  if (specFilterEl) specFilterEl.addEventListener("change", loadDoctors);
+  if (docSelectEl) docSelectEl.addEventListener("change", loadAvailableSlots);
+  if (dateInputEl) dateInputEl.addEventListener("change", loadAvailableSlots);
+  if (useNextSlotBtn) {
+    useNextSlotBtn.addEventListener("click", async () => {
+      if (!suggestedNextSlot) return;
+      dateInputEl.value = suggestedNextSlot.date;
+      await loadAvailableSlots();
+      timeSelectEl.value = suggestedNextSlot.timeSlot;
+    });
+  }
 
-  document.getElementById("symptomCheckForm").addEventListener("submit", async (e) => {
+  /* ===== Appointments CRUD (Book, View, Reschedule, Cancel) ===== */
+  async function renderAppts() {
+    const wrap = document.getElementById("apptList");
+    if (!wrap || !getToken()) return;
+    const res = await fetch(api("/api/appointments"), { headers: authHeaders() });
+    if (res.status === 401) {
+      clearToken();
+      showAuthGate("Session expired. Please sign in again.");
+      return;
+    }
+    const data = await res.json();
+    const list = data.appointments || [];
+    document.getElementById("apptCount").textContent = String(list.length);
+    wrap.innerHTML = "";
+
+    list.forEach((a) => {
+      const badgeCls =
+        a.status === "confirmed" ? "info"
+        : a.status === "completed" ? "low"
+        : a.status === "cancelled" ? "high"
+        : "medium";
+      const row = document.createElement("div");
+      row.className = "item-row";
+      row.innerHTML = `
+        <div class="item-main">
+          <strong></strong>
+          <span></span>
+          <span></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <span class="badge ${badgeCls}"></span>
+          ${!["completed", "cancelled"].includes(a.status) ? '<button type="button" class="pill resched-btn">Reschedule</button>' : ""}
+          ${!["completed", "cancelled"].includes(a.status) ? '<button type="button" class="pill pill-danger cancel-btn">Cancel</button>' : ""}
+        </div>
+      `;
+      row.querySelector("strong").textContent = `${a.doctor_name} (${a.specialty}) Â· Token #${a.token_number}`;
+      const spans = row.querySelectorAll(".item-main span");
+      spans[0].textContent = `${a.date} Â· ${a.time_slot}`;
+      spans[1].textContent = `Reason: ${a.reason}`;
+      row.querySelector(".badge").textContent = a.status.toUpperCase();
+
+      const reschedBtn = row.querySelector(".resched-btn");
+      if (reschedBtn) {
+        reschedBtn.addEventListener("click", async () => {
+          const newDate = prompt("Enter new date (YYYY-MM-DD):", a.date);
+          if (!newDate) return;
+          const slotRes = await fetch(api(`/api/doctors/${a.doctor_id}/slots?date=${encodeURIComponent(newDate)}`));
+          const slotData = await slotRes.json();
+          const free = slotData.availableSlots || [];
+          if (!free.length) {
+            alert(slotData.reason || "No free slots on that date.");
+            return;
+          }
+          const newSlot = prompt(`Available slots on ${newDate}:\n${free.join(", ")}\n\nEnter exact time slot:`, free[0]);
+          if (!newSlot) return;
+          const r = await fetch(api(`/api/appointments/${a.id}/reschedule`), {
+            method: "PATCH",
+            headers: authHeaders({ "Content-Type": "application/json" }),
+            body: JSON.stringify({ date: newDate.trim(), timeSlot: newSlot.trim() }),
+          });
+          const d = await r.json();
+          if (!r.ok) {
+            if (apptErrEl) apptErrEl.textContent = d.error || "Could not reschedule.";
+            return;
+          }
+          if (apptOkEl) apptOkEl.textContent = `Rescheduled to ${d.appointment.date} ${d.appointment.time_slot} (Token #${d.appointment.token_number})`;
+          await Promise.all([renderAppts(), loadAvailableSlots()]);
+        });
+      }
+
+      const cancelBtn = row.querySelector(".cancel-btn");
+      if (cancelBtn) {
+        cancelBtn.addEventListener("click", async () => {
+          const r = await fetch(api(`/api/appointments/${a.id}/cancel`), {
+            method: "PATCH",
+            headers: authHeaders(),
+          });
+          if (r.ok) {
+            if (apptOkEl) apptOkEl.textContent = "Appointment cancelled.";
+            await Promise.all([renderAppts(), loadAvailableSlots()]);
+          }
+        });
+      }
+      wrap.appendChild(row);
+    });
+
+    if (!list.length) {
+      wrap.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">No appointments yet. Book one on the left.</p>`;
+    }
+  }
+
+  document.getElementById("apptForm").addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (apptErrEl) apptErrEl.textContent = "";
+    if (apptOkEl) apptOkEl.textContent = "";
+    const payload = {
+      doctorId: Number(docSelectEl.value),
+      date: dateInputEl.value,
+      timeSlot: timeSelectEl.value,
+      reason: document.getElementById("apptReason").value.trim(),
+    };
+    const res = await fetch(api("/api/appointments"), {
+      method: "POST",
+      headers: authHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify(payload),
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      if (apptErrEl) apptErrEl.textContent = data.error || "Booking failed.";
+      await loadAvailableSlots();
+      return;
+    }
+    document.getElementById("apptReason").value = "";
+    if (apptOkEl) {
+      apptOkEl.textContent = `Booked! Token #${data.appointment.token_number} on ${data.appointment.date} at ${data.appointment.time_slot}.`;
+    }
+    await Promise.all([renderAppts(), loadAvailableSlots()]);
+  });
+
+  /* ===== Automatic + On-Submit Triage Assessment ===== */
+  let lastTriageSummary = "";
+  let triageTimer = null;
+
+  async function runTriageAssessment() {
     const sym = document.getElementById("scPrimary").value;
     const dur = document.getElementById("scDuration").value;
     const sev = document.getElementById("scSeverity").value;
@@ -275,133 +438,106 @@
 
     const mlMessage = notes || `I have ${sym} for ${dur} with ${sev} severity.`;
 
-    let level = "ROUTINE";
-    let cls = "badge medium";
-    let priority = "low";
-    let priorityLabel = "Routine";
+    let level = "SELF-CARE";
+    let cls = "badge low";
     let advice = "Monitor at home with rest and fluids. Book a routine consultation if symptoms do not improve within 48 hours.";
     let mlDetails = "";
 
-    // Try FastAPI ML Triage Classifier first
-    const apiCandidates = window.location.port === "8001"
-      ? ["/api/ml-triage"]
-      : ["http://127.0.0.1:8001/api/ml-triage", "/api/ml-triage"];
-
-    let mlResult = null;
-    for (const url of apiCandidates) {
-      try {
-        const res = await fetch(url, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ message: mlMessage, condition, age: exactAge })
-        });
-        if (res.ok) {
-          mlResult = await res.json();
-          break;
+    // Try optional FastAPI ML Triage Classifier if running
+    try {
+      const res = await fetch("http://127.0.0.1:8001/api/ml-triage", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: mlMessage, condition, age: exactAge }),
+      });
+      if (res.ok) {
+        const ml = await res.json();
+        if (ml && ml.label) {
+          level = ml.label;
+          advice = ml.recommendation || advice;
+          cls = level === "EMERGENCY" || level === "URGENT" ? "badge high" : (level === "ROUTINE" ? "badge medium" : "badge low");
+          mlDetails = `Model Confidence: ${ml.confidence}% (${condition}, age ${exactAge})\n`;
         }
-      } catch (err) {}
-    }
-
-    if (mlResult && mlResult.label) {
-      level = mlResult.label;
-      advice = mlResult.recommendation || advice;
-      if (level === "EMERGENCY") {
-        cls = "badge high";
-        priority = "high";
-        priorityLabel = "Urgent";
-      } else if (level === "URGENT") {
-        cls = "badge high";
-        priority = "medium";
-        priorityLabel = "Moderate";
-      } else if (level === "ROUTINE") {
-        cls = "badge medium";
-        priority = "low";
-        priorityLabel = "Routine";
-      } else {
-        cls = "badge low";
-        priority = "low";
-        priorityLabel = "Routine";
       }
-      mlDetails =
-        `Model Confidence: ${mlResult.confidence}% (${condition}, age ${exactAge})\n` +
-        `Note: ${mlResult.disclaimer}\n\n`;
-    } else {
-      if (sym === "chest pain" || sev === "severe") {
-        level = sym === "chest pain" ? "EMERGENCY" : "URGENT";
+    } catch (_err) {}
+
+    if (!mlDetails) {
+      if (sym === "chest pain" || sev === "severe" || (condition === "heart disease" && (sym === "headache" || notes.toLowerCase().includes("breath")))) {
+        level = sym === "chest pain" || condition === "heart disease" ? "EMERGENCY" : "URGENT";
         cls = "badge high";
-        priority = "high";
-        priorityLabel = "Urgent";
-        advice = sym === "chest pain"
-          ? "Red-flag symptom detected. Call 108 / 112 immediately or open Emergency SOS. Do not exert yourself or drive."
-          : "Because severity is marked Severe, please arrange an urgent same-day medical evaluation or visit Urgent Care.";
-      } else if (sev === "moderate" || dur === "4 days" || dur === "1 week" || ageGroup !== "adult") {
+        advice = level === "EMERGENCY"
+          ? "Red-flag symptom detected. Call 108 / 112 immediately or open Emergency SOS."
+          : "Urgent review recommended today. Please book the earliest available slot.";
+      } else if (sev === "moderate" || dur === "4 days" || dur === "1 week" || condition !== "none" || ageGroup !== "adult") {
         level = "URGENT";
         cls = "badge medium";
-        priority = "medium";
-        priorityLabel = "Moderate";
-        advice = "Recommended to schedule a physician consultation (video or in-clinic) today, especially considering duration or age group.";
-      } else {
-        level = "SELF-CARE";
-        cls = "badge low";
+        advice = "Recommended to book a same-day doctor consultation considering your condition, duration, or age group.";
+      } else if (sym !== "cough" && sym !== "headache") {
+        level = "ROUTINE";
+        cls = "badge medium";
+        advice = "Book a routine appointment in the next few days to review your symptoms.";
       }
     }
 
-    lastPromptText = `Symptom: ${sym}, Condition: ${condition}, Age: ${exactAge}, Message: ${mlMessage}`;
     lastTriageSummary =
       `Urgency Classification: ${level}\n` +
       mlDetails +
-      `Reported Profile: ${lastPromptText}\n\n` +
-      `Clinical Guidance:\n• ${advice}\n` +
-      `• Triage assistant only — a human doctor makes the final clinical decision.`;
+      `Symptom: ${sym} | Duration: ${dur} | Severity: ${sev} | Condition: ${condition} | Age: ${exactAge}` +
+      (notes ? ` | Notes: ${notes}` : "") +
+      `\n\nClinical Guidance:\n• ${advice}\n• Triage assistant only — a human doctor makes the final decision.`;
 
     const badge = document.getElementById("scResultBadge");
-    badge.className = cls;
-    badge.textContent = level;
-    document.getElementById("scOutput").textContent = lastTriageSummary;
-
-    if (currentPatient && window.MEDORA_SB.isConfigured()) {
-      const sb = window.MEDORA_SB.client;
-      const queueId = `P-${String(Date.now()).slice(-5)}`;
-      await sb.from("triage_queue").insert({
-        id: queueId,
-        patient_id: currentPatient.id,
-        name: `${currentPatient.fullName} (${currentPatient.patientId})`,
-        priority,
-        priority_label: priorityLabel,
-        complaint: `${sym} · ${dur} · ${sev}${notes ? ` (${notes})` : ""}`,
-        vitals: "Patient-reported intake · Pending clinic vitals",
-        triage_summary: advice,
-        status: "Waiting"
-      });
-      await sb.from("medical_records").insert({
-        id: `rec-${Date.now()}`,
-        patient_id: currentPatient.id,
-        title: `AI Triage Check: ${sym} (${level})`,
-        summary: `${lastPromptText} · ${advice}`,
-        status_label: level,
-        badge_cls: priority
-      });
-      await renderRecords();
+    const out = document.getElementById("scOutput");
+    if (badge) {
+      badge.className = cls;
+      badge.textContent = level;
     }
+    if (out) out.textContent = lastTriageSummary;
+  }
+
+  document.getElementById("symptomCheckForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    runTriageAssessment();
   });
 
-  document.getElementById("scVoiceBtn").addEventListener("click", () => {
-    const text = lastTriageSummary || document.getElementById("scOutput").textContent;
-    MEDORA_GA.speakText(text, MEDORA_GA.getLang());
+  ["scPrimary", "scDuration", "scSeverity", "scAgeGroup", "scCondition", "scExactAge"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("change", runTriageAssessment);
   });
 
-  document.getElementById("scSendToChatBtn").addEventListener("click", () => {
-    if (drawerHandle) {
-      drawerHandle.open();
-      if (lastPromptText) drawerHandle.controller.ask(lastPromptText);
-    }
-  });
+  const scNotesEl = document.getElementById("scNotes");
+  if (scNotesEl) {
+    scNotesEl.addEventListener("input", () => {
+      if (triageTimer) clearTimeout(triageTimer);
+      triageTimer = setTimeout(runTriageAssessment, 350);
+    });
+  }
+
+  const scVoiceBtn = document.getElementById("scVoiceBtn");
+  if (scVoiceBtn) {
+    scVoiceBtn.addEventListener("click", () => {
+      const txt = lastTriageSummary || document.getElementById("scOutput")?.textContent || "";
+      if (window.MEDORA_GA && txt) MEDORA_GA.speakText(txt, MEDORA_GA.getLang());
+    });
+  }
+
+  const scChatBtn = document.getElementById("scSendToChatBtn");
+  if (scChatBtn) {
+    scChatBtn.addEventListener("click", () => {
+      if (drawerHandle) {
+        drawerHandle.open();
+        const notes = document.getElementById("scNotes")?.value.trim();
+        const sym = document.getElementById("scPrimary")?.value;
+        drawerHandle.controller.ask(notes || sym || "Check my symptoms");
+      }
+    });
+  }
 
   const scBookBtn = document.getElementById("scBookDocBtn");
   if (scBookBtn) {
     scBookBtn.addEventListener("click", () => {
-      const sym = document.getElementById("scPrimary").value;
-      const sev = document.getElementById("scSeverity").value;
+      const sym = document.getElementById("scPrimary")?.value || "";
+      const sev = document.getElementById("scSeverity")?.value || "";
       const reasonEl = document.getElementById("apptReason");
       if (reasonEl && !reasonEl.value.trim()) {
         reasonEl.value = `Triage follow-up: ${sym} (${sev})`;
@@ -410,184 +546,20 @@
     });
   }
 
-  /* ===== Appointments (Supabase PostgreSQL) ===== */
-  async function renderAppts() {
-    const wrap = document.getElementById("apptList");
-    if (!currentPatient || !window.MEDORA_SB.isConfigured()) return;
-    const { data, error } = await window.MEDORA_SB.client
-      .from("appointments")
-      .select("*")
-      .eq("patient_id", currentPatient.id)
-      .order("created_at", { ascending: false });
-    const list = error ? [] : (data || []);
-    document.getElementById("apptCount").textContent = String(list.length);
-    wrap.innerHTML = "";
-    list.forEach((a) => {
-      const row = document.createElement("div");
-      row.className = "item-row";
-      const statusText = a.status || "Scheduled";
-      const statusCls = statusText === "Completed" ? "low" : (statusText === "Confirmed" ? "info" : "medium");
-      row.innerHTML = `
-        <div class="item-main">
-          <strong></strong>
-          <span></span>
-          <span></span>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <span class="badge ${statusCls}"></span>
-          <button type="button" class="pill">Cancel</button>
-        </div>
-      `;
-      row.querySelector("strong").textContent = a.doctor;
-      const spans = row.querySelectorAll(".item-main span");
-      spans[0].textContent = `${a.date} · ${a.time} · ${a.mode}`;
-      spans[1].textContent = a.reason;
-      row.querySelector(".badge").textContent = statusText;
-      row.querySelector("button").addEventListener("click", async () => {
-        await window.MEDORA_SB.client
-          .from("appointments")
-          .delete()
-          .eq("id", a.id)
-          .eq("patient_id", currentPatient.id);
-        await renderAppts();
-      });
-      wrap.appendChild(row);
-    });
-    if (!list.length) {
-      wrap.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">No upcoming appointments. Book one on the left.</p>`;
-    }
-  }
-
-  const dateInput = document.getElementById("apptDate");
-  if (dateInput) dateInput.value = "2026-12-05";
-
-  document.getElementById("apptForm").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    if (!currentPatient || !window.MEDORA_SB.isConfigured()) return;
-    await window.MEDORA_SB.client.from("appointments").insert({
-      id: `a${Date.now()}`,
-      patient_id: currentPatient.id,
-      doctor: document.getElementById("apptSpec").value,
-      mode: document.getElementById("apptMode").value,
-      date: document.getElementById("apptDate").value,
-      time: document.getElementById("apptTime").value,
-      reason: document.getElementById("apptReason").value.trim(),
-      status: "Scheduled"
-    });
-    document.getElementById("apptReason").value = "";
-    await renderAppts();
-  });
-
-  /* ===== Medical Records (Supabase PostgreSQL) ===== */
-  async function renderRecords() {
-    const wrap = document.getElementById("recordsList");
-    const countEl = document.getElementById("recordsCount");
-    if (!wrap || !currentPatient || !window.MEDORA_SB.isConfigured()) return;
-
-    const { data, error } = await window.MEDORA_SB.client
-      .from("medical_records")
-      .select("*")
-      .eq("patient_id", currentPatient.id)
-      .order("created_at", { ascending: false });
-    const records = error ? [] : (data || []);
-
-    if (countEl) countEl.textContent = String(records.length);
-    wrap.innerHTML = "";
-    records.forEach((r) => {
-      const row = document.createElement("div");
-      row.className = "item-row";
-      row.innerHTML = `
-        <div class="item-main">
-          <strong></strong>
-          <span></span>
-        </div>
-        <span class="badge ${r.badge_cls || "info"}"></span>
-      `;
-      row.querySelector("strong").textContent = r.title;
-      row.querySelector("span").textContent = r.summary;
-      row.querySelector(".badge").textContent = r.status_label;
-      wrap.appendChild(row);
-    });
-    if (!records.length) {
-      wrap.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">No records yet. Run a Symptom Check or schedule a visit to build your health record.</p>`;
-    }
-  }
-
-  /* ===== Medicine Reminders (Supabase PostgreSQL) ===== */
-  async function renderMeds() {
-    const wrap = document.getElementById("medList");
-    if (!currentPatient || !window.MEDORA_SB.isConfigured()) return;
-    const { data, error } = await window.MEDORA_SB.client
-      .from("medications")
-      .select("*")
-      .eq("patient_id", currentPatient.id)
-      .order("created_at", { ascending: true });
-    const list = error ? [] : (data || []);
-    document.getElementById("medCount").textContent = String(list.length);
-    const done = list.filter((m) => m.taken).length;
-    document.getElementById("medDoneSub").textContent = `${done} of ${list.length} taken today`;
-    wrap.innerHTML = "";
-    list.forEach((m) => {
-      const row = document.createElement("div");
-      row.className = "item-row";
-      row.innerHTML = `
-        <div class="item-main">
-          <strong></strong>
-          <span></span>
-        </div>
-        <div class="med-actions">
-          <button type="button" class="pill toggle-med-btn ${m.taken ? "primary-pill" : ""}">
-            ${m.taken ? "✓ Taken" : "Mark Taken"}
-          </button>
-          <button type="button" class="pill pill-danger delete-med-btn" title="Remove reminder">Remove</button>
-        </div>
-      `;
-      row.querySelector("strong").textContent = m.name;
-      row.querySelector("span").textContent = m.time;
-      row.querySelector(".toggle-med-btn").addEventListener("click", async () => {
-        await window.MEDORA_SB.client
-          .from("medications")
-          .update({ taken: !m.taken })
-          .eq("id", m.id)
-          .eq("patient_id", currentPatient.id);
-        await renderMeds();
-      });
-      row.querySelector(".delete-med-btn").addEventListener("click", async () => {
-        await window.MEDORA_SB.client
-          .from("medications")
-          .delete()
-          .eq("id", m.id)
-          .eq("patient_id", currentPatient.id);
-        await renderMeds();
-      });
-      wrap.appendChild(row);
-    });
-    if (!list.length) {
-      wrap.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">No medication reminders added yet. Add one on the right.</p>`;
-    }
-  }
-
-  document.getElementById("medForm").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    if (!currentPatient || !window.MEDORA_SB.isConfigured()) return;
-    await window.MEDORA_SB.client.from("medications").insert({
-      id: `m${Date.now()}`,
-      patient_id: currentPatient.id,
-      name: document.getElementById("medName").value.trim(),
-      time: document.getElementById("medTime").value.trim(),
-      taken: false
-    });
-    document.getElementById("medName").value = "";
-    document.getElementById("medTime").value = "";
-    await renderMeds();
-  });
-
   (async () => {
-    applyPortalLang(MEDORA_GA.getLang(), false);
-    const patient = await window.MEDORA_SB.getCurrentPatientSession();
-    if (patient) {
-      await unlockDashboard(patient, false);
-      return;
+    const tok = getToken();
+    if (tok) {
+      try {
+        const res = await fetch(api("/api/auth/me"), { headers: authHeaders() });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.user && data.user.role === "patient") {
+            await unlockDashboard(data.user, false);
+            return;
+          }
+        }
+      } catch (_e) {}
+      clearToken();
     }
     showAuthGate("");
   })();

@@ -310,7 +310,117 @@
     });
   }
 
-  document.querySelectorAll(".quick-chip").forEach((chip) => {
+  function haversineKm(lat1, lon1, lat2, lon2) {
+    const toRad = (deg) => (deg * Math.PI) / 180;
+    const R = 6371;
+    const dLat = toRad(lat2 - lat1);
+    const dLon = toRad(lon2 - lon1);
+    const a =
+      Math.sin(dLat / 2) ** 2 +
+      Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  async function findNearbyHospitalsWithGps() {
+    const panel = document.getElementById("nearbyHospitalsPanel");
+    const statusEl = document.getElementById("nearbyHospitalsStatus");
+    const listEl = document.getElementById("nearbyHospitalsList");
+    const mapsAllLink = document.getElementById("nearbyMapsAllLink");
+
+    if (panel) panel.hidden = false;
+    if (listEl) listEl.innerHTML = "";
+    if (!navigator.geolocation) {
+      if (statusEl) statusEl.textContent = "GPS geolocation is not supported by this browser.";
+      return;
+    }
+
+    if (statusEl) statusEl.textContent = "Turning on GPS and locating nearby hospitals...";
+    if (voiceCaptionEl) voiceCaptionEl.textContent = "Acquiring GPS location for nearby hospitals...";
+
+    navigator.geolocation.getCurrentPosition(
+      async (pos) => {
+        const lat = pos.coords.latitude;
+        const lng = pos.coords.longitude;
+        const mapsUrl = `https://www.google.com/maps/search/hospitals/@${lat},${lng},14z`;
+        if (mapsAllLink) mapsAllLink.href = mapsUrl;
+        if (statusEl) {
+          statusEl.textContent = `GPS active (${lat.toFixed(4)}, ${lng.toFixed(4)}) — searching hospitals within 5 km...`;
+        }
+
+        try {
+          const query = `[out:json][timeout:10];(node["amenity"="hospital"](around:5000,${lat},${lng});way["amenity"="hospital"](around:5000,${lat},${lng}););out center 15;`;
+          const res = await fetch("https://overpass-api.de/api/interpreter", {
+            method: "POST",
+            body: query
+          });
+          if (!res.ok) throw new Error("Overpass unavailable");
+          const data = await res.json();
+          const hospitals = (data.elements || [])
+            .map((el) => {
+              const hLat = el.lat ?? el.center?.lat;
+              const hLng = el.lon ?? el.center?.lon;
+              const name = el.tags?.name || "Hospital / Medical Center";
+              if (hLat == null || hLng == null) return null;
+              return {
+                name,
+                lat: hLat,
+                lng: hLng,
+                dist: haversineKm(lat, lng, hLat, hLng),
+                phone: el.tags?.phone || el.tags?.["contact:phone"] || ""
+              };
+            })
+            .filter(Boolean)
+            .sort((a, b) => a.dist - b.dist)
+            .slice(0, 10);
+
+          if (statusEl) {
+            statusEl.textContent = hospitals.length
+              ? `GPS active (${lat.toFixed(4)}, ${lng.toFixed(4)}) — showing ${hospitals.length} nearby hospital(s):`
+              : `GPS active (${lat.toFixed(4)}, ${lng.toFixed(4)}) — tap "Open in Google Maps" to view all hospitals nearby.`;
+          }
+          if (listEl) {
+            listEl.innerHTML = "";
+            hospitals.forEach((h) => {
+              const row = document.createElement("div");
+              row.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:#f8fafc;border:1px solid #e2e8f0;";
+              row.innerHTML = `
+                <div>
+                  <strong style="font-size:0.88rem;color:#0f172a;"></strong>
+                  <div style="font-size:0.78rem;color:#64748b;"></div>
+                </div>
+                <a class="pill" target="_blank" rel="noopener" style="font-size:0.75rem;padding:5px 10px;">Directions</a>
+              `;
+              row.querySelector("strong").textContent = h.name;
+              row.querySelector("div > div").textContent = `${h.dist.toFixed(1)} km away${h.phone ? " · " + h.phone : ""}`;
+              row.querySelector("a").href = `https://www.google.com/maps/dir/?api=1&destination=${h.lat},${h.lng}`;
+              listEl.appendChild(row);
+            });
+          }
+          speakGuide(`Found ${hospitals.length || "nearby"} hospitals using your GPS location.`, currentLang, true);
+        } catch (_err) {
+          if (statusEl) {
+            statusEl.textContent = `GPS active (${lat.toFixed(4)}, ${lng.toFixed(4)}). Tap "Open in Google Maps" above to view all nearby hospitals.`;
+          }
+        }
+      },
+      () => {
+        if (statusEl) {
+          statusEl.textContent = "Could not access GPS. Please allow location permission in your browser, or tap Open in Google Maps.";
+        }
+      },
+      { enableHighAccuracy: true, timeout: 10000 }
+    );
+  }
+
+  const nearbyBtn = document.getElementById("nearbyHospitalsBtn");
+  if (nearbyBtn) {
+    nearbyBtn.addEventListener("click", () => {
+      hasSpokenWelcome = true;
+      findNearbyHospitalsWithGps();
+    });
+  }
+
+  document.querySelectorAll(".quick-chip[data-query]").forEach((chip) => {
     chip.addEventListener("click", () => {
       const q = chip.dataset.query || "";
       if (!q) return;
@@ -322,28 +432,23 @@
   async function loadLiveSqlStats() {
     const pulsePill = document.getElementById("sqlPulsePill");
     const pulseText = document.getElementById("sqlPulseText");
-    if (!window.MEDORA_SB || !MEDORA_SB.isConfigured()) {
-      if (pulseText) pulseText.textContent = "Supabase Setup Needed";
-      return;
-    }
     try {
-      const sb = MEDORA_SB.client;
-      const [patRes, docRes] = await Promise.all([
-        sb.from("patients").select("id", { count: "exact", head: true }),
-        sb.from("doctors").select("id", { count: "exact", head: true })
-      ]);
+      const apiBase =
+        (window.location.protocol === "http:" || window.location.protocol === "https:") && window.location.port === "3000"
+          ? ""
+          : "http://127.0.0.1:3000";
+      const res = await fetch(`${apiBase}/api/doctors`);
+      if (!res.ok) throw new Error("offline");
+      const data = await res.json();
       if (pulsePill) pulsePill.classList.add("online");
-      if (pulseText) pulseText.textContent = "Supabase Connected";
+      if (pulseText) pulseText.textContent = "SQLite Live";
       const setTxt = (id, val) => {
         const el = document.getElementById(id);
         if (el) el.textContent = String(val ?? "0");
       };
-      setTxt("statPatients", patRes.count ?? 0);
-      setTxt("statWaiting", 0);
-      setTxt("statAppts", 0);
-      setTxt("statDoctors", docRes.count ?? 0);
-    } catch (e) {
-      if (pulseText) pulseText.textContent = "Supabase Offline";
+      setTxt("statDoctors", (data.doctors || []).length);
+    } catch (_e) {
+      if (pulseText) pulseText.textContent = "Server Offline";
     }
   }
   loadLiveSqlStats();

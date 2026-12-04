@@ -39,6 +39,7 @@
       <a class="nav-link" href="index.html" id="navHome">Home</a>
       <a class="nav-link" href="patient.html" id="navPatient">Patient Portal</a>
       <a class="nav-link active" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link" href="admin.html" id="navAdmin">Admin</a>
       <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
     </nav>
 
@@ -62,18 +63,13 @@
       <div class="doc-login-head">
         <span class="badge info" id="docLoginBadge">Clinician Verification</span>
         <h1 id="docLoginTitle">Doctor Portal Sign In</h1>
-        <p id="docLoginSub">Enter your Doctor Email / Login ID and password, or register a new clinician account.</p>
-      </div>
-
-      <div class="auth-mode-tabs" role="tablist">
-        <button type="button" class="tab-btn active" id="showDoctorLoginBtn" role="tab" aria-selected="true">Doctor Login</button>
-        <button type="button" class="tab-btn" id="showDoctorRegBtn" role="tab" aria-selected="false">New Registration</button>
+        <p id="docLoginSub">Enter your Doctor Email / Login ID and password to manage your availability and appointments.</p>
       </div>
 
       <form id="doctorLoginForm">
         <div class="field">
           <label for="docLoginId" id="docLoginIdLabel">Doctor Email or Login ID</label>
-          <input type="text" id="docLoginId" autocomplete="username" placeholder="e.g., doctor@medora.ai or DR-101" required>
+          <input type="text" id="docLoginId" autocomplete="username" placeholder="e.g., DR-101 or kavitha@medora.ai" required>
         </div>
         <div class="field">
           <label for="docPasscode" id="docPasscodeLabel">Password</label>
@@ -87,43 +83,11 @@
         </div>
       </form>
 
-      <form id="doctorRegisterForm" hidden>
-        <div class="field">
-          <label for="docRegName">Full Name</label>
-          <input type="text" id="docRegName" placeholder="e.g., Dr. A. Kavitha" required>
-        </div>
-        <div class="field-grid">
-          <div class="field">
-            <label for="docRegEmail">Email Address</label>
-            <input type="email" id="docRegEmail" placeholder="doctor@medora.ai" required>
-          </div>
-          <div class="field">
-            <label for="docRegPhone">Phone Number</label>
-            <input type="tel" id="docRegPhone" placeholder="+91 98765 43210" required>
-          </div>
-        </div>
-        <div class="field-grid">
-          <div class="field">
-            <label for="docRegSpecialty">Specialty</label>
-            <input type="text" id="docRegSpecialty" placeholder="General Medicine" value="General Medicine" required>
-          </div>
-          <div class="field">
-            <label for="docRegPassword">Password (min 6 chars)</label>
-            <input type="password" id="docRegPassword" minlength="6" autocomplete="new-password" placeholder="Minimum 6 characters" required>
-          </div>
-        </div>
-        <p class="doc-login-error" id="docRegError" role="alert"></p>
-        <p class="doc-login-error" id="docRegSuccess" style="color:var(--teal);" role="status"></p>
-        <div class="doc-login-actions">
-          <button type="submit" class="pill primary-pill" id="docRegSubmit">Register &amp; Open Portal</button>
-        </div>
-      </form>
-
       <div class="doc-demo-box">
-        <strong>Demo Doctor Login IDs:</strong>
-        <span><code>DR-101</code> / <code>medora123</code> (Dr. A. Kavitha)</span>
-        <span><code>DR-102</code> / <code>cardio123</code> (Dr. R. Menon)</span>
-        <span><code>DR-103</code> / <code>pedia123</code> (Dr. S. Priya)</span>
+        <strong>Demo Doctor Accounts (Password: <code>doctor123</code>):</strong>
+        <span><code>DR-101</code> / <code>kavitha@medora.ai</code> (Dr. A. Kavitha — General Medicine)</span>
+        <span><code>DR-102</code> / <code>menon@medora.ai</code> (Dr. R. Menon — Cardiology)</span>
+        <span><code>DR-103</code> / <code>priya@medora.ai</code> (Dr. S. Priya — Pediatrics)</span>
       </div>
     </div>
   </section>
@@ -217,22 +181,41 @@
     </div>
 
     <div class="dash-grid" style="margin-top: 22px;">
-      <!-- Live Patient Appointments (SQLite) -->
+      <!-- Own Patient Appointments (SQLite) -->
       <div class="panel-card">
         <div class="panel-head">
-          <h2>Patient Appointments (SQLite)</h2>
+          <h2>My Appointments</h2>
           <span class="badge info" id="docApptCount">0</span>
         </div>
+        <p class="doc-login-error" id="docApptMsg" style="color:var(--teal);" role="status"></p>
         <div class="item-list" id="docApptsList"></div>
       </div>
 
-      <!-- Live Emergency SOS Alerts (SQLite) -->
+      <!-- Doctor Availability Settings -->
       <div class="panel-card">
         <div class="panel-head">
-          <h2>Emergency SOS Alerts</h2>
-          <span class="badge high" id="docSosCount">0</span>
+          <h2>Available Days &amp; Time Slots</h2>
         </div>
-        <div class="item-list" id="docSosList"></div>
+        <form id="docAvailabilityForm">
+          <div class="field">
+            <label>Available Days</label>
+            <div id="docDaysChecks" style="display:flex;gap:10px;flex-wrap:wrap;padding:6px 0;">
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Mon"> Mon</label>
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Tue"> Tue</label>
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Wed"> Wed</label>
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Thu"> Thu</label>
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Fri"> Fri</label>
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Sat"> Sat</label>
+              <label style="font-weight:600;display:flex;align-items:center;gap:4px;"><input type="checkbox" value="Sun"> Sun</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="docSlotsInput">Time Slots (comma-separated, e.g. 09:00 AM, 10:30 AM, 02:00 PM)</label>
+            <textarea id="docSlotsInput" rows="2" required></textarea>
+          </div>
+          <p class="doc-login-error" id="docAvailMsg" style="color:var(--teal);" role="status"></p>
+          <button type="submit" class="pill primary-pill">Save Availability</button>
+        </form>
       </div>
     </div>
   </div>
@@ -243,9 +226,8 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase.js"></script>
 <script src="google-assistant.js"></script>
+<script src="i18n.js"></script>
 <script src="doctor.js"></script>
 </body>
 </html>

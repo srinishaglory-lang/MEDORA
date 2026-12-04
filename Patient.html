@@ -39,6 +39,7 @@
       <a class="nav-link" href="index.html" id="navHome">Home</a>
       <a class="nav-link active" href="patient.html" id="navPatient">Patient Portal</a>
       <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link" href="admin.html" id="navAdmin">Admin</a>
       <a class="nav-link" href="emergency.html" id="navEmergency">Emergency</a>
     </nav>
 
@@ -297,42 +298,39 @@
         <form id="apptForm">
           <div class="field-grid">
             <div class="field">
-              <label for="apptSpec">Specialty</label>
-              <select id="apptSpec">
-                <option value="General Medicine — Dr. A. Kavitha">General Medicine — Dr. A. Kavitha</option>
-                <option value="Cardiology — Dr. R. Menon">Cardiology — Dr. R. Menon</option>
-                <option value="Pediatrics — Dr. S. Priya">Pediatrics — Dr. S. Priya</option>
-                <option value="ENT — Dr. V. Natarajan">ENT — Dr. V. Natarajan</option>
-                <option value="Dermatology — Dr. N. Kapoor">Dermatology — Dr. N. Kapoor</option>
+              <label for="apptSpecFilter">Filter by Specialization</label>
+              <select id="apptSpecFilter">
+                <option value="all">All Specializations</option>
+                <option value="General Medicine">General Medicine</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Pediatrics">Pediatrics</option>
               </select>
             </div>
             <div class="field">
-              <label for="apptMode">Consultation Mode</label>
-              <select id="apptMode">
-                <option value="Video Tele-Consult">Video Tele-Consult</option>
-                <option value="In-Clinic Visit">In-Clinic Visit</option>
-              </select>
+              <label for="apptDoctorSelect">Select Doctor</label>
+              <select id="apptDoctorSelect" required></select>
             </div>
           </div>
           <div class="field-grid">
             <div class="field">
-              <label for="apptDate">Preferred Date</label>
+              <label for="apptDate">Appointment Date</label>
               <input type="date" id="apptDate" required>
             </div>
             <div class="field">
-              <label for="apptTime">Time Slot</label>
-              <select id="apptTime">
-                <option value="10:00 AM">10:00 AM</option>
-                <option value="11:30 AM">11:30 AM</option>
-                <option value="03:00 PM">03:00 PM</option>
-                <option value="05:30 PM">05:30 PM</option>
-              </select>
+              <label for="apptTime">Available Future Slots</label>
+              <select id="apptTime" required></select>
             </div>
+          </div>
+          <div id="nextSlotBanner" class="doc-demo-box" style="margin-top:0;margin-bottom:12px;" hidden>
+            <span id="nextSlotText"></span>
+            <button type="button" class="pill" id="useNextSlotBtn" style="align-self:flex-start;margin-top:4px;">Use Suggested Slot</button>
           </div>
           <div class="field">
             <label for="apptReason">Reason / Chief Complaint</label>
             <input type="text" id="apptReason" placeholder="e.g., Persistent cough for 4 days" required>
           </div>
+          <p class="doc-login-error" id="apptError" role="alert"></p>
+          <p class="doc-login-error" id="apptSuccess" style="color:var(--teal);" role="status"></p>
           <button type="submit" class="pill primary-pill">Confirm Appointment</button>
         </form>
       </div>
@@ -393,9 +391,8 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase.js"></script>
 <script src="google-assistant.js"></script>
+<script src="i18n.js"></script>
 <script src="patient.js"></script>
 </body>
 </html>

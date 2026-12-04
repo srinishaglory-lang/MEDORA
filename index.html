@@ -181,10 +181,18 @@
     </form>
 
     <div class="quick-chips-row" aria-label="Quick AI prompts">
-      <button type="button" class="quick-chip" data-query="I have high fever">🌡️ High Fever</button>
       <button type="button" class="quick-chip" data-query="Chest pain emergency">🚨 Chest Pain SOS</button>
-      <button type="button" class="quick-chip" data-query="Nearest hospitals">🏥 Nearby Hospitals</button>
+      <button type="button" class="quick-chip" id="nearbyHospitalsBtn">🏥 Nearby Hospitals</button>
       <button type="button" class="quick-chip" data-query="Patient">🧑‍⚕️ Patient Portal</button>
+    </div>
+
+    <div id="nearbyHospitalsPanel" hidden style="width:min(680px,96%);margin-top:8px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,0.95);border:1.5px solid #bae6fd;box-shadow:0 8px 22px rgba(14,165,233,0.12);text-align:left;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+        <strong style="color:#0f172a;font-size:0.95rem;">🏥 Nearby Hospitals (GPS)</strong>
+        <a id="nearbyMapsAllLink" class="pill primary-pill" href="https://www.google.com/maps/search/hospitals+near+me" target="_blank" rel="noopener" style="font-size:0.78rem;padding:6px 12px;">Open in Google Maps</a>
+      </div>
+      <div id="nearbyHospitalsStatus" style="font-size:0.84rem;color:#475569;margin-bottom:8px;"></div>
+      <div id="nearbyHospitalsList" style="display:flex;flex-direction:column;gap:8px;"></div>
     </div>
 
     <p class="voice-caption" id="voiceCaption" aria-live="polite">
@@ -207,9 +215,8 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase.js"></script>
 <script src="google-assistant.js"></script>
+<script src="i18n.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -39,6 +39,7 @@
       <a class="nav-link" href="index.html" id="navHome">Home</a>
       <a class="nav-link" href="patient.html" id="navPatient">Patient Portal</a>
       <a class="nav-link" href="doctor.html" id="navDoctor">Doctor Portal</a>
+      <a class="nav-link" href="admin.html" id="navAdmin">Admin</a>
       <a class="nav-link active" href="emergency.html" id="navEmergency">Emergency</a>
     </nav>
 
@@ -77,6 +78,51 @@
       </a>
     </div>
   </section>
+
+  <!-- Emergency Priority Appointment (Prioritized Before All Regular Bookings) -->
+  <div class="panel-card" style="margin-bottom: 22px; border-color: #fecaca;">
+    <div class="panel-head">
+      <h2>🚨 Emergency Priority Appointment</h2>
+      <span class="badge high">Priority #0 · Skips Regular Queue</span>
+    </div>
+    <p style="font-size:0.88rem;color:var(--muted);margin-bottom:14px;">
+      Book an immediate emergency slot with an available specialist. Emergency patients are automatically placed <strong>ahead of all regular bookings</strong>.
+    </p>
+    <form id="emergencyApptForm">
+      <div class="field-grid">
+        <div class="field">
+          <label for="emgPatName">Patient Name</label>
+          <input type="text" id="emgPatName" placeholder="e.g., Arjun Krishnan" required>
+        </div>
+        <div class="field">
+          <label for="emgPatPhone">Phone Number</label>
+          <input type="tel" id="emgPatPhone" placeholder="+91 98765 43210" required>
+        </div>
+      </div>
+      <div class="field-grid">
+        <div class="field">
+          <label for="emgSpecialty">Related Specialist Needed</label>
+          <select id="emgSpecialty">
+            <option value="Emergency Medicine">Emergency Medicine</option>
+            <option value="Cardiology">Cardiology (Chest Pain / Heart)</option>
+            <option value="Pulmonology">Pulmonology (Breathing / Asthma)</option>
+            <option value="Neurology">Neurology (Stroke / Seizure / Severe Headache)</option>
+            <option value="Orthopedics">Orthopedics (Fracture / Trauma)</option>
+            <option value="ENT">ENT (Airway / Bleeding)</option>
+            <option value="Pediatrics">Pediatrics (Child Emergency)</option>
+            <option value="General Medicine">General Medicine</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="emgSymptom">Emergency Symptom / Condition</label>
+          <input type="text" id="emgSymptom" placeholder="e.g., Acute chest tightness and sweating" required>
+        </div>
+      </div>
+      <p class="doc-login-error" id="emgApptError" role="alert"></p>
+      <p class="doc-login-error" id="emgApptSuccess" style="color:var(--teal);" role="status"></p>
+      <button type="submit" class="pill sos" id="emgApptSubmit">Book Priority Emergency Appointment Now</button>
+    </form>
+  </div>
 
   <!-- Location & Nearest Hospitals -->
   <div class="panel-card" style="margin-bottom: 22px;">
@@ -165,9 +211,8 @@
   <polyline class="hb-live" points="0,40 350,40 380,40 400,12 420,68 445,6 470,40 800,40 830,40 850,12 870,68 895,6 920,40 1200,40"/>
 </svg>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase.js"></script>
 <script src="google-assistant.js"></script>
+<script src="i18n.js"></script>
 <script src="emergency.js"></script>
 </body>
 </html>
